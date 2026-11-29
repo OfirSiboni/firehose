@@ -41,17 +41,16 @@ Weighting notes:
   infra, eval methodology) when the item is a bare arxiv listing — only
   surface arxiv work if it comes with a repo/running system, not the paper
   alone.
-- The "Jev" decision-model wave is 7-for-7 rejected follow-ons (Jevals, the
-  JEV-vs-rubric-judges paper, Ollaya, Jevmem, NeoHorse, Microsoft-Decision-1,
-  Strands Decider) against the single accepted breakout post that started
-  it. Treat any new entrant in a category that already had its breakout
-  story as a near-duplicate, not a fresh item, regardless of the specific
-  number or framing it leads with.
-- A separate "give an agent memory" tool wave is equally dead: Jevmem
-  (counted above too), SodaMem, and agent-memory were all ignored despite
-  each claiming its own differentiator (accuracy number, determinism,
-  cross-tool sharing). Same rule as above — a new memory-tool entrant is a
-  near-duplicate of an already-covered category.
+- A category's first "breakout" story is accepted, but any entrant that
+  follows into an already-covered category is dead: the "Jev" decision-model
+  wave is 7-for-7 rejected follow-ons (Jevals, the JEV-vs-rubric-judges
+  paper, Ollaya, Jevmem, NeoHorse, Microsoft-Decision-1, Strands Decider)
+  against the single accepted post that started it, and the separate "give
+  an agent memory" tool wave is 3-for-3 dead (Jevmem again, SodaMem,
+  agent-memory) despite each claiming its own differentiator (accuracy
+  number, determinism, cross-tool sharing). Treat any new entrant in a
+  category that already had its breakout as a near-duplicate, not a fresh
+  item, regardless of the specific number or framing it leads with.
 - A lab's flagship/first-of-generation release still gets accepted (Opus
   5.5, GPT-6 Sol & Luna, Xiaomi MiMo v2.6 — 3-for-3), but repeat coverage of
   that same release is 0-for-21 ignored: point-release variants (GPT-6.1
@@ -69,9 +68,9 @@ Weighting notes:
   an open-weight flagship is a Mine always-surface topic. The rule is about
   the specific release being re-covered, not just "same model family" —
   only the first telling of any given release earns a slot. Exception:
-  Claude's own Fable/Mythos line is 0-for-7 including its own launch
-  announcement (Fable 5.2/Mythos 5.2's own debut, Fable 5.1's image-message
-  trick, a LiveCodeBench comparison, a pentest/bug-finding comparison, an
+  Claude's own Fable/Mythos line is 0-for-5 (Fable 5.2/Mythos 5.2's own
+  debut, Fable 5.1's image-message trick, a LiveCodeBench comparison where
+  other models beat Fable 5, a pentest/bug-finding comparison, an
   AMD-kernel-porting demo) — unlike Opus/Sonnet/Haiku, Fable/Mythos doesn't
   break through even on first telling, so skip the line entirely unless a
   specific post carries a hard benchmark or security result on its own.
@@ -101,3 +100,15 @@ Weighting notes:
   as a sandboxed runtime. "We shipped an agent product/harness" needs a
   concrete technical differentiator — a benchmark win, an exploit, a
   measured number — to land on its own.
+- Pure-math and formal-proof stories are 0-for-15 ignored, even when the
+  framing leans on security or verification vocabulary (Claude "formally
+  proving" 123 libraries secure, Anthropic's FlashProve, AlphaProof
+  verifying Signal's crypto, a Lean-verified Riemann Hypothesis proof,
+  Scott Aaronson's commentary on it, DeepMind cutting quantum-algorithm
+  costs "Lean-verified," a 9-loop physics amplitude, a black-hole bound,
+  the matrix-multiplication exponent proof, Terence Tao's "Math 2.0" and
+  Lean-reliability posts, OpenAI's math-proof dump and its retraction, and
+  the "industrial pollution" rebuttal of it). A proof or theorem result does
+  not satisfy Mine's AI x cyber or eval-methodology categories just because
+  it uses words like "proves" or "verified" — it needs an exploit, a running
+  system, or a benchmark number, not a formal-math result on its own.
