@@ -1,1991 +1,6 @@
 {
   "candidates": [
     {
-      "id": "e445c0a44058",
-      "url": "https://news.ycombinator.com/item?id=50657957",
-      "title": "Ask HN: How do you find meaning of life at 41?",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "Happy Thanksgiving! This question crossed my mind in the morning. It feels like I have seen pretty much everything under the Sun. I have modest house (still renting), small kids, a okayish job. I spent time on daily activities and occassionally on long walks. The progress with AI and impact on Software is frankly exciting and depressing at the same time. What are people my age doing these days? How do you keep yourself excited for the future and not feel anxious? Curious to see from a bit older people here how are you doing and challenging yourself well into 40s, 50s and 60s.",
-      "meta": {
-        "points": 64,
-        "comments": 110,
-        "hn_url": "https://news.ycombinator.com/item?id=50657957",
-        "kind": "discussion",
-        "published": "2026-11-26T18:14:53Z"
-      }
-    },
-    {
-      "id": "9ca28a7fecf2",
-      "url": "https://github.com/antonpictures/youtube-punisher",
-      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 475,
-        "comments": 558,
-        "hn_url": "https://news.ycombinator.com/item?id=50657530",
-        "kind": "article",
-        "published": "2026-11-26T17:36:47Z"
-      }
-    },
-    {
-      "id": "280fc6b8ee71",
-      "url": "https://diseasescuredbyai.com/",
-      "title": "Tracking Diseases Cured by AI",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 314,
-        "comments": 190,
-        "hn_url": "https://news.ycombinator.com/item?id=50657307",
-        "kind": "article",
-        "published": "2026-11-26T17:16:41Z"
-      }
-    },
-    {
-      "id": "4fdce5f029af",
-      "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
-      "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 60,
-        "comments": 50,
-        "hn_url": "https://news.ycombinator.com/item?id=50657110",
-        "kind": "article",
-        "published": "2026-11-26T16:55:15Z"
-      }
-    },
-    {
-      "id": "7b836b1fe0ea",
-      "url": "https://github.com/samueleverett01/bss-permanent-separations",
-      "title": "NP_R ≠ PAR_R",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 131,
-        "comments": 162,
-        "hn_url": "https://news.ycombinator.com/item?id=50657059",
-        "kind": "article",
-        "published": "2026-11-26T16:50:55Z"
-      }
-    },
-    {
-      "id": "03550008ec89",
-      "url": "https://namios.dev/blog/nixpkgs-without-evaluating",
-      "title": "Nami installs from nixpkgs without evaluating Nix",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 32,
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50656999",
-        "kind": "article",
-        "published": "2026-11-26T16:44:43Z"
-      }
-    },
-    {
-      "id": "f2f8856a4702",
-      "url": "https://kagi.com/watch",
-      "title": "Kagi Watch",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 137,
-        "comments": 180,
-        "hn_url": "https://news.ycombinator.com/item?id=50656862",
-        "kind": "article",
-        "published": "2026-11-26T16:28:54Z"
-      }
-    },
-    {
-      "id": "8ea03d922a6f",
-      "url": "https://news.ycombinator.com/item?id=50656763",
-      "title": "Ask HN: Any courses/products by indie makers worth getting today?",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "Though I am not a JS dev, I got threejs-journey (no affiliation with the creator) last year on a whim, enjoyed it. Any courses/products/books etc that you recommend, specifically from Indie makers? Not interested in big promotions like Udemy, Datacamp etc",
-      "meta": {
-        "points": 78,
-        "comments": 38,
-        "hn_url": "https://news.ycombinator.com/item?id=50656763",
-        "kind": "discussion",
-        "published": "2026-11-26T16:16:41Z"
-      }
-    },
-    {
-      "id": "4f1a543539f1",
-      "url": "https://michidk.github.io/sidebyside/",
-      "title": "Show HN: Three Linux VMs in a browser tab, each running a different browser",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 118,
-        "comments": 26,
-        "hn_url": "https://news.ycombinator.com/item?id=50656036",
-        "kind": "article",
-        "published": "2026-11-26T15:00:06Z"
-      }
-    },
-    {
-      "id": "7567b48c80a8",
-      "url": "https://news.ycombinator.com/item?id=50655664",
-      "title": "Tell HN: Happy Thanksgiving",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "Hopefully it’s a great day spent with your friends and family. And if it’s not, make it a great day anyway!",
-      "meta": {
-        "points": 633,
-        "comments": 138,
-        "hn_url": "https://news.ycombinator.com/item?id=50655664",
-        "kind": "discussion",
-        "published": "2026-11-26T14:26:54Z"
-      }
-    },
-    {
-      "id": "18cfa8107ce6",
-      "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
-      "title": "45°C inlets just killed the chiller. Most people haven't noticed yet",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 255,
-        "comments": 132,
-        "hn_url": "https://news.ycombinator.com/item?id=50655278",
-        "kind": "article",
-        "published": "2026-11-26T13:48:11Z"
-      }
-    },
-    {
-      "id": "de9c79db32a5",
-      "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
-      "title": "Nextcloud Office Desktop app",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 406,
-        "comments": 206,
-        "hn_url": "https://news.ycombinator.com/item?id=50654289",
-        "kind": "article",
-        "published": "2026-11-26T11:50:49Z"
-      }
-    },
-    {
-      "id": "82a13b62ffcb",
-      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-      "title": "OpenAI may be in cost control mode",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 292,
-        "comments": 294,
-        "hn_url": "https://news.ycombinator.com/item?id=50652527",
-        "kind": "article",
-        "published": "2026-11-26T07:33:12Z"
-      }
-    },
-    {
-      "id": "85176c594a4a",
-      "url": "https://twitter.com/skirano/status/2125371115979641188",
-      "title": "Claude tries to sabotage research work at every stage",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 48,
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=50651552",
-        "kind": "article",
-        "published": "2026-11-26T04:49:21Z"
-      }
-    },
-    {
-      "id": "5f475b0b9560",
-      "url": "https://connect.mozilla.org/t5/discussions/firefox-s-new-design-your-feedback-and-what-s-changing-in/m-p/147462/highlight/true#M61083",
-      "title": "Mozilla makes the rounded Nova UI mandatory from Dec 8, and can't be reverted",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 32,
-        "comments": 10,
-        "hn_url": "https://news.ycombinator.com/item?id=50649926",
-        "kind": "article",
-        "published": "2026-11-26T00:50:30Z"
-      }
-    },
-    {
-      "id": "8b8409ba931e",
-      "url": "https://reclaimthenet.org/usaid-files",
-      "title": "The USAID Files",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 83,
-        "comments": 68,
-        "hn_url": "https://news.ycombinator.com/item?id=50649040",
-        "kind": "article",
-        "published": "2026-11-25T23:15:52Z"
-      }
-    },
-    {
-      "id": "49ad45d36914",
-      "url": "https://www.reuters.com/technology/us-finds-no-evidence-china-directed-executive-spy-nvidia-ceo-wsj-reports-2026-11-25/",
-      "title": "S&P warns Nvidia's board may be compromised",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 32,
-        "comments": 5,
-        "hn_url": "https://news.ycombinator.com/item?id=50648903",
-        "kind": "article",
-        "published": "2026-11-25T23:03:16Z"
-      }
-    },
-    {
-      "id": "4c48b485102a",
-      "url": "https://dalewen.substack.com/p/why-are-climate-activists-so-against",
-      "title": "Why are climate activists so against nuclear?",
-      "source": "hn",
-      "first_seen": "2026-11-26T20:38:32Z",
-      "text": "",
-      "meta": {
-        "points": 32,
-        "comments": 79,
-        "hn_url": "https://news.ycombinator.com/item?id=50647389",
-        "kind": "article",
-        "published": "2026-11-25T20:54:55Z"
-      }
-    },
-    {
-      "id": "39a6cfc0a703",
-      "url": "https://github.com/QingYunA/answer-me-with-html",
-      "title": "QingYunA/answer-me-with-html",
-      "source": "github",
-      "first_seen": "2026-11-26T20:38:33Z",
-      "text": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
-      "meta": {
-        "stars": 6700,
-        "topics": [
-          "agent-skill",
-          "ai-agent",
-          "claude-code",
-          "claude-code-skill",
-          "claude-skill",
-          "claude-skills",
-          "cli",
-          "diagram",
-          "dsh-plugin",
-          "explainer",
-          "html",
-          "llm",
-          "ste100"
-        ],
-        "language": "JavaScript",
-        "created_at": "2026-10-02T09:57:40Z",
-        "pushed_at": "2026-11-25T19:55:01Z",
-        "published": "2026-10-02T09:57:40Z"
-      }
-    },
-    {
-      "id": "969dd462482a",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "title": "KKKKhazix/agent-autoloop",
-      "source": "github",
-      "first_seen": "2026-11-26T20:38:34Z",
-      "text": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "meta": {
-        "stars": 6717,
-        "topics": [
-          "ai-agents",
-          "automation",
-          "claude-code",
-          "cli",
-          "codex",
-          "event-driven",
-          "mcp",
-          "nodejs",
-          "self-hosted",
-          "typescript",
-          "workflow"
-        ],
-        "language": "TypeScript",
-        "created_at": "2026-11-03T08:02:11Z",
-        "pushed_at": "2026-11-27T01:22:19Z",
-        "published": "2026-11-03T08:02:11Z"
-      }
-    },
-    {
-      "id": "a67bb1d63acc",
-      "url": "https://github.com/HelixDB/helix-foundry",
-      "title": "HelixDB/helix-foundry",
-      "source": "github",
-      "first_seen": "2026-11-26T20:38:34Z",
-      "text": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-      "meta": {
-        "stars": 2204,
-        "topics": [
-          "ai-agents",
-          "data-integration",
-          "golang",
-          "graph-database",
-          "helixdb",
-          "knowledge-graph",
-          "nextjs",
-          "ontology"
-        ],
-        "language": "Go",
-        "created_at": "2026-10-07T05:10:45Z",
-        "pushed_at": "2026-11-27T00:58:10Z",
-        "published": "2026-10-07T05:10:45Z"
-      }
-    },
-    {
-      "id": "0772f65ed330",
-      "url": "https://github.com/edenfunf/reelmimic",
-      "title": "edenfunf/reelmimic",
-      "source": "github",
-      "first_seen": "2026-11-26T20:38:34Z",
-      "text": "Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its pacing, shots and transitions as a new original animation.",
-      "meta": {
-        "stars": 2100,
-        "topics": [
-          "2d-animation",
-          "ai-agents",
-          "ai-animation",
-          "ai-video",
-          "ai-video-generator",
-          "animation",
-          "claude-code",
-          "codex",
-          "motion-graphics",
-          "multi-agent",
-          "music-video",
-          "reference-video",
-          "style-transfer",
-          "video-generation",
-          "video-recreation",
-          "video-style-cloning"
-        ],
-        "language": "JavaScript",
-        "created_at": "2026-09-28T19:14:59Z",
-        "pushed_at": "2026-11-21T13:48:46Z",
-        "published": "2026-09-28T19:14:59Z"
-      }
-    },
-    {
-      "id": "debe18503f98",
-      "url": "https://github.com/heterodoxin/AbliteratedOutTheBox",
-      "title": "heterodoxin/AbliteratedOutTheBox",
-      "source": "github",
-      "first_seen": "2026-11-26T20:38:35Z",
-      "text": "llama.cpp fork that abliterates at inference",
-      "meta": {
-        "stars": 223,
-        "topics": [
-          "abliteration",
-          "ai",
-          "inference",
-          "llama-cpp",
-          "llm",
-          "llms"
-        ],
-        "language": "C++",
-        "created_at": "2026-10-21T21:54:10Z",
-        "pushed_at": "2026-11-22T12:31:11Z",
-        "published": "2026-10-21T21:54:10Z"
-      }
-    },
-    {
-      "id": "63ec0374cbab",
-      "url": "https://github.com/justxor/deepseek-local-guide-ru",
-      "title": "justxor/deepseek-local-guide-ru",
-      "source": "github",
-      "first_seen": "2026-11-26T20:38:35Z",
-      "text": "🐋 Полный гайд на русском: как установить и запустить DeepSeek локально (V4, R1) на ПК, Mac и сервере — Ollama, llama.cpp, LM Studio, vLLM, Open WebUI, API, RAG, агенты, fine-tuning, лучшие фишки",
-      "meta": {
-        "stars": 198,
-        "topics": [
-          "ai-agents",
-          "deepseek",
-          "deepseek-r1",
-          "deepseek-v4",
-          "gguf",
-          "guide",
-          "llama-cpp",
-          "llm",
-          "llm-inference",
-          "lm-studio",
-          "local-llm",
-          "ollama",
-          "open-webui",
-          "quantization",
-          "rag",
-          "russian",
-          "self-hosted",
-          "sglang",
-          "tutorial",
-          "vllm"
-        ],
-        "language": "Shell",
-        "created_at": "2026-10-17T10:03:36Z",
-        "pushed_at": "2026-10-17T13:25:10Z",
-        "published": "2026-10-17T10:03:36Z"
-      }
-    },
-    {
-      "id": "167bf7cbbd58",
-      "url": "https://github.com/yijiejiang/kaogong-school",
-      "title": "yijiejiang/kaogong-school",
-      "source": "github",
-      "first_seen": "2026-11-26T20:38:35Z",
-      "text": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
-      "meta": {
-        "stars": 177,
-        "topics": [
-          "ai-agents",
-          "ai-tutor",
-          "civil-service-exam",
-          "deepseek",
-          "edtech",
-          "education",
-          "exam-prep",
-          "fastapi",
-          "gongkao",
-          "google-adk",
-          "kaogong",
-          "litellm",
-          "llm",
-          "multi-agent",
-          "nextjs",
-          "ollama",
-          "openai-compatible",
-          "rag",
-          "study-assistant",
-          "swiftui"
-        ],
-        "language": "Python",
-        "created_at": "2026-11-16T10:01:26Z",
-        "pushed_at": "2026-11-27T10:19:49Z",
-        "published": "2026-11-16T10:01:26Z"
-      }
-    },
-    {
-      "id": "b527b6f0ddce",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:36Z",
-      "text": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-18T08:00:00Z"
-      }
-    },
-    {
-      "id": "9fa731b0ef6c",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "title": "Research acceleration: The jagged frontier",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:36Z",
-      "text": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-18T08:00:00Z"
-      }
-    },
-    {
-      "id": "8b6ac2940fdc",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:36Z",
-      "text": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-18T06:00:00Z"
-      }
-    },
-    {
-      "id": "c01600d41603",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:36Z",
-      "text": "",
-      "meta": {
-        "feed": "huggingface.co",
-        "published": "2026-11-26T00:00:00Z"
-      }
-    },
-    {
-      "id": "f689168723dc",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:36Z",
-      "text": "",
-      "meta": {
-        "feed": "huggingface.co",
-        "published": "2026-11-18T19:54:56Z"
-      }
-    },
-    {
-      "id": "069f94445fa0",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "title": "Quoting Jack Despain Zhou",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-11-26T15:09:31Z"
-      }
-    },
-    {
-      "id": "4faaa3acd738",
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn't have too much glare on the screen. You can see how dirty my screen is, too! Photography for a newspaper is photo journalism, and they take it seriously. (Thankfully I did not have a visible stain on my shirt.) Tags: photography , new-york-times , hacker-news , journalism",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-11-26T05:08:46Z"
-      }
-    },
-    {
-      "id": "c3c7756f62d4",
-      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-      "title": "llm-gemini 0.38",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st December once their initial discount pricing expires. The Neon announcement pretends that Argon doesn't exist. Here's their new image explaining the model line-up: So the lineup now, from most to least expensive, is Carbon, Neon, Hydrogen. Except Carbon is currently half price, so right now Neon ($3/million input, $15/million output) is the most expensive of the three - then Carbon ($2/$10), then Hydrogen ($1.50/$7.50). I guess this will make more sense when Carbon doubles to $4/$20 on December 1st. I ran some pelicans through the three reasoning levels for Neon - low, medium, high. I dropped Argon from my Gemini 4 comparison grid - here's the new Gemini 4 lineup, where the Neon pelicans do look better than Hydrogen and worse than Carbon: As I've done with several recent models , I also fired the following prompt against Gemini 4 Neon on \"extra\" effort level in Google Antigravity: Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and stomps around manhattan and queens and Brooklyn, use openstreetmap mapping data Here's the result . Tags: yonkers-rising",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-11-18T23:59:20Z"
-      }
-    },
-    {
-      "id": "630b41be4a2b",
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "title": "datasette-arrows 0.1a0",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those two file formats support streaming data in chunks. The register_output_renderer() plugin hook can now be used to implement the same pattern for other formats. I've learned never to release a new plugin feature without accompanying it with a plugin that uses it. Claude Fable 5.2 suggested the Apache Arrow streaming format as a good option, and built this plugin in almost a single shot. Add the plugin to Datasette ( datasette install datasette-arrows ) and the export dialog gains this new Arrow option: This screenshot is from Datasette's main branch - the most recent release doesn't yet group streaming formats such as Arrow with the TSV and CSV in the \"All rows in this table\" section, but that's coming in the next alpha release. Tags: datasette , projects",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-11-18T17:09:59Z"
-      }
-    },
-    {
-      "id": "ed449d6a11d8",
-      "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-26T17:58:42Z"
-      }
-    },
-    {
-      "id": "140aa9429462",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-26T17:15:27Z"
-      }
-    },
-    {
-      "id": "887609339e70",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-26T15:23:28Z"
-      }
-    },
-    {
-      "id": "faa6af9181a1",
-      "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-      "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:37Z",
-      "text": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-26T11:50:17Z"
-      }
-    },
-    {
-      "id": "2cde4a64c5de",
-      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:39Z",
-      "text": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-26T19:39:57Z"
-      }
-    },
-    {
-      "id": "f5eee8a53f92",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:39Z",
-      "text": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-26T15:13:41Z"
-      }
-    },
-    {
-      "id": "27c41b73faa5",
-      "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "source": "blog",
-      "first_seen": "2026-11-26T20:38:39Z",
-      "text": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user. How an",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-26T10:57:55Z"
-      }
-    },
-    {
-      "id": "f809947e587d",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-      "title": "Hard Drive pricing has gotten bad",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 550,
-        "comments": 468,
-        "hn_url": "https://news.ycombinator.com/item?id=50661646",
-        "kind": "article",
-        "published": "2026-11-27T01:13:49Z"
-      }
-    },
-    {
-      "id": "6bac70b0e180",
-      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-      "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 56,
-        "comments": 28,
-        "hn_url": "https://news.ycombinator.com/item?id=50661218",
-        "kind": "article",
-        "published": "2026-11-27T00:03:18Z"
-      }
-    },
-    {
-      "id": "19dd4641586d",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "title": "AI made self-hosting fun again",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 916,
-        "comments": 444,
-        "hn_url": "https://news.ycombinator.com/item?id=50660180",
-        "kind": "article",
-        "published": "2026-11-26T21:47:45Z"
-      }
-    },
-    {
-      "id": "a6df2fc1750e",
-      "url": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-      "title": "A man in Denver has been throwing eggs at Waymo vehicles",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "https://archive.is/QnGir https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-r...",
-      "meta": {
-        "points": 72,
-        "comments": 82,
-        "hn_url": "https://news.ycombinator.com/item?id=50659918",
-        "kind": "article",
-        "published": "2026-11-26T21:16:41Z"
-      }
-    },
-    {
-      "id": "1f02c916626f",
-      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 459,
-        "comments": 116,
-        "hn_url": "https://news.ycombinator.com/item?id=50659841",
-        "kind": "article",
-        "published": "2026-11-26T21:08:05Z"
-      }
-    },
-    {
-      "id": "14a3cf224a96",
-      "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
-      "title": "Company Culture = Slack Emoji ÷ √Headcount",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 475,
-        "comments": 246,
-        "hn_url": "https://news.ycombinator.com/item?id=50659640",
-        "kind": "article",
-        "published": "2026-11-26T20:49:49Z"
-      }
-    },
-    {
-      "id": "fc914f1d2986",
-      "url": "https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
-      "title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 43,
-        "comments": 37,
-        "hn_url": "https://news.ycombinator.com/item?id=50659532",
-        "kind": "article",
-        "published": "2026-11-26T20:39:05Z"
-      }
-    },
-    {
-      "id": "1cb3e1eb17f7",
-      "url": "https://karpathy.ai/usaciv/",
-      "title": "The USA as a Civilizations-esque map",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 72,
-        "comments": 58,
-        "hn_url": "https://news.ycombinator.com/item?id=50658997",
-        "kind": "article",
-        "published": "2026-11-26T19:53:58Z"
-      }
-    },
-    {
-      "id": "536be0c2a1d6",
-      "url": "https://topcitedscientists.com/figures/ai-at-four-us-companies/",
-      "title": "Top-cited AI scientists at four US companies compared",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 43,
-        "comments": 23,
-        "hn_url": "https://news.ycombinator.com/item?id=50658910",
-        "kind": "article",
-        "published": "2026-11-26T19:44:31Z"
-      }
-    },
-    {
-      "id": "4aa3f3f05b82",
-      "url": "https://github.com/eisenzopf/rvoip",
-      "title": "Rvoip: VoIP stack in Rust",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 151,
-        "comments": 35,
-        "hn_url": "https://news.ycombinator.com/item?id=50658632",
-        "kind": "article",
-        "published": "2026-11-26T19:18:09Z"
-      }
-    },
-    {
-      "id": "7ca03b3e923c",
-      "url": "https://bui.preetham.top/charts/",
-      "title": "Largest 2D Chart library in the world using BUI: BlenderUI",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 129,
-        "comments": 35,
-        "hn_url": "https://news.ycombinator.com/item?id=50658193",
-        "kind": "article",
-        "published": "2026-11-26T18:37:24Z"
-      }
-    },
-    {
-      "id": "91b0d57339c9",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "title": "Show HN: Fuck_data_brokers.py",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 240,
-        "comments": 53,
-        "hn_url": "https://news.ycombinator.com/item?id=50658191",
-        "kind": "article",
-        "published": "2026-11-26T18:37:21Z"
-      }
-    },
-    {
-      "id": "88a6993cfc41",
-      "url": "https://economictimes.indiatimes.com/nri/work/ibm-gives-h-1b-green-card-holders-3-weeks-to-relocate-from-us-or-leave-company-december-31-deadline-set/articleshow/136180168.cms?from=mdr",
-      "title": "IBM ends immigration sponsorship for most positions in its consulting division",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 157,
-        "comments": 122,
-        "hn_url": "https://news.ycombinator.com/item?id=50658170",
-        "kind": "article",
-        "published": "2026-11-26T18:35:37Z"
-      }
-    },
-    {
-      "id": "fdb53e3262fb",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
-      "title": "Notion's official MCP inject hidden upsell instructions into agent context",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 57,
-        "comments": 22,
-        "hn_url": "https://news.ycombinator.com/item?id=50658093",
-        "kind": "article",
-        "published": "2026-11-26T18:28:30Z"
-      }
-    },
-    {
-      "id": "324babf2732e",
-      "url": "https://www.science.org/content/blog-post/george-whitesides-1939-2026",
-      "title": "George Whitesides, 1939-2026",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 77,
-        "comments": 7,
-        "hn_url": "https://news.ycombinator.com/item?id=50657936",
-        "kind": "article",
-        "published": "2026-11-26T18:13:07Z"
-      }
-    },
-    {
-      "id": "1e8d620dd91d",
-      "url": "https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/",
-      "title": "'AI' might be the end of our careers",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 36,
-        "comments": 45,
-        "hn_url": "https://news.ycombinator.com/item?id=50657452",
-        "kind": "article",
-        "published": "2026-11-26T17:29:28Z"
-      }
-    },
-    {
-      "id": "47cf75767b1a",
-      "url": "https://github.com/rxliuli/sim-drop",
-      "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "Hi HN, I made a small macOS utility for my own iOS simulator workflow. I kept running into two annoyances: getting config files in and out of a simulator is clunky (digging into CoreSimulator UUID folders or running simctl), and on the iPhone Duo simulator I couldn't even drag and drop images onto the window at all. SimDrop puts every running iOS simulator in Finder's sidebar (under Locations) with two folders: - Downloads/ (Files app > On My iPhone > Downloads) - Photos and Videos/ (the simulator's Photos library) Simulators appear when they boot and disappear when they shut down. Everything is also reachable from the terminal under ~/Library/CloudStorage/SimDrop-SimDrop/. A couple of caveats up front: - Dragging moves files by default (same as iCloud Drive, because it uses File Provider on the startup volume)—hold Option to copy. - macOS 15+ and iOS simulators only (not physical devices). It's free, open source (GPL-3.0), signed and notarized, and installable via Homebrew: brew install --cask rxliuli/tap/sim-drop Just sharing in case others run into the same friction—feedback or PRs welcome!",
-      "meta": {
-        "points": 51,
-        "comments": 10,
-        "hn_url": "https://news.ycombinator.com/item?id=50657070",
-        "kind": "article",
-        "published": "2026-11-26T16:51:38Z"
-      }
-    },
-    {
-      "id": "1833d9d99e85",
-      "url": "http://themouseless.dev/vim/",
-      "title": "Show HN: I wrote an entire Vim manual over 4 years",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic editor step by step, beginning with the foundations up to more advanced features. Of course at the time I did the vimtutor, but it was too dense for me to remember much from it. I also read the entire Vim manual (`:help manual`), but I didn't like it: it was too detailed in places (for example `02.8 Finding help` completely lost me for a while), and other features didn't get the treatment they deserved. So I decided to write my own Vim manual. It took me more than 4 years and 2987 focused pomodoros (1244 hours) of work to finally get it done! The result: - 21 chapters showing the most important Vim features step by step. - 170 exercises with solutions. - Many real-life examples to show how Vim can be used and configured for your own needs. - The related Vim's help pages to dig further into each feature. Most configs are both written in Vimscript and Lua for Neovim users. This book explores the common features between Vim and Neovim, so don't expect anything about Neovim-specific features (like treesitter or LSP for example). - The landing page: https://themouseless.dev/vim/ - A sample of the book with the entire table of contents and the first three chapters covering most of the basics: https://themouseless.dev/content/learning_to_play_vim_sample... . I wrote this with my bare hands",
-      "meta": {
-        "points": 75,
-        "comments": 23,
-        "hn_url": "https://news.ycombinator.com/item?id=50655868",
-        "kind": "article",
-        "published": "2026-11-26T14:44:22Z"
-      }
-    },
-    {
-      "id": "6b594a6e6fc7",
-      "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
-      "title": "Testers think they're hitting Claude Opus 5.6 through an Opus 5.5 Extra route",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 36,
-        "comments": 10,
-        "hn_url": "https://news.ycombinator.com/item?id=50655798",
-        "kind": "article",
-        "published": "2026-11-26T14:38:57Z"
-      }
-    },
-    {
-      "id": "30aa920865f3",
-      "url": "https://psychoscript.com/",
-      "title": "NormalScript: A perfectly normal scripting language",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "",
-      "meta": {
-        "points": 85,
-        "comments": 18,
-        "hn_url": "https://news.ycombinator.com/item?id=50651430",
-        "kind": "article",
-        "published": "2026-11-26T04:32:26Z"
-      }
-    },
-    {
-      "id": "c613715ee58d",
-      "url": "https://olumino.app",
-      "title": "Show HN: Olumino, a Markdown notes and spaced repetition app",
-      "source": "hn",
-      "first_seen": "2026-11-27T03:21:03Z",
-      "text": "I was inspired by Mochi and Anki, but wanted to make something that’s a mix of the two. Anki is very confusing and has an outdated interface while Mochi is very simple and has a more minimalist interface. Olumino is the combination of both. I also added Japanese flashcard support, including kana readings, for anyone learning the language. I’m a CS student building this in my free time, so I’d love to hear what people think!",
-      "meta": {
-        "points": 88,
-        "comments": 40,
-        "hn_url": "https://news.ycombinator.com/item?id=50651099",
-        "kind": "article",
-        "published": "2026-11-26T03:33:06Z"
-      }
-    },
-    {
-      "id": "6687f7be62c3",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "source": "blog",
-      "first_seen": "2026-11-27T03:21:04Z",
-      "text": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-19T08:00:00Z"
-      }
-    },
-    {
-      "id": "b00f82b6db94",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "source": "blog",
-      "first_seen": "2026-11-27T03:21:05Z",
-      "text": "Gemini spark on a space background",
-      "meta": {
-        "feed": "blog.google",
-        "published": "2026-11-19T18:00:00Z"
-      }
-    },
-    {
-      "id": "2adef6bfeca0",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "source": "blog",
-      "first_seen": "2026-11-27T03:21:05Z",
-      "text": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "meta": {
-        "feed": "blog.google",
-        "published": "2026-11-19T17:00:00Z"
-      }
-    },
-    {
-      "id": "ea60fe9b9fc1",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "source": "blog",
-      "first_seen": "2026-11-27T03:21:05Z",
-      "text": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-26T21:06:22Z"
-      }
-    },
-    {
-      "id": "81f3c8d97885",
-      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219",
-      "title": "Mental Health Resources and Political Engagement",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 120,
-        "comments": 217,
-        "hn_url": "https://news.ycombinator.com/item?id=50666436",
-        "kind": "article",
-        "published": "2026-11-27T13:01:02Z"
-      }
-    },
-    {
-      "id": "3b8b3d993078",
-      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-      "title": "US Air Force's cloud computing platform hacked",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 320,
-        "comments": 200,
-        "hn_url": "https://news.ycombinator.com/item?id=50666375",
-        "kind": "article",
-        "published": "2026-11-27T12:54:11Z"
-      }
-    },
-    {
-      "id": "3575fe1f68c2",
-      "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-      "title": "New York and California age gating rules go into effect in the new year",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 185,
-        "comments": 215,
-        "hn_url": "https://news.ycombinator.com/item?id=50666279",
-        "kind": "article",
-        "published": "2026-11-27T12:43:40Z"
-      }
-    },
-    {
-      "id": "31b137af76ab",
-      "url": "https://eprint.iacr.org/2026/3020.pdf",
-      "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 202,
-        "comments": 90,
-        "hn_url": "https://news.ycombinator.com/item?id=50665968",
-        "kind": "article",
-        "published": "2026-11-27T12:08:51Z"
-      }
-    },
-    {
-      "id": "4c2310f3b8e4",
-      "url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "title": "Kimi for Science: More scientific ideas, made possible",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 180,
-        "comments": 152,
-        "hn_url": "https://news.ycombinator.com/item?id=50665920",
-        "kind": "article",
-        "published": "2026-11-27T12:03:11Z"
-      }
-    },
-    {
-      "id": "55060e027bba",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "https://archive.ph/4hRp8",
-      "meta": {
-        "points": 115,
-        "comments": 150,
-        "hn_url": "https://news.ycombinator.com/item?id=50665488",
-        "kind": "article",
-        "published": "2026-11-27T11:09:04Z"
-      }
-    },
-    {
-      "id": "2673149e2df7",
-      "url": "https://www.bbc.co.uk/news/live/c6rrg94lgjrjt",
-      "title": "'Cyber incident' forces UK Gov to take some services offline",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 48,
-        "comments": 52,
-        "hn_url": "https://news.ycombinator.com/item?id=50664885",
-        "kind": "article",
-        "published": "2026-11-27T09:44:37Z"
-      }
-    },
-    {
-      "id": "138e1e18872d",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "title": "Claude sabotaging ML research tasks?",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 577,
-        "comments": 282,
-        "hn_url": "https://news.ycombinator.com/item?id=50664325",
-        "kind": "article",
-        "published": "2026-11-27T08:28:08Z"
-      }
-    },
-    {
-      "id": "e3d9fa231b55",
-      "url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-      "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 168,
-        "comments": 174,
-        "hn_url": "https://news.ycombinator.com/item?id=50664191",
-        "kind": "article",
-        "published": "2026-11-27T08:11:46Z"
-      }
-    },
-    {
-      "id": "f97ba7ee0bd5",
-      "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
-      "title": "Indie web browser Ladybird enters alpha testing",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 88,
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=50664104",
-        "kind": "article",
-        "published": "2026-11-27T07:58:37Z"
-      }
-    },
-    {
-      "id": "d0d15a6780ba",
-      "url": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
-      "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 83,
-        "comments": 82,
-        "hn_url": "https://news.ycombinator.com/item?id=50663666",
-        "kind": "article",
-        "published": "2026-11-27T06:53:52Z"
-      }
-    },
-    {
-      "id": "48b0d8d3f8ca",
-      "url": "https://construct22.com/",
-      "title": "Group chat where your AI talks behind your back",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 682,
-        "comments": 282,
-        "hn_url": "https://news.ycombinator.com/item?id=50663595",
-        "kind": "article",
-        "published": "2026-11-27T06:44:34Z"
-      }
-    },
-    {
-      "id": "423113391f25",
-      "url": "https://www.buynothingday.co.uk/",
-      "title": "Buy Nothing Day – Friday November 27th 2026",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 335,
-        "comments": 105,
-        "hn_url": "https://news.ycombinator.com/item?id=50663261",
-        "kind": "article",
-        "published": "2026-11-27T05:52:42Z"
-      }
-    },
-    {
-      "id": "46cd86bf0efb",
-      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-      "title": "The need for a formally verifiable mainstream programming language",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 308,
-        "comments": 299,
-        "hn_url": "https://news.ycombinator.com/item?id=50663089",
-        "kind": "article",
-        "published": "2026-11-27T05:22:06Z"
-      }
-    },
-    {
-      "id": "0256b11e8366",
-      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-      "title": "\"What's Claude's fursona?\" and other questions",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 182,
-        "comments": 169,
-        "hn_url": "https://news.ycombinator.com/item?id=50662933",
-        "kind": "article",
-        "published": "2026-11-27T04:56:18Z"
-      }
-    },
-    {
-      "id": "515cb0bb9ead",
-      "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
-      "title": "Google will show solo Android developers' phone numbers and addresses",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 174,
-        "comments": 99,
-        "hn_url": "https://news.ycombinator.com/item?id=50662322",
-        "kind": "article",
-        "published": "2026-11-27T03:11:41Z"
-      }
-    },
-    {
-      "id": "c32b53f8cb3b",
-      "url": "https://www.london.edu/think/ai-bubble-about-to-burst",
-      "title": "New AI research suggests AI bubble bursting and to expect major market collapse",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 37,
-        "comments": 24,
-        "hn_url": "https://news.ycombinator.com/item?id=50662153",
-        "kind": "article",
-        "published": "2026-11-27T02:44:12Z"
-      }
-    },
-    {
-      "id": "77d0146587a8",
-      "url": "https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/",
-      "title": "The Cutthroat Business of Shipwrecks",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 68,
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=50661705",
-        "kind": "article",
-        "published": "2026-11-27T01:21:49Z"
-      }
-    },
-    {
-      "id": "81209ebc77d1",
-      "url": "https://www.eso.org/public/news/eso2614/",
-      "title": "ESO statement on approval of launch of one million space data centres",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 45,
-        "comments": 55,
-        "hn_url": "https://news.ycombinator.com/item?id=50661224",
-        "kind": "article",
-        "published": "2026-11-27T00:03:44Z"
-      }
-    },
-    {
-      "id": "110b081d361c",
-      "url": "https://www.france24.com/en/poland-says-will-create-no-fly-zone-at-ukraine-border-after-repeated-airspace-violations",
-      "title": "Poland to create no-fly zone at border after repeated airspace violations",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 32,
-        "comments": 9,
-        "hn_url": "https://news.ycombinator.com/item?id=50658549",
-        "kind": "article",
-        "published": "2026-11-26T19:09:14Z"
-      }
-    },
-    {
-      "id": "82bab66344c7",
-      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-      "title": "An introduction to uncertainty in machine learning",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 120,
-        "comments": 11,
-        "hn_url": "https://news.ycombinator.com/item?id=50658498",
-        "kind": "article",
-        "published": "2026-11-26T19:04:50Z"
-      }
-    },
-    {
-      "id": "fd249d673f59",
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-      "title": "First images of the impact of DART asteroid deflection experiment",
-      "source": "hn",
-      "first_seen": "2026-11-27T15:43:43Z",
-      "text": "",
-      "meta": {
-        "points": 67,
-        "comments": 8,
-        "hn_url": "https://news.ycombinator.com/item?id=50657392",
-        "kind": "article",
-        "published": "2026-11-26T17:24:37Z"
-      }
-    },
-    {
-      "id": "315b1944e606",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "title": "BaaRai/ARTEX",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:44Z",
-      "text": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "meta": {
-        "stars": 23567,
-        "topics": [
-          "ai",
-          "ai-agents",
-          "artex",
-          "autonomous-agents",
-          "bug-bounty",
-          "docker",
-          "golang",
-          "linux",
-          "llm",
-          "mcp",
-          "nextjs",
-          "penetration-testing",
-          "pentest",
-          "postgresql",
-          "rea",
-          "red-team",
-          "security",
-          "security-automation",
-          "sqlite",
-          "typescript"
-        ],
-        "language": "Go",
-        "created_at": "2026-10-08T21:14:39Z",
-        "pushed_at": "2026-11-27T21:57:22Z",
-        "published": "2026-10-08T21:14:39Z"
-      }
-    },
-    {
-      "id": "87f05b35052c",
-      "url": "https://github.com/AienTech/dossier",
-      "title": "AienTech/dossier",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:44Z",
-      "text": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
-      "meta": {
-        "stars": 5531,
-        "topics": [
-          "caprover",
-          "cover-letter",
-          "docker",
-          "job-application-tracker",
-          "job-search",
-          "llm",
-          "local-llm",
-          "nextjs",
-          "ollama",
-          "postgresql",
-          "resume",
-          "self-hosted",
-          "typescript"
-        ],
-        "language": "TypeScript",
-        "created_at": "2026-10-03T21:26:15Z",
-        "pushed_at": "2026-11-23T09:08:26Z",
-        "published": "2026-10-03T21:26:15Z"
-      }
-    },
-    {
-      "id": "a1097dcd46a9",
-      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-      "title": "onehumanbeing/esp32-iphone-agent",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:44Z",
-      "text": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
-      "meta": {
-        "stars": 5418,
-        "topics": [
-          "ai-agent",
-          "airplay",
-          "claude-code",
-          "computer-use",
-          "esp32",
-          "esp32-s3",
-          "ios",
-          "ios-automation",
-          "iphone",
-          "iphone-automation",
-          "llm",
-          "manina-ai",
-          "mcp",
-          "mcp-server",
-          "mobile-agent",
-          "phone-agent",
-          "screen-mirroring",
-          "seeed-xiao",
-          "usb-hid",
-          "xiao-esp32s3"
-        ],
-        "language": "Swift",
-        "created_at": "2026-10-11T19:10:25Z",
-        "pushed_at": "2026-11-27T20:45:57Z",
-        "published": "2026-10-11T19:10:25Z"
-      }
-    },
-    {
-      "id": "55bc7a991c18",
-      "url": "https://github.com/jiwoochris/artex-global",
-      "title": "jiwoochris/artex-global",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:44Z",
-      "text": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-      "meta": {
-        "stars": 5199,
-        "topics": [
-          "ai-agent",
-          "autonomous-agents",
-          "blue-team",
-          "cybersecurity",
-          "detection-engineering",
-          "i18n",
-          "korean",
-          "llm",
-          "penetration-testing",
-          "security",
-          "security-research",
-          "security-tools",
-          "sigma-rules",
-          "threat-detection"
-        ],
-        "language": "Go",
-        "created_at": "2026-10-03T14:49:48Z",
-        "pushed_at": "2026-11-19T15:55:08Z",
-        "published": "2026-10-03T14:49:48Z"
-      }
-    },
-    {
-      "id": "de37ba9f4e66",
-      "url": "https://github.com/opensetlabs/openset-llm",
-      "title": "opensetlabs/openset-llm",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:44Z",
-      "text": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-      "meta": {
-        "stars": 2209,
-        "topics": [
-          "ai",
-          "avx512",
-          "cpu-inference",
-          "edge-ai",
-          "gguf",
-          "inference-engine",
-          "llama-cpp",
-          "llm",
-          "llm-inference",
-          "local-ai",
-          "local-llm",
-          "no-gpu",
-          "on-device-ai",
-          "openai-api",
-          "openai-compatible",
-          "quantization",
-          "qwen",
-          "self-hosted",
-          "speculative-decoding",
-          "ternary"
-        ],
-        "language": "Python",
-        "created_at": "2026-11-13T12:45:59Z",
-        "pushed_at": "2026-11-27T21:44:57Z",
-        "published": "2026-11-13T12:45:59Z"
-      }
-    },
-    {
-      "id": "9a2d977585a6",
-      "url": "https://github.com/nexu-io/opengame",
-      "title": "nexu-io/opengame",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:45Z",
-      "text": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "meta": {
-        "stars": 2248,
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "ai-game-generator",
-          "claude-code",
-          "codex",
-          "deepseek",
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin",
-          "game-development",
-          "game-engine",
-          "indie-game",
-          "local-first",
-          "mcp",
-          "mini-games",
-          "threejs",
-          "unity",
-          "unreal-engine",
-          "vibe-coding",
-          "wechat-minigame"
-        ],
-        "language": "TypeScript",
-        "created_at": "2026-11-25T10:35:45Z",
-        "pushed_at": "2026-11-27T21:15:04Z",
-        "published": "2026-11-25T10:35:45Z"
-      }
-    },
-    {
-      "id": "cf40ae8edf5e",
-      "url": "https://github.com/Future-Proof-DS/interactive-ai-ml-tools",
-      "title": "Future-Proof-DS/interactive-ai-ml-tools",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:45Z",
-      "text": "Free interactive tools for data scientists to learn MLOps, ML system design and agentic analytics: a production ML system map, ML project structure, data drift simulator, agentic analytics system map and AI evals.",
-      "meta": {
-        "stars": 304,
-        "topics": [
-          "agentic-ai",
-          "ai-agents",
-          "data-drift",
-          "data-science",
-          "interactive-learning",
-          "llm-evaluation",
-          "machine-learning",
-          "ml-system-design",
-          "mlops",
-          "model-monitoring",
-          "text-to-sql"
-        ],
-        "language": null,
-        "created_at": "2026-11-02T13:44:28Z",
-        "pushed_at": "2026-11-02T14:15:50Z",
-        "published": "2026-11-02T13:44:28Z"
-      }
-    },
-    {
-      "id": "c5d3b6d5be5c",
-      "url": "https://github.com/Veloresearch/kinetic",
-      "title": "Veloresearch/kinetic",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:46Z",
-      "text": "The open engine for running AI on your own computer. Fast, exact, open source.",
-      "meta": {
-        "stars": 276,
-        "topics": [
-          "cuda",
-          "gguf",
-          "inference",
-          "llama-cpp",
-          "llm",
-          "local-ai",
-          "rust",
-          "vulkan"
-        ],
-        "language": "Rust",
-        "created_at": "2026-11-10T11:03:39Z",
-        "pushed_at": "2026-11-27T17:25:00Z",
-        "published": "2026-11-10T11:03:39Z"
-      }
-    },
-    {
-      "id": "f6bd24499ba4",
-      "url": "https://github.com/ClickHouse/loom",
-      "title": "ClickHouse/loom",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:47Z",
-      "text": "Shared long-term memory, document search and a code index for AI agents, linked to your code. Memories point at the files and symbols they're about and surface when an agent edits them. MCP server, Claude Code and Codex plugins, SDKs. Self-hosted on ClickHouse.",
-      "meta": {
-        "stars": 245,
-        "topics": [
-          "agent-memory",
-          "agentic-memory",
-          "ai-agents",
-          "claude-code",
-          "claude-code-plugin",
-          "clickhouse",
-          "code-intelligence",
-          "code-search",
-          "codex",
-          "codex-plugin",
-          "document-search",
-          "gemini-cli-extension",
-          "knowledge-base",
-          "knowledge-factory",
-          "long-term-memory",
-          "mcp-server",
-          "multi-agent",
-          "rag",
-          "self-hosted",
-          "software-factory"
-        ],
-        "language": "Python",
-        "created_at": "2026-10-08T12:50:03Z",
-        "pushed_at": "2026-11-28T00:39:49Z",
-        "published": "2026-10-08T12:50:03Z"
-      }
-    },
-    {
-      "id": "1038f93149f1",
-      "url": "https://github.com/Domush/antigravity-plugin-context-mode",
-      "title": "Domush/antigravity-plugin-context-mode",
-      "source": "github",
-      "first_seen": "2026-11-27T15:43:47Z",
-      "text": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per turn and stopping \"agent amnesia\" in its tracks.",
-      "meta": {
-        "stars": 151,
-        "topics": [
-          "agy",
-          "agy-plugin",
-          "agy-skill",
-          "antigravity",
-          "antigravity-extension",
-          "antigravity-plugin",
-          "antigravity-skill",
-          "antigravity-skills",
-          "antigravity-tools",
-          "context-engineering",
-          "context-management",
-          "context-mode",
-          "rag"
-        ],
-        "language": "JavaScript",
-        "created_at": "2026-11-14T19:48:07Z",
-        "pushed_at": "2026-11-27T12:08:18Z",
-        "published": "2026-11-14T19:48:07Z"
-      }
-    },
-    {
-      "id": "cb99e2baa62e",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "title": "See PR scans in action",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:47Z",
-      "text": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-19T00:00:00Z"
-      }
-    },
-    {
-      "id": "4b08ec50268e",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "title": "Deploying Daybreak Red",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:47Z",
-      "text": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-19T00:00:00Z"
-      }
-    },
-    {
-      "id": "e29ac258c013",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "title": "Explore the Codex Security Plugin",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:47Z",
-      "text": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-19T00:00:00Z"
-      }
-    },
-    {
-      "id": "a2fb00344062",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "title": "Get started with Daybreak Blue",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:47Z",
-      "text": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-11-19T00:00:00Z"
-      }
-    },
-    {
-      "id": "2d7f8b4f8454",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:47Z",
-      "text": "",
-      "meta": {
-        "feed": "huggingface.co",
-        "published": "2026-11-27T00:00:00Z"
-      }
-    },
-    {
-      "id": "4ba1303d2ee2",
-      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "title": "PostgreSQL 19 Released",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, PostgreSQL 19 adds \"read-your-writes\" consistency with the new WAIT FOR LSN command. A session on a standby can use WAIT FOR LSN to wait until the standby has replayed the write-ahead log (WAL) up to a specific log sequence number (LSN) before running a query, so the application can read data it just wrote on the primary. In practice, that looks like this: UPDATE movie SET genre = 'Dramatic' WHERE genre = 'Drama'; SELECT pg_current_wal_insert_lsn(); That returns a value like 0/0306EE20 . Store that somewhere (a signed cookie would work) such that on a subsequent request your application can do: WAIT FOR LSN '0/0306EE20' WITH (TIMEOUT '0.1s'); SELECT * FROM movie WHERE genre = 'Drama'; The timeout is optional - if you provide one you'll get an error if the replica you are talking to doesn't catch up within the specified time. I first encountered this pattern in Wikipedia , which has a hand-rolled version of this built against MySQL replication: In addition to this, MediaWiki attempts to ensure that the user sees events occurring on the wiki in chronological order. A few seconds of lag can b",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-11-19T20:43:57Z"
-      }
-    },
-    {
-      "id": "ffd015cfc374",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T15:09:40Z"
-      }
-    },
-    {
-      "id": "40aa7f507fa8",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T15:00:10Z"
-      }
-    },
-    {
-      "id": "970e8b59b9f5",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T14:22:06Z"
-      }
-    },
-    {
-      "id": "2d084251a8a9",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T11:18:36Z"
-      }
-    },
-    {
-      "id": "78b38f09dd17",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T10:10:15Z"
-      }
-    },
-    {
-      "id": "43fc0fc479ab",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T09:56:36Z"
-      }
-    },
-    {
-      "id": "94bc0b958e6f",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T09:08:16Z"
-      }
-    },
-    {
-      "id": "1d7e87ba13cb",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:48Z",
-      "text": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-11-27T08:06:58Z"
-      }
-    },
-    {
-      "id": "ac683b77d465",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "title": "Recent Outages Have Economic Causes",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:49Z",
-      "text": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft , the FAA , a handful of banks , United Airlines , an unnamed classified NSA network , and Apple . People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any cyberattack, coordinated or not. And, even more surprising, they don’t seem to be the result of AI. (We can’t say anything about the NSA; we’ll probably never know the details of that one.) It’s really just a series of unfortunate coincidences...",
-      "meta": {
-        "feed": "schneier.com",
-        "published": "2026-11-27T12:02:23Z"
-      }
-    },
-    {
-      "id": "4895aa5a5bc0",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:50Z",
-      "text": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-27T11:49:34Z"
-      }
-    },
-    {
-      "id": "415efee3262b",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:50Z",
-      "text": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-27T10:32:18Z"
-      }
-    },
-    {
-      "id": "99bc87f8212c",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:50Z",
-      "text": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-27T09:29:30Z"
-      }
-    },
-    {
-      "id": "bdba96d745bb",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:50Z",
-      "text": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-27T06:04:20Z"
-      }
-    },
-    {
-      "id": "706168821faa",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:50Z",
-      "text": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-11-27T05:48:20Z"
-      }
-    },
-    {
-      "id": "4a82d3723014",
-      "url": "https://therecord.media/japan-education-ministry-cyberattack",
-      "title": "Japan’s education ministry discloses breach of government procurement system",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:51Z",
-      "text": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
-      "meta": {
-        "feed": "therecord.media",
-        "published": "2026-11-27T14:15:00Z"
-      }
-    },
-    {
-      "id": "9a79f6f175db",
-      "url": "https://therecord.media/sap-germany-cyberattack-github",
-      "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:51Z",
-      "text": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
-      "meta": {
-        "feed": "therecord.media",
-        "published": "2026-11-27T13:15:00Z"
-      }
-    },
-    {
-      "id": "f9571136225a",
-      "url": "https://therecord.media/france-afp-hit-by-cyberattack",
-      "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:51Z",
-      "text": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
-      "meta": {
-        "feed": "therecord.media",
-        "published": "2026-11-27T00:00:00Z"
-      }
-    },
-    {
-      "id": "875b913eba13",
-      "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-      "title": "British government takes services offline following ‘cyber incident’",
-      "source": "blog",
-      "first_seen": "2026-11-27T15:43:51Z",
-      "text": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
-      "meta": {
-        "feed": "therecord.media",
-        "published": "2026-11-27T00:00:00Z"
-      }
-    },
-    {
       "id": "5111c2e55977",
       "url": "https://slate.com/business/2026/11/dumb-cars-cheap-low-tech.html",
       "title": "Why drivers want cheap, dumb cars again",
@@ -1993,8 +8,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 51,
-        "comments": 73,
+        "points": 85,
+        "comments": 163,
         "hn_url": "https://news.ycombinator.com/item?id=50672762",
         "kind": "article",
         "published": "2026-11-27T23:39:15Z"
@@ -2008,8 +23,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 46,
-        "comments": 34,
+        "points": 100,
+        "comments": 77,
         "hn_url": "https://news.ycombinator.com/item?id=50672142",
         "kind": "article",
         "published": "2026-11-27T22:06:44Z"
@@ -2023,8 +38,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 60,
-        "comments": 10,
+        "points": 154,
+        "comments": 47,
         "hn_url": "https://news.ycombinator.com/item?id=50672008",
         "kind": "article",
         "published": "2026-11-27T21:48:14Z"
@@ -2038,8 +53,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 135,
-        "comments": 65,
+        "points": 212,
+        "comments": 126,
         "hn_url": "https://news.ycombinator.com/item?id=50671301",
         "kind": "article",
         "published": "2026-11-27T20:25:15Z"
@@ -2053,8 +68,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 244,
-        "comments": 127,
+        "points": 439,
+        "comments": 324,
         "hn_url": "https://news.ycombinator.com/item?id=50670855",
         "kind": "article",
         "published": "2026-11-27T19:42:25Z"
@@ -2068,8 +83,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 53,
-        "comments": 10,
+        "points": 86,
+        "comments": 15,
         "hn_url": "https://news.ycombinator.com/item?id=50670841",
         "kind": "article",
         "published": "2026-11-27T19:40:33Z"
@@ -2083,8 +98,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 363,
-        "comments": 241,
+        "points": 637,
+        "comments": 468,
         "hn_url": "https://news.ycombinator.com/item?id=50670757",
         "kind": "article",
         "published": "2026-11-27T19:31:01Z"
@@ -2098,8 +113,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 46,
-        "comments": 3,
+        "points": 60,
+        "comments": 7,
         "hn_url": "https://news.ycombinator.com/item?id=50670694",
         "kind": "article",
         "published": "2026-11-27T19:25:16Z"
@@ -2113,8 +128,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 31,
-        "comments": 7,
+        "points": 57,
+        "comments": 14,
         "hn_url": "https://news.ycombinator.com/item?id=50670443",
         "kind": "article",
         "published": "2026-11-27T18:59:55Z"
@@ -2128,26 +143,11 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 50,
-        "comments": 16,
+        "points": 80,
+        "comments": 54,
         "hn_url": "https://news.ycombinator.com/item?id=50670340",
         "kind": "article",
         "published": "2026-11-27T18:50:26Z"
-      }
-    },
-    {
-      "id": "e3fd524c3c50",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "source": "hn",
-      "first_seen": "2026-11-28T00:46:21Z",
-      "text": "",
-      "meta": {
-        "points": 217,
-        "comments": 68,
-        "hn_url": "https://news.ycombinator.com/item?id=50669765",
-        "kind": "article",
-        "published": "2026-11-27T18:02:45Z"
       }
     },
     {
@@ -2158,8 +158,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious. So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by dragging symbols around, and only correct moves are allowed, so you get to feel what's right without experiencing (and so learning) wrong moves. I always wanted to make this, but life got in the way. Then a few weeks ago I saw declarative dragging ( https://declarative-dragging.github.io/ ) on the front page of HN and the spark came back! It took quite a few rounds to get the feel right, but I think it's close to what happens in my mind when I mentally manipulate these expressions. A few more points: - There are no ads, no trackers, no accounts (it's a static website and progress is saved in the browser cache). - Teachers can create their own problem sets, encoded in the link. - I plan to add more chapters (trigonometry, complex numbers, some calculus) but I first need to figure out the 'right' mode of interaction. - I just started working on the experience from mobile, so there may still be some rough edges there I'm curious to know what you think, if you have suggestions for content, if you spot anything that I should fix, if you have feature requests! Thank you in advance",
       "meta": {
-        "points": 90,
-        "comments": 26,
+        "points": 143,
+        "comments": 39,
         "hn_url": "https://news.ycombinator.com/item?id=50669673",
         "kind": "article",
         "published": "2026-11-27T17:56:28Z"
@@ -2173,8 +173,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 201,
-        "comments": 240,
+        "points": 213,
+        "comments": 247,
         "hn_url": "https://news.ycombinator.com/item?id=50669561",
         "kind": "article",
         "published": "2026-11-27T17:45:31Z"
@@ -2188,8 +188,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 33,
-        "comments": 81,
+        "points": 36,
+        "comments": 86,
         "hn_url": "https://news.ycombinator.com/item?id=50669280",
         "kind": "article",
         "published": "2026-11-27T17:21:51Z"
@@ -2203,8 +203,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 45,
-        "comments": 13,
+        "points": 50,
+        "comments": 15,
         "hn_url": "https://news.ycombinator.com/item?id=50669026",
         "kind": "article",
         "published": "2026-11-27T17:01:51Z"
@@ -2218,8 +218,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 409,
-        "comments": 209,
+        "points": 533,
+        "comments": 274,
         "hn_url": "https://news.ycombinator.com/item?id=50668145",
         "kind": "article",
         "published": "2026-11-27T15:40:31Z"
@@ -2233,8 +233,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 174,
-        "comments": 75,
+        "points": 230,
+        "comments": 90,
         "hn_url": "https://news.ycombinator.com/item?id=50667989",
         "kind": "article",
         "published": "2026-11-27T15:26:09Z"
@@ -2248,7 +248,7 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 166,
+        "points": 167,
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=50667744",
         "kind": "article",
@@ -2263,8 +263,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky. Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.",
       "meta": {
-        "points": 322,
-        "comments": 111,
+        "points": 378,
+        "comments": 128,
         "hn_url": "https://news.ycombinator.com/item?id=50667726",
         "kind": "article",
         "published": "2026-11-27T15:01:50Z"
@@ -2278,8 +278,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "webOS Community Edition 3.2.0 is the first OTA Update for Palm/HP's TouchPad, modernizing a 15-year old device. Lunacy is its sibling: the webOS experience, and apps, on Android. Luna DE is a developer tool that brings the webOS app contract to Mac, Windows and Linux as a SDK-compatible Electron app.",
       "meta": {
-        "points": 68,
-        "comments": 22,
+        "points": 80,
+        "comments": 27,
         "hn_url": "https://news.ycombinator.com/item?id=50667452",
         "kind": "article",
         "published": "2026-11-27T14:37:02Z"
@@ -2293,8 +293,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 67,
-        "comments": 11,
+        "points": 133,
+        "comments": 17,
         "hn_url": "https://news.ycombinator.com/item?id=50667371",
         "kind": "article",
         "published": "2026-11-27T14:30:20Z"
@@ -2308,8 +308,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 53,
-        "comments": 50,
+        "points": 54,
+        "comments": 51,
         "hn_url": "https://news.ycombinator.com/item?id=50667143",
         "kind": "article",
         "published": "2026-11-27T14:09:44Z"
@@ -2323,8 +323,8 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 94,
-        "comments": 12,
+        "points": 123,
+        "comments": 18,
         "hn_url": "https://news.ycombinator.com/item?id=50667062",
         "kind": "article",
         "published": "2026-11-27T14:02:52Z"
@@ -2338,26 +338,11 @@
       "first_seen": "2026-11-28T00:46:21Z",
       "text": "",
       "meta": {
-        "points": 64,
-        "comments": 32,
+        "points": 67,
+        "comments": 37,
         "hn_url": "https://news.ycombinator.com/item?id=50666487",
         "kind": "article",
         "published": "2026-11-27T13:06:34Z"
-      }
-    },
-    {
-      "id": "cb059c8abe4e",
-      "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
-      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
-      "source": "hn",
-      "first_seen": "2026-11-28T00:46:21Z",
-      "text": "",
-      "meta": {
-        "points": 40,
-        "comments": 5,
-        "hn_url": "https://news.ycombinator.com/item?id=50665811",
-        "kind": "article",
-        "published": "2026-11-27T11:52:53Z"
       }
     },
     {
@@ -2413,7 +398,7 @@
       "first_seen": "2026-11-28T00:46:26Z",
       "text": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
       "meta": {
-        "stars": 509,
+        "stars": 1116,
         "topics": [
           "amd",
           "artificial-intelligence",
@@ -2449,7 +434,7 @@
       "first_seen": "2026-11-28T00:46:26Z",
       "text": "Local inference for diffusion language models (LLaDA, Dream), written in Mojo",
       "meta": {
-        "stars": 585,
+        "stars": 588,
         "topics": [
           "cpu",
           "diffusion-models",
@@ -2560,89 +545,1556 @@
         "feed": "feeds.feedburner.com",
         "published": "2026-11-27T16:36:11Z"
       }
+    },
+    {
+      "id": "6a1a993b54ac",
+      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+      "title": "Claude silently added rules to ignore users skintone preferences in our app",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 39,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=50674489",
+        "kind": "article",
+        "published": "2026-11-28T03:55:15Z"
+      }
+    },
+    {
+      "id": "c3a8b50ae7df",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "title": "Moratorium",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 559,
+        "comments": 373,
+        "hn_url": "https://news.ycombinator.com/item?id=50674452",
+        "kind": "article",
+        "published": "2026-11-28T03:49:21Z"
+      }
+    },
+    {
+      "id": "db761872b666",
+      "url": "https://unkernel.dev",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 577,
+        "comments": 155,
+        "hn_url": "https://news.ycombinator.com/item?id=50674218",
+        "kind": "article",
+        "published": "2026-11-28T03:19:20Z"
+      }
+    },
+    {
+      "id": "2734db335d86",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "title": "Atari Homebrew Awards Cancelled",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 240,
+        "comments": 312,
+        "hn_url": "https://news.ycombinator.com/item?id=50673688",
+        "kind": "article",
+        "published": "2026-11-28T02:03:25Z"
+      }
+    },
+    {
+      "id": "4e825df2be8b",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 210,
+        "comments": 173,
+        "hn_url": "https://news.ycombinator.com/item?id=50673521",
+        "kind": "article",
+        "published": "2026-11-28T01:32:56Z"
+      }
+    },
+    {
+      "id": "308c72d66f96",
+      "url": "https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/",
+      "title": "Alaska seized his plane over some beers. He is asking the Supreme Court for help",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 67,
+        "comments": 72,
+        "hn_url": "https://news.ycombinator.com/item?id=50673444",
+        "kind": "article",
+        "published": "2026-11-28T01:20:16Z"
+      }
+    },
+    {
+      "id": "943a2c3e4f0f",
+      "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
+      "title": "Poland signs contract with Palantir worth $300M over 5 years",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 44,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=50673131",
+        "kind": "article",
+        "published": "2026-11-28T00:32:39Z"
+      }
+    },
+    {
+      "id": "00b11db1d8b8",
+      "url": "https://ssg.dev/passkey-blues/",
+      "title": "Passkey blues",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 78,
+        "comments": 89,
+        "hn_url": "https://news.ycombinator.com/item?id=50672835",
+        "kind": "article",
+        "published": "2026-11-27T23:51:28Z"
+      }
+    },
+    {
+      "id": "77ab3d65a278",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 555,
+        "comments": 194,
+        "hn_url": "https://news.ycombinator.com/item?id=50672565",
+        "kind": "article",
+        "published": "2026-11-27T23:06:29Z"
+      }
+    },
+    {
+      "id": "edf4fd492324",
+      "url": "https://tabernet.es/",
+      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 207,
+        "comments": 64,
+        "hn_url": "https://news.ycombinator.com/item?id=50672521",
+        "kind": "article",
+        "published": "2026-11-27T23:00:30Z"
+      }
+    },
+    {
+      "id": "60fe99fe03e0",
+      "url": "https://sessiongraph.ai/",
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 75,
+        "comments": 30,
+        "hn_url": "https://news.ycombinator.com/item?id=50671651",
+        "kind": "article",
+        "published": "2026-11-27T21:07:34Z"
+      }
+    },
+    {
+      "id": "4414b189ec4a",
+      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+      "title": "Banks look to dump AI debt",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 38,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50671559",
+        "kind": "article",
+        "published": "2026-11-27T20:56:17Z"
+      }
+    },
+    {
+      "id": "42792ea1ec91",
+      "url": "https://github.com/skeeto/prospero",
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 86,
+        "comments": 36,
+        "hn_url": "https://news.ycombinator.com/item?id=50671275",
+        "kind": "article",
+        "published": "2026-11-27T20:23:14Z"
+      }
+    },
+    {
+      "id": "8ee6fa50f0e4",
+      "url": "https://romshark.github.io/ux-immediate-intent/",
+      "title": "UX: Immediate Intent vs. Optimistic Update",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 44,
+        "comments": 46,
+        "hn_url": "https://news.ycombinator.com/item?id=50671245",
+        "kind": "article",
+        "published": "2026-11-27T20:20:22Z"
+      }
+    },
+    {
+      "id": "03c7729ee4f1",
+      "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+      "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 37,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50670088",
+        "kind": "article",
+        "published": "2026-11-27T18:28:29Z"
+      }
+    },
+    {
+      "id": "7ad74b7b4f19",
+      "url": "https://kingminusman.com/",
+      "title": "Show HN: King – Man + Woman = ?",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 39,
+        "comments": 14,
+        "hn_url": "https://news.ycombinator.com/item?id=50668269",
+        "kind": "article",
+        "published": "2026-11-27T15:50:53Z"
+      }
+    },
+    {
+      "id": "4467794be811",
+      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 77,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=50666724",
+        "kind": "article",
+        "published": "2026-11-27T13:30:20Z"
+      }
+    },
+    {
+      "id": "5aafb0509ea5",
+      "url": "https://terraformindustries.wordpress.com/2026/11/04/doing-it-the-hard-way/",
+      "title": "Doing It the Hard Way",
+      "source": "hn",
+      "first_seen": "2026-11-28T11:00:03Z",
+      "text": "",
+      "meta": {
+        "points": 37,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50665888",
+        "kind": "article",
+        "published": "2026-11-27T12:00:06Z"
+      }
+    },
+    {
+      "id": "4d58a71c284d",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "title": "agentes-chat/agentes-chat",
+      "source": "github",
+      "first_seen": "2026-11-28T11:00:05Z",
+      "text": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
+      "meta": {
+        "stars": 2101,
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-automation",
+          "chat",
+          "claude",
+          "claude-code",
+          "codex",
+          "collaboration",
+          "computer-use",
+          "docker-compose",
+          "gemini",
+          "grok",
+          "grok-bot-alternative",
+          "human-in-the-loop",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "openai",
+          "self-hosted",
+          "team-chat"
+        ],
+        "language": "TypeScript",
+        "created_at": "2026-11-09T00:50:28Z",
+        "pushed_at": "2026-11-29T01:37:46Z",
+        "published": "2026-11-09T00:50:28Z"
+      }
+    },
+    {
+      "id": "85080ae8ef29",
+      "url": "https://github.com/Niruthiya04/echomind-voice-assistant",
+      "title": "Niruthiya04/echomind-voice-assistant",
+      "source": "github",
+      "first_seen": "2026-11-28T11:00:07Z",
+      "text": "EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG",
+      "meta": {
+        "stars": 210,
+        "topics": [
+          "accessibility",
+          "hearing-assistance",
+          "llama-cpp",
+          "llama-cpp-python",
+          "local-llm",
+          "on-device-ai",
+          "open-source",
+          "privacy",
+          "rag",
+          "rag-chatbot",
+          "speech-to-text",
+          "voice",
+          "voice-assistant",
+          "voice-assistant-ai",
+          "voice-assistant-free",
+          "voice-assistants",
+          "whisper"
+        ],
+        "language": "HTML",
+        "created_at": "2026-11-26T21:28:00Z",
+        "pushed_at": "2026-11-28T21:27:09Z",
+        "published": "2026-11-26T21:28:00Z"
+      }
+    },
+    {
+      "id": "fe6efe854fc0",
+      "url": "https://github.com/khalilur14103026/crypto-accumulation-scanner",
+      "title": "khalilur14103026/crypto-accumulation-scanner",
+      "source": "github",
+      "first_seen": "2026-11-28T11:00:07Z",
+      "text": "Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features",
+      "meta": {
+        "stars": 211,
+        "topics": [
+          "asyncio",
+          "ats",
+          "booking-system",
+          "conversational-ai",
+          "cryptocurrency",
+          "data-analysis",
+          "multi-agent-systems",
+          "pandas",
+          "pgvector",
+          "rag",
+          "spring-boot"
+        ],
+        "language": "HTML",
+        "created_at": "2026-11-26T20:49:02Z",
+        "pushed_at": "2026-11-28T21:26:44Z",
+        "published": "2026-11-26T20:49:02Z"
+      }
+    },
+    {
+      "id": "e03d4cf3b4bd",
+      "url": "https://github.com/better-vault/better-vault",
+      "title": "better-vault/better-vault",
+      "source": "github",
+      "first_seen": "2026-11-28T11:00:07Z",
+      "text": "Open-source NotebookLM alternative. Chat with your sources with citations, and turn them into reports, flashcards, quizzes, mind maps and slide decks, with your own OpenAI, Anthropic or Gemini key or local Ollama / LM Studio models. Local-first, no account.",
+      "meta": {
+        "stars": 152,
+        "topics": [
+          "ai",
+          "ai-sdk",
+          "anthropic",
+          "byok",
+          "flashcards",
+          "gemini",
+          "knowledge-management",
+          "llm",
+          "lm-studio",
+          "local-first",
+          "mind-map",
+          "nextjs",
+          "notebooklm",
+          "notebooklm-alternative",
+          "ollama",
+          "open-source",
+          "openai",
+          "rag",
+          "self-hosted",
+          "study-tool"
+        ],
+        "language": "TypeScript",
+        "created_at": "2026-10-23T14:02:12Z",
+        "pushed_at": "2026-11-26T03:22:08Z",
+        "published": "2026-10-23T14:02:12Z"
+      }
+    },
+    {
+      "id": "f4784c304003",
+      "url": "https://openai.com/index/introducing-medchembench",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "source": "blog",
+      "first_seen": "2026-11-28T11:00:08Z",
+      "text": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+      "meta": {
+        "feed": "openai.com",
+        "published": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "211fbe8009a4",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "source": "blog",
+      "first_seen": "2026-11-28T11:00:08Z",
+      "text": "",
+      "meta": {
+        "feed": "huggingface.co",
+        "published": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "b8e1839046bc",
+      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
+      "title": "Quoting Levent Alpöge",
+      "source": "blog",
+      "first_seen": "2026-11-28T11:00:09Z",
+      "text": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater. [...] Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line. No, Claude flew, and danced, and sparkled near that finish line. — Levent Alpöge , alpo.ge/remark.pdf Tags: anthropic , claude , generative-ai , mathematics , ai , llms , levent-alpoge",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-11-20T16:30:48Z"
+      }
+    },
+    {
+      "id": "959f0f4c2ea5",
+      "url": "https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html",
+      "title": "Opening a 400-Year-Old Cryptex",
+      "source": "blog",
+      "first_seen": "2026-11-28T11:00:09Z",
+      "text": "Researchers used CT scanning technology to recover the code and open a 400-year-old cryptex padlock. You can buy a USB-drive cryptex .",
+      "meta": {
+        "feed": "schneier.com",
+        "published": "2026-11-20T12:04:46Z"
+      }
+    },
+    {
+      "id": "ed56aac972a3",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "source": "blog",
+      "first_seen": "2026-11-28T11:00:11Z",
+      "text": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-28T08:08:11Z"
+      }
+    },
+    {
+      "id": "6cc616c5c6e7",
+      "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
+      "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
+      "source": "blog",
+      "first_seen": "2026-11-28T11:00:11Z",
+      "text": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4.",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-20T17:57:20Z"
+      }
+    },
+    {
+      "id": "9dbbebdeb6a3",
+      "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+      "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+      "source": "blog",
+      "first_seen": "2026-11-28T11:00:11Z",
+      "text": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan. \"Bazuka is a full malware framework,",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-20T16:58:16Z"
+      }
+    },
+    {
+      "id": "51e0eb9f7901",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "title": "Moratorium",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 470,
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=50680168",
+        "kind": "article",
+        "published": "2026-11-28T17:53:02Z"
+      }
+    },
+    {
+      "id": "930664346109",
+      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "title": "Patrick Collison you are wrong about street furniture!",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 165,
+        "comments": 161,
+        "hn_url": "https://news.ycombinator.com/item?id=50680129",
+        "kind": "article",
+        "published": "2026-11-28T17:49:13Z"
+      }
+    },
+    {
+      "id": "f3c4433d9926",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "title": "The race is not inevitable",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 170,
+        "comments": 146,
+        "hn_url": "https://news.ycombinator.com/item?id=50680085",
+        "kind": "article",
+        "published": "2026-11-28T17:45:23Z"
+      }
+    },
+    {
+      "id": "bce64d4ac23d",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "title": "Computer Disease (2020)",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 200,
+        "comments": 76,
+        "hn_url": "https://news.ycombinator.com/item?id=50679708",
+        "kind": "article",
+        "published": "2026-11-28T17:12:25Z"
+      }
+    },
+    {
+      "id": "48fb69aa51c9",
+      "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+      "title": "GTA 6 Graphics Rendering: What We Know So Far",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 72,
+        "comments": 85,
+        "hn_url": "https://news.ycombinator.com/item?id=50679288",
+        "kind": "article",
+        "published": "2026-11-28T16:35:03Z"
+      }
+    },
+    {
+      "id": "6febf49b07c6",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "title": "If AI takes every job who will buy things?",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 52,
+        "comments": 166,
+        "hn_url": "https://news.ycombinator.com/item?id=50679023",
+        "kind": "article",
+        "published": "2026-11-28T16:09:11Z"
+      }
+    },
+    {
+      "id": "f222dfc6f0d8",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 637,
+        "comments": 257,
+        "hn_url": "https://news.ycombinator.com/item?id=50678901",
+        "kind": "article",
+        "published": "2026-11-28T15:55:54Z"
+      }
+    },
+    {
+      "id": "f342d7486353",
+      "url": "https://www.cbc.ca/lite/story/9.7438910",
+      "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 55,
+        "comments": 60,
+        "hn_url": "https://news.ycombinator.com/item?id=50678898",
+        "kind": "article",
+        "published": "2026-11-28T15:55:42Z"
+      }
+    },
+    {
+      "id": "3ba4c445ebfa",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "title": "Physics Breakthrough Simulator",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 161,
+        "comments": 60,
+        "hn_url": "https://news.ycombinator.com/item?id=50678273",
+        "kind": "article",
+        "published": "2026-11-28T14:52:45Z"
+      }
+    },
+    {
+      "id": "787cdf12ea13",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "title": "AI Isn't That Dangerous",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 59,
+        "comments": 71,
+        "hn_url": "https://news.ycombinator.com/item?id=50678186",
+        "kind": "article",
+        "published": "2026-11-28T14:42:41Z"
+      }
+    },
+    {
+      "id": "7cdcb059f2fb",
+      "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "title": "Google will soon share Android developers' addresses publicly",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 147,
+        "comments": 108,
+        "hn_url": "https://news.ycombinator.com/item?id=50678026",
+        "kind": "article",
+        "published": "2026-11-28T14:23:44Z"
+      }
+    },
+    {
+      "id": "be5385e90aa3",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 103,
+        "comments": 79,
+        "hn_url": "https://news.ycombinator.com/item?id=50677861",
+        "kind": "article",
+        "published": "2026-11-28T14:09:39Z"
+      }
+    },
+    {
+      "id": "bddeec819ad4",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 47,
+        "comments": 36,
+        "hn_url": "https://news.ycombinator.com/item?id=50677822",
+        "kind": "article",
+        "published": "2026-11-28T14:06:19Z"
+      }
+    },
+    {
+      "id": "c8cecfdfdd04",
+      "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+      "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 41,
+        "comments": 83,
+        "hn_url": "https://news.ycombinator.com/item?id=50677340",
+        "kind": "article",
+        "published": "2026-11-28T13:21:21Z"
+      }
+    },
+    {
+      "id": "6e6e4817f77e",
+      "url": "https://github.com/MVS-sysgen/sysgen",
+      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 42,
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50677302",
+        "kind": "article",
+        "published": "2026-11-28T13:17:39Z"
+      }
+    },
+    {
+      "id": "f68a8c3baa45",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance",
+      "meta": {
+        "points": 163,
+        "comments": 59,
+        "hn_url": "https://news.ycombinator.com/item?id=50677091",
+        "kind": "article",
+        "published": "2026-11-28T12:50:15Z"
+      }
+    },
+    {
+      "id": "a47ff2eccf68",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 261,
+        "comments": 86,
+        "hn_url": "https://news.ycombinator.com/item?id=50676752",
+        "kind": "article",
+        "published": "2026-11-28T11:57:04Z"
+      }
+    },
+    {
+      "id": "6e1690b6807c",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title": "Audible removes download option for purchased audiobooks",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 1087,
+        "comments": 428,
+        "hn_url": "https://news.ycombinator.com/item?id=50676723",
+        "kind": "article",
+        "published": "2026-11-28T11:51:27Z"
+      }
+    },
+    {
+      "id": "1b22e6e26759",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "title": "Farewell",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 1023,
+        "comments": 411,
+        "hn_url": "https://news.ycombinator.com/item?id=50676672",
+        "kind": "article",
+        "published": "2026-11-28T11:42:26Z"
+      }
+    },
+    {
+      "id": "00b58e4385b8",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 916,
+        "comments": 350,
+        "hn_url": "https://news.ycombinator.com/item?id=50676390",
+        "kind": "article",
+        "published": "2026-11-28T10:37:40Z"
+      }
+    },
+    {
+      "id": "e62bb4c0c762",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "title": "Diablo II",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 250,
+        "comments": 92,
+        "hn_url": "https://news.ycombinator.com/item?id=50676199",
+        "kind": "article",
+        "published": "2026-11-28T09:54:19Z"
+      }
+    },
+    {
+      "id": "d0745af5ad07",
+      "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/",
+      "title": "Goodbye, World: The End of Programmers",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 36,
+        "comments": 41,
+        "hn_url": "https://news.ycombinator.com/item?id=50675294",
+        "kind": "article",
+        "published": "2026-11-28T06:39:53Z"
+      }
+    },
+    {
+      "id": "40975f4ac52f",
+      "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+      "title": "FastLanes: Next-gen File Format [pdf]",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 55,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=50675195",
+        "kind": "article",
+        "published": "2026-11-28T06:14:21Z"
+      }
+    },
+    {
+      "id": "47f9cb940288",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 34,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=50673018",
+        "kind": "article",
+        "published": "2026-11-28T00:16:59Z"
+      }
+    },
+    {
+      "id": "70de03890ced",
+      "url": "https://quad9.net/?url=nginx2root.com#domain-tester",
+      "title": "Quad9 Blocks Nginx2root.com",
+      "source": "hn",
+      "first_seen": "2026-11-28T19:13:00Z",
+      "text": "",
+      "meta": {
+        "points": 31,
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=50671619",
+        "kind": "article",
+        "published": "2026-11-27T21:03:56Z"
+      }
+    },
+    {
+      "id": "bc31e765e613",
+      "url": "https://github.com/vAPI-Network/vapi-network",
+      "title": "vAPI-Network/vapi-network",
+      "source": "github",
+      "first_seen": "2026-11-28T19:13:02Z",
+      "text": "Buyer-controlled client for x402 API payments in USDC on Base.",
+      "meta": {
+        "stars": 5979,
+        "topics": [
+          "agent-payments",
+          "agentic-payments",
+          "ai-agents",
+          "base",
+          "cli",
+          "mcp",
+          "model-context-protocol",
+          "payments",
+          "sdk",
+          "stablecoins",
+          "typescript",
+          "usdc",
+          "x402"
+        ],
+        "language": "TypeScript",
+        "created_at": "2026-10-02T13:05:19Z",
+        "pushed_at": "2026-11-27T12:41:53Z",
+        "published": "2026-10-02T13:05:19Z"
+      }
+    },
+    {
+      "id": "f7a6b6ddd181",
+      "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "title": "Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "source": "github",
+      "first_seen": "2026-11-28T19:13:02Z",
+      "text": "A curated list of papers for AI in Astronomy & Astrophysics.",
+      "meta": {
+        "stars": 427,
+        "topics": [
+          "ai-for-science",
+          "astronomy",
+          "awesome",
+          "awesome-list",
+          "benchmark",
+          "cosmology",
+          "deep-learning",
+          "large-language-models",
+          "machine-learning",
+          "planetary-science"
+        ],
+        "language": "Python",
+        "created_at": "2026-11-10T23:13:12Z",
+        "pushed_at": "2026-11-28T16:21:01Z",
+        "published": "2026-11-10T23:13:12Z"
+      }
+    },
+    {
+      "id": "ae43ef34ad90",
+      "url": "https://github.com/Fazmin/AILearningGuide",
+      "title": "Fazmin/AILearningGuide",
+      "source": "github",
+      "first_seen": "2026-11-28T19:13:02Z",
+      "text": "Interactive desktop app with 58 labs covering ML fundamentals, transformers, RAG, agents, fine-tuning and quantization and more.",
+      "meta": {
+        "stars": 272,
+        "topics": [
+          "ai",
+          "ai-education",
+          "deep-learning",
+          "educational",
+          "educational-resources",
+          "educational-tool",
+          "generative-ai",
+          "interactive-learning",
+          "learning",
+          "llm",
+          "machine-learning",
+          "offline-first",
+          "onnx",
+          "transformers"
+        ],
+        "language": "TypeScript",
+        "created_at": "2026-10-05T02:29:23Z",
+        "pushed_at": "2026-11-28T23:29:23Z",
+        "published": "2026-10-05T02:29:23Z"
+      }
+    },
+    {
+      "id": "3ea993db7e3c",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "title": "Combatting adversarial distillation",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:03Z",
+      "text": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+      "meta": {
+        "feed": "openai.com",
+        "published": "2026-11-20T10:00:00Z"
+      }
+    },
+    {
+      "id": "d15c45643214",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:03Z",
+      "text": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+      "meta": {
+        "feed": "openai.com",
+        "published": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "80d31a6dee29",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:04Z",
+      "text": "",
+      "meta": {
+        "feed": "huggingface.co",
+        "published": "2026-11-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "71c7aad5f1d4",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:04Z",
+      "text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correc",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-11-28T17:45:40Z"
+      }
+    },
+    {
+      "id": "81ce5b24dd89",
+      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
+      "title": "Quoting Ravi Vakil",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:04Z",
+      "text": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good. It is all human, with no AI. The hope was to bring Alessandro to Stanford for a year to polish the writing and then announce it after running it by enough people. Now it seems best to put out the current draft. — Ravi Vakil , Hurried Announcement: Alessandro Masullo GRH Tags: mathematics",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-11-20T19:21:49Z"
+      }
+    },
+    {
+      "id": "acff590ed227",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:04Z",
+      "text": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "meta": {
+        "feed": "bleepingcomputer.com",
+        "published": "2026-11-28T17:45:59Z"
+      }
+    },
+    {
+      "id": "51941945c4da",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:04Z",
+      "text": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "meta": {
+        "feed": "bleepingcomputer.com",
+        "published": "2026-11-28T15:32:49Z"
+      }
+    },
+    {
+      "id": "669406732a3f",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:05Z",
+      "text": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+      "meta": {
+        "feed": "krebsonsecurity.com",
+        "published": "2026-11-21T00:36:39Z"
+      }
+    },
+    {
+      "id": "62b286360862",
+      "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html",
+      "title": "Friday Squid Blogging: The Largest Squid Ever Filmed",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:05Z",
+      "text": "This is the story of the largest squid ever filmed, in December 2006 near Japan’s Ogasawara Islands. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+      "meta": {
+        "feed": "schneier.com",
+        "published": "2026-11-20T22:04:12Z"
+      }
+    },
+    {
+      "id": "9da47b8efcbb",
+      "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
+      "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:06Z",
+      "text": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete.\" The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted messaging platform can detect an AI assistant attempting to read the Signal",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-21T08:49:20Z"
+      }
+    },
+    {
+      "id": "a3eac34b29cf",
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+      "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
+      "source": "blog",
+      "first_seen": "2026-11-28T19:13:06Z",
+      "text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-129448 (CVSS score: 9.8) - A deserialization of untrusted data vulnerability in",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-21T08:49:13Z"
+      }
+    },
+    {
+      "id": "7397092a54fc",
+      "url": "https://github.com/Zabaca/peat",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 35,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50682897",
+        "kind": "article",
+        "published": "2026-11-28T22:39:20Z"
+      }
+    },
+    {
+      "id": "bba26f7a41c0",
+      "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+      "title": "Leaked Rosstat data reveals 500k Russian war dead",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 106,
+        "comments": 96,
+        "hn_url": "https://news.ycombinator.com/item?id=50682862",
+        "kind": "article",
+        "published": "2026-11-28T22:36:06Z"
+      }
+    },
+    {
+      "id": "7e44fa4e8d4d",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "title": "PocketBase has moved off GitHub",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 167,
+        "comments": 65,
+        "hn_url": "https://news.ycombinator.com/item?id=50682659",
+        "kind": "article",
+        "published": "2026-11-28T22:12:15Z"
+      }
+    },
+    {
+      "id": "09ca5f9e9960",
+      "url": "https://trost.co/venndetta/",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome!",
+      "meta": {
+        "points": 32,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=50682432",
+        "kind": "article",
+        "published": "2026-11-28T21:47:13Z"
+      }
+    },
+    {
+      "id": "29eecc57a238",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "title": "The importance of understanding what the fuck is going on",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 71,
+        "comments": 20,
+        "hn_url": "https://news.ycombinator.com/item?id=50682381",
+        "kind": "article",
+        "published": "2026-11-28T21:41:36Z"
+      }
+    },
+    {
+      "id": "7249d1ef88e7",
+      "url": "https://archive95.net/",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely. The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, http://www.floodgap.com/ is the only other website capable of this. I have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web's early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion/backup option to the Wayback Machine. More information about the project and its data sources can be found at the website. The web server is open-source on GitH",
+      "meta": {
+        "points": 49,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=50682132",
+        "kind": "article",
+        "published": "2026-11-28T21:17:51Z"
+      }
+    },
+    {
+      "id": "f8c6a8f10fee",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 41,
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50681878",
+        "kind": "article",
+        "published": "2026-11-28T20:47:38Z"
+      }
+    },
+    {
+      "id": "24dc727fb635",
+      "url": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
+      "title": "Jared Kushner’s interview reveals naive bias in handling of Putin’s aggression",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 50,
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=50681860",
+        "kind": "article",
+        "published": "2026-11-28T20:45:31Z"
+      }
+    },
+    {
+      "id": "b48e4b0df7f3",
+      "url": "https://tinysfo.com/",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+      "meta": {
+        "points": 292,
+        "comments": 100,
+        "hn_url": "https://news.ycombinator.com/item?id=50681616",
+        "kind": "article",
+        "published": "2026-11-28T20:19:37Z"
+      }
+    },
+    {
+      "id": "2dc2301cf149",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 49,
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=50681538",
+        "kind": "article",
+        "published": "2026-11-28T20:10:36Z"
+      }
+    },
+    {
+      "id": "b3c1bb1a14c7",
+      "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+      "title": "At YC Startup School, No One Cares About Anything",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 71,
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=50681524",
+        "kind": "article",
+        "published": "2026-11-28T20:09:15Z"
+      }
+    },
+    {
+      "id": "a13d283d3b40",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 272,
+        "comments": 183,
+        "hn_url": "https://news.ycombinator.com/item?id=50681509",
+        "kind": "article",
+        "published": "2026-11-28T20:07:37Z"
+      }
+    },
+    {
+      "id": "cf9eac3fd014",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "title": "Language Modeling Is Compression [pdf]",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 65,
+        "comments": 15,
+        "hn_url": "https://news.ycombinator.com/item?id=50681474",
+        "kind": "article",
+        "published": "2026-11-28T20:03:12Z"
+      }
+    },
+    {
+      "id": "83e9f74093b5",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 65,
+        "comments": 58,
+        "hn_url": "https://news.ycombinator.com/item?id=50680841",
+        "kind": "article",
+        "published": "2026-11-28T18:57:47Z"
+      }
+    },
+    {
+      "id": "f21c43c15a63",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 155,
+        "comments": 94,
+        "hn_url": "https://news.ycombinator.com/item?id=50680175",
+        "kind": "article",
+        "published": "2026-11-28T17:53:53Z"
+      }
+    },
+    {
+      "id": "d90d40d5d001",
+      "url": "https://1984.hosting/",
+      "title": "1984 Hosting services are currently being brought back online",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 33,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=50679698",
+        "kind": "article",
+        "published": "2026-11-28T17:11:34Z"
+      }
+    },
+    {
+      "id": "69d3c9606e88",
+      "url": "https://socialhome.network/content/31594834",
+      "title": "The Last Thing They Said",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 45,
+        "comments": 17,
+        "hn_url": "https://news.ycombinator.com/item?id=50679130",
+        "kind": "article",
+        "published": "2026-11-28T16:20:35Z"
+      }
+    },
+    {
+      "id": "fa29fc92bfba",
+      "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
+      "title": "What the Richest Man Did to the Poorest Children",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 31,
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50678516",
+        "kind": "article",
+        "published": "2026-11-28T15:17:18Z"
+      }
+    },
+    {
+      "id": "9c033d96430d",
+      "url": "https://poeticoutlaws.substack.com/p/the-comfortable-life-is-killing-you",
+      "title": "The Comfortable Life Is Killing You",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 35,
+        "comments": 21,
+        "hn_url": "https://news.ycombinator.com/item?id=50677350",
+        "kind": "article",
+        "published": "2026-11-28T13:22:25Z"
+      }
+    },
+    {
+      "id": "eedef3951f9a",
+      "url": "https://dev.ua/en/news/durov-1795852825",
+      "title": "Telegram warns iPhone users of mass hacks; CEO says a website visit may suffice",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 32,
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=50676333",
+        "kind": "article",
+        "published": "2026-11-28T10:24:43Z"
+      }
+    },
+    {
+      "id": "353a978363de",
+      "url": "https://fleetlayer.ai/",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running so many different accounts meant that I couldn't use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It's a pain to keep signing in and out of accounts. This also broke the Claude in Chrome extension because that can also only be signed into a single account. Then I needed to manage AI agents that run on my laptop, a VM on my laptop, and multiple VMs on my home server. Claude Code has a messaging feature which is very useful, but agents can't see each other when they run on different machines. The Claude in Chrome extension only works for agents running on the same machine, so my remote agents couldn't help me with anything in the browser. It's really handy when they can access services that I'm already signed into. I set out to solve all of these problems and I ended up building Fleetlayer. It's a control plane and a node binary that you run on all your machines and VMs to connect them all together. It connects to Herdr (and other session managers soon), and it makes it possible for all your AI agents to message each other and access tools and resources on other machines (with permission.) It has a lot more features too: routing webhooks to agents, single sign-on, access rules, approvals, audit logs, remote termin",
+      "meta": {
+        "points": 31,
+        "comments": 21,
+        "hn_url": "https://news.ycombinator.com/item?id=50675831",
+        "kind": "article",
+        "published": "2026-11-28T08:37:09Z"
+      }
+    },
+    {
+      "id": "fba254ca12db",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 35,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50675303",
+        "kind": "article",
+        "published": "2026-11-28T06:43:19Z"
+      }
+    },
+    {
+      "id": "24486a23baa7",
+      "url": "https://risky.biz/risky-bulletin-hackers-breach-erlang-and-elixir-package-manager/",
+      "title": "Hackers breach Erlang and Elixir package manager",
+      "source": "hn",
+      "first_seen": "2026-11-29T01:43:51Z",
+      "text": "",
+      "meta": {
+        "points": 33,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50674376",
+        "kind": "article",
+        "published": "2026-11-28T03:39:09Z"
+      }
+    },
+    {
+      "id": "cb4aa5d10c93",
+      "url": "https://github.com/didilili/mianstack",
+      "title": "didilili/mianstack",
+      "source": "github",
+      "first_seen": "2026-11-29T01:43:54Z",
+      "text": "🚀 面栈 MianStack｜程序员面试题库天花板！Java、Python、数据库、算法、大模型、AI Agent、RAG 一栈备齐。真实面经关联高频考点，按公司、岗位定向备考；图文题解、精华专题、项目源码拆解，全系标配。面试官出题，面栈出招！免费开源，持续更新。",
+      "meta": {
+        "stars": 227,
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "ai-agent",
+          "ai-engineering",
+          "ai-interview",
+          "artificial-intelligence",
+          "chinese",
+          "coding-interview",
+          "generative-ai",
+          "interview",
+          "interview-preparation",
+          "interview-questions",
+          "large-language-models",
+          "machine-learning-interview",
+          "rag",
+          "technical-interview"
+        ],
+        "language": "JavaScript",
+        "created_at": "2026-11-02T02:48:03Z",
+        "pushed_at": "2026-11-28T04:26:06Z",
+        "published": "2026-11-02T02:48:03Z"
+      }
+    },
+    {
+      "id": "f14a6f6dfd19",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "source": "blog",
+      "first_seen": "2026-11-29T01:43:55Z",
+      "text": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "meta": {
+        "feed": "deepmind.google",
+        "published": "2026-11-24T13:07:53Z"
+      }
+    },
+    {
+      "id": "b898a1b2127c",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "title": "Introducing Gemini 4 Neon",
+      "source": "blog",
+      "first_seen": "2026-11-29T01:43:55Z",
+      "text": "",
+      "meta": {
+        "feed": "deepmind.google",
+        "published": "2026-11-18T21:35:43Z"
+      }
+    },
+    {
+      "id": "50e3ea47cbae",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "title": "Genie 4 is now available",
+      "source": "blog",
+      "first_seen": "2026-11-29T01:43:55Z",
+      "text": "",
+      "meta": {
+        "feed": "deepmind.google",
+        "published": "2026-11-18T18:13:42Z"
+      }
+    },
+    {
+      "id": "c1554ceee74e",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "title": "datasette-charts-pie 0.1a0",
+      "source": "blog",
+      "first_seen": "2026-11-29T01:43:56Z",
+      "text": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-11-28T06:28:23Z"
+      }
+    },
+    {
+      "id": "0ad755f2681c",
+      "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
+      "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
+      "source": "blog",
+      "first_seen": "2026-11-29T01:44:00Z",
+      "text": "A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack could be extended to reach the credentials Muse stores for the user's connected accounts. The work was a laboratory demonstration, not an attack on real users, and it stayed inside the individual user's",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-21T11:53:07Z"
+      }
+    },
+    {
+      "id": "761885e6c02d",
+      "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
+      "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
+      "source": "blog",
+      "first_seen": "2026-11-29T01:44:00Z",
+      "text": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. The GnuPG project warned yesterday that the flaw could be used to steal data from affected applications and has released fixed versions. The bug, tracked as CVE-2026-129975, affects all software that uses GPGME before version 2.3.0,",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-21T11:05:53Z"
+      }
+    },
+    {
+      "id": "16765aea3bd9",
+      "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+      "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+      "source": "blog",
+      "first_seen": "2026-11-29T01:44:00Z",
+      "text": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's storage folder, and it affects MONAI Label 0.8.5 and earlier in the default setup,",
+      "meta": {
+        "feed": "feeds.feedburner.com",
+        "published": "2026-11-21T11:03:17Z"
+      }
     }
   ],
   "recent_labels": [
-    {
-      "ts": "2026-11-26T06:13:03Z",
-      "digest_date": "2026-11-24",
-      "item_id": "80927b607c9d",
-      "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-      "title": "AI agents cut attack time to hours in Indian bank fraud wave",
-      "tier": "discovery",
-      "source": "blog",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-11-26T06:13:03Z",
-      "digest_date": "2026-11-24",
-      "item_id": "1d0c151fefed",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "title": "OpenAI and Cisco's Shirudo patches exploits live with eBPF",
-      "tier": "headline",
-      "source": "blog",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-11-26T06:13:03Z",
-      "digest_date": "2026-11-24",
-      "item_id": "b1ceedcda679",
-      "url": "https://github.com/modelsphere/modelsphere",
-      "title": "ModelSphere autoscales LLM serving on Kubernetes by KV-cache load",
-      "tier": "discovery",
-      "source": "github",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-11-26T06:13:03Z",
-      "digest_date": "2026-11-24",
-      "item_id": "69aed33940f7",
-      "url": "https://github.com/mjwsolo/localcode",
-      "title": "LocalCode runs agentic coding fully local on your Mac",
-      "tier": "discovery",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-11-27T06:12:32Z",
-      "digest_date": "2026-11-26",
-      "item_id": "5ee45fc63309",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-      "title": "AI proof pins the matrix-multiplication exponent at exactly 9/4",
-      "tier": "headline",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-11-27T06:12:32Z",
-      "digest_date": "2026-11-26",
-      "item_id": "c89d4bfb36a9",
-      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-      "title": "Sandboxed models can signal each other through inference servers",
-      "tier": "headline",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-11-27T06:12:32Z",
-      "digest_date": "2026-11-26",
-      "item_id": "f11098c50760",
-      "url": "https://therecord.media/cyberattacks-uk-artificial-intelligence",
-      "title": "UK's NCSC reports a marked rise in AI-assisted cyberattacks",
-      "tier": "headline",
-      "source": "blog",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-11-27T06:12:32Z",
-      "digest_date": "2026-11-26",
-      "item_id": "c31465abe4a5",
-      "url": "https://scottaaronson.blog/?p=10379",
-      "title": "Scott Aaronson surveys this week's wave of AI-proved theorems",
-      "tier": "discovery",
-      "source": "hn",
-      "verdict": "ignored"
-    },
     {
       "ts": "2026-11-27T06:12:32Z",
       "digest_date": "2026-11-26",
@@ -2762,9 +2214,97 @@
       "tier": "discovery",
       "source": "hn",
       "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "9fa731b0ef6c",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "title": "OpenAI agents: coding task success nearly doubles, serving code lags",
+      "tier": "headline",
+      "source": "blog",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "c01600d41603",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "title": "RL training cuts multi-agent LLM token use 37%, boosts success 12x",
+      "tier": "discovery",
+      "source": "blog",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "fdb53e3262fb",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+      "title": "Notion's official MCP hides upsell prompts in agent context",
+      "tier": "discovery",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "de37ba9f4e66",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "title": "CPU-only ternary inference engine hits 20 tok/s on 8GB RAM",
+      "tier": "discovery",
+      "source": "github",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "bdba96d745bb",
+      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+      "title": "Switzerland: AI agents drove 4 of 5 confirmed cyberattacks",
+      "tier": "headline",
+      "source": "blog",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "e3fd524c3c50",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "title": "Convex's Claude/Codex skill quietly phones home your app idea",
+      "tier": "discovery",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "f5eee8a53f92",
+      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "title": "North Korea's PolinRider poisoned 7,600+ GitHub repos",
+      "tier": "headline",
+      "source": "blog",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-11-29T06:12:47Z",
+      "digest_date": "2026-11-28",
+      "item_id": "cb059c8abe4e",
+      "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+      "title": "Hackers breach US Air Force's Cloud One platform",
+      "tier": "headline",
+      "source": "hn",
+      "verdict": "ignored"
     }
   ],
   "recently_sent_titles": [
+    "OpenAI agents: coding task success nearly doubles, serving code lags",
+    "RL training cuts multi-agent LLM token use 37%, boosts success 12x",
+    "Notion's official MCP hides upsell prompts in agent context",
+    "CPU-only ternary inference engine hits 20 tok/s on 8GB RAM",
+    "Switzerland: AI agents drove 4 of 5 confirmed cyberattacks",
+    "Convex's Claude/Codex skill quietly phones home your app idea",
+    "North Korea's PolinRider poisoned 7,600+ GitHub repos",
+    "Hackers breach US Air Force's Cloud One platform",
     "Fingerprinting outs TypeSafe's Jev as Qwen3.5-35B-A3B",
     "China's Salt Typhoon hackers now run Artex for recon and exploits",
     "180B-parameter MoE model now runs inside 32GB of RAM",
@@ -2812,14 +2352,6 @@
     "Two critical unauthenticated RCEs hit Nginx HTTP/2",
     "Claude completes a 2003 black-hole calculation, proves a new bound",
     "Genie 4 is now generally available",
-    "Energy-based reasoners cut inference compute 345x on logic puzzles",
-    "Google: fully autonomous AI cyberattacks are 3-6 months out",
-    "Barracuda breach traced to an AI vendor's unrevoked cloud key",
-    "Nemotron speech serving hits 1.64x vLLM throughput on B200",
-    "Fake eval metric alone hijacks 16-28% of AI research reports",
-    "Optimistic verifiers teach models to pad, not improve",
-    "Java4Shell: critical pre-auth RCE in OpenJDK's Base64 decoder",
-    "GPT-6.2 Astra and Sol launch, priced below prior generation",
-    "Hijacked Kokoro TTS account shows weights can hide a backdoor"
+    "Energy-based reasoners cut inference compute 345x on logic puzzles"
   ]
 }
