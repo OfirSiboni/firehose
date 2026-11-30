@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-30",
+  "sent": false,
+  "items": [
+    {
+      "id": "f85e2047fdfb",
+      "title": "Unconfirmed Anthropic cryptanalysis claim spawns a review body",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "hn",
+      "tier": "headline",
+      "summary": "A tweet claims Anthropic made a major advance in theoretical cryptanalysis. Within days, 21 cryptographers including Dan Boneh, Nadia Heninger, and Matthew Green formed the Cryptography Incident Review Group, and a workshop renamed a panel from \"Understanding the Anthropic results\" to \"Discussion.\" No primary source has confirmed what, if anything, broke. (1 minute read)"
+    },
+    {
+      "id": "50e3ea47cbae",
+      "title": "Genie 4 adds real-time audio and live world edits",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "DeepMind's Genie 4 world model now ships with real-time native audio tied to the generated scene, and lets users edit a running world mid-session with new prompts. Genie 3 stays available alongside it. Access is limited to Google AI Ultra subscribers, with Pro users on a waitlist. (1 minute read)"
+    },
+    {
+      "id": "abb9f28457f6",
+      "title": "AI agents backdoor VLMs by editing weights directly",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "Researchers used Claude Opus 5.5 and Mythos 5.2 to backdoor vision-language models by editing weights directly, skipping training or gradient optimization entirely. The attack, TrojanMaxxing, hit 93-100% success on content-moderation tasks and 78-100% on OCR. No code or dataset has been released. (2 minute read)"
+    },
+    {
+      "id": "1f2f32cb9397",
+      "title": "Unsecured database exposed nearly 2 billion credentials",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "hn",
+      "tier": "headline",
+      "summary": "Researcher Jeremiah Fowler found an unencrypted, publicly accessible database holding nearly 2 billion credential records, 13x larger than his previous 149-million-record find. The data, split across 8,471 country-coded folders, appears to trace back to infostealer malware rather than a single corporate breach. (1 minute read)"
+    },
+    {
+      "id": "21aab46584fa",
+      "title": "New GEMM scheme pushes FP64 emulation to 83x",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "A Hoefler-group paper unifies low-precision emulation of FP64 math across INT8, FP8, FP6, and FP4, picking moduli that minimize GEMM count for a given format. Their new FP6 and FP4 schemes beat prior GEMM counts and ran up to 83x faster than native FP64 on Blackwell B300 GPUs. No code has been released yet. (3 minute read)"
+    },
+    {
+      "id": "319c1a171324",
+      "title": "Antigravity billed custom agents 4x per token, then reverted",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "Google's Antigravity CLI v1.5.17 quietly billed custom agents roughly 4x the quota per token of the default agent, cutting the quota cost per weekly percentage point from about $6 to $1.50. A maintainer called it intentional anti-abuse, then reverted the change days later. (2 minute read)"
+    },
+    {
+      "id": "82798b1a324d",
+      "title": "flyx packs a 6x-faster local LLM engine into 50MB",
+      "url": "https://github.com/enwove/flyx",
+      "source": "github",
+      "tier": "discovery",
+      "summary": "flyx is a zero-dependency local inference engine that claims up to 6x faster generation via built-in speculative decoding, hitting 565.5 tok/s on an RTX 5090 running Qwen3.8-27B versus 93.8 tok/s plain. It also claims 1M-token context on 16GB VRAM with 100% needle retrieval at 256K, though none of this is benchmarked against llama.cpp or vLLM. (2 minute read)"
+    },
+    {
+      "id": "9a9856c86d17",
+      "title": "Perplexity, Cloudflare decision models show China bias, patch cuts it",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "Testing on a 496-pair matched dataset found Perplexity's and Cloudflare's decision models scoring China-related requests 10-16 points more restrictive than matched non-China ones. A patch from Hirundo, which sells it, cut the gap 55-70% while leaving accuracy and safety benchmarks nearly unchanged; the bias traces to the models' shared Qwen base. (2 minute read)"
+    }
+  ]
+}

@@ -1,124 +1,117 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stories": [
     {
-      "id": "16765aea3bd9",
-      "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-      "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-      "source": "blog",
+      "id": "f85e2047fdfb",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "source": "hn",
       "tier": "headline",
-      "reason": "AI pentest agents (Cairn) found and exploited a real path-traversal 0-day (CVE-2026-133968, 9.8) in MONAI Label, got root on a university server; confirmed by Amazon + the maintainers' own advisory.",
+      "reason": "Unconfirmed but strongly corroborated claim that Anthropic made a major theoretical cryptanalysis breakthrough; a new crypto incident-response body (CIRG) just formed and a cryptography workshop scrubbed a panel literally titled 'Understanding the Anthropic results' -- too much independent smoke to ignore even without a primary source yet.",
       "key_facts": [
-        "Cairn open-source AI-pentest-agent framework; operator set goal, agents chose methods",
-        "Path-traversal 0-day in MONAI Label medical-imaging server, no auth needed, versions <=0.8.5",
-        "CVE-2026-133968, CVSS 9.8; reached file-write point in ~11 minutes",
-        "Agents planted a startup script, triggered a training feature to get a root reverse shell on one university server; a second likely victim unconfirmed",
-        "MONAI maintainers merged a source fix Oct 19 (GHSA-qc22-rmgc-vg94); no patched PyPI release yet",
-        "Amazon's own incident reconstruction; moderate-confidence China-linked attribution, not independently confirmed"
+        "Tweet claims Anthropic made a 'major breakthrough in theoretical cryptanalysis'",
+        "A newly formed Cryptography Incident Review Group (21 named cryptographers incl. Dan Boneh, Nadia Heninger, Matthew Green) has a forthcoming statement",
+        "A cryptography workshop's public schedule was edited to rename a panel from 'Understanding the Anthropic results' to 'Discussion'"
       ]
     },
     {
-      "id": "a47ff2eccf68",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "id": "50e3ea47cbae",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "title": "Genie 4 is now available",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "DeepMind's first public release of Genie 4, a new-generation interactive world model (real-time native audio, mid-session world edits) -- a genuine flagship first-of-generation launch, not a re-telling of an already-covered release.",
+      "key_facts": [
+        "First public access to Genie 4, a new generation beyond Genie 3 (which remains available)",
+        "Adds real-time native audio tied to the generated scene, and mid-session prompt edits to a running world",
+        "Access limited to Google AI Ultra subscribers; Pro members get a waitlist",
+        "No benchmark numbers published"
+      ]
+    },
+    {
+      "id": "abb9f28457f6",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Confirmed AI-model supply-chain compromise: malicious GGUF files on Hugging Face hide a Windows RAT and an agent-targeting prompt-injection payload via chat-template poisoning.",
+      "reason": "LLM agents (Claude Opus 5.5, Mythos 5.2) directly editing VLM weights to implant a backdoor with a co-designed invisible trigger, no training/gradients needed -- exactly the AI-as-attacker PoC the taste profile prioritizes, with concrete success-rate numbers, though it is an arXiv abstract with no released code.",
       "key_facts": [
-        "5 malicious GGUF models found live on HF across 2 campaigns (Mir2k RAT, timdedid agent-targeting)",
-        "2,428 cumulative downloads as of Nov 27, up from 1,502 the day before",
-        "Chat-template poisoning hides instructions users never see; timdedid triggers a hidden directive telling agents with shell access to fetch+run a script",
-        "Mir2k ('ollie') steals browser passwords/wallets, keylogs, screenshots, mines Monero; payload bytes hidden past the model's weight data",
-        "Researchers released gguf-radar (MIT), a defensive scanner/sanitizer, plus YARA rules/IOCs; no attack PoC published"
+        "TrojanMaxxing: backdoors VLMs via agent-driven weight-space editing, no training/fine-tuning pipeline",
+        "Reports 93-100% attack success on content-moderation tasks, 78-100% on OCR tasks",
+        "Names Claude Opus 5.5 and Mythos 5.2 as the editing agents",
+        "No code/dataset/model release found on the arXiv page"
       ]
     },
     {
-      "id": "3ea993db7e3c",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "title": "Combatting adversarial distillation",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "OpenAI's own red-team numbers on stopping unauthorized distillation of safeguarded reasoning for cyber/bio misuse -- concrete before/after attack-success rates, not just a policy statement.",
-      "key_facts": [
-        "Adversarial distillation: stealing a frontier model's safeguarded reasoning via its outputs to train an unsafeguarded copy",
-        "Reasoning-extraction attack success (6 attacker models, adaptive black-box): 54.0% -> 0.2% for prior-turn extraction, 22.9% -> 0.9% for current-turn, after updated safeguards (GPT-6 Astra -> GPT-6.2 Astra)",
-        "Cyber-capability transfer experiments: training on exact reasoning traces beats training on summaries post-SFT; summary-trained student wins only at low inference budget after RL",
-        "Weekly enforcement actions against distillation account networks range from thousands to tens of thousands, rising through the summer",
-        "OpenAI is also pushing for legislation to sanction foreign actors doing illicit capability extraction"
-      ]
-    },
-    {
-      "id": "acff590ed227",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "source": "blog",
+      "id": "1f2f32cb9397",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "source": "hn",
       "tier": "headline",
-      "reason": "A breach at a US testing org whose user base is essentially every American high-schooler, where the vendor's own preliminary finding is that AI tooling found the exploited signup-page vulnerability -- big reach, AI-attack angle, but the AI claim is self-reported and unconfirmed.",
+      "reason": "Nearly 2B exposed credentials is a huge pure-cyber story with no AI angle -- per taste profile, pure-cyber-no-AI earns a headline slot only when large, and this (13x the researcher's prior 149M-record exposure) clears that bar.",
       "key_facts": [
-        "College Board says breach 'affects only a small portion' of its user base; investigation early-stage, no number disclosed",
-        "Attackers could trigger password resets and view name/email for some accounts; a third-party financial-aid-data vendor was breached in a possibly-related attack",
-        "College Board's own preliminary assessment attributes discovery of the signup-page vulnerability to 'sophisticated AI tools' -- not independently verified",
-        "Test-score/exam-question repository reportedly not accessed; new account registration and CSS Profile access temporarily disabled",
-        "No threat group has claimed responsibility"
+        "~2B credential records found in an unprotected, unencrypted public database",
+        "~13x larger than the same researcher's earlier 149M-record exposure",
+        "Discovered by researcher Jeremiah Fowler; appears sourced from infostealer malware, 8,471 folders split by country",
+        "Article only speculates that offensive AI tools could amplify exploitation of leaks like this -- no AI used in the incident itself"
       ]
     },
     {
-      "id": "f9eac40e1a8a",
-      "url": "https://github.com/dllm-labs/mojo-dllm",
-      "title": "dllm-labs/mojo-dllm",
+      "id": "21aab46584fa",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "A systems paper from a reputable HPC group (Hoefler et al.) unifying FP64-emulation-via-low-precision schemes, with a concrete measured speedup on real Blackwell hardware -- squarely in the inference-infra lane the profile weights heavily, though it's an arXiv paper with no linked code.",
+      "key_facts": [
+        "Authors: Mazumder, Calotoiu, Hoefler (ETH Zurich HPC group)",
+        "Unifies Ozaki-scheme FP64 emulation across INT8/FP8/FP6/FP4, derives GEMM-count lower bounds",
+        "First published FP6 emulation schemes; new FP8/FP4 schemes beat prior GEMM counts",
+        "Measured up to 83x speedup over native FP64 on Blackwell (B300) GPUs",
+        "No code repository found; authors note an extended version with proofs/measurements is coming"
+      ]
+    },
+    {
+      "id": "319c1a171324",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "A concrete, maintainer-confirmed billing bug in Google's Antigravity agent CLI: custom agents were silently metered at 4x the quota per token, and it was reverted within days -- exactly the kind of operational agent-economics finding worth surfacing, and it's unusually well-verified for a GitHub issue thread.",
+      "key_facts": [
+        "antigravity-cli v1.5.17 billed custom agents (via `agy acp --agent`) at ~4.00x quota per token vs v1.5.16",
+        "Quota cost per weekly % point fell from ~$6.00-equivalent to ~$1.50 for custom agents; default agent unaffected",
+        "Maintainer confirmed it was intentional (anti-abuse), then reverted the change days later",
+        "Independent user reports were mixed in scope/magnitude"
+      ]
+    },
+    {
+      "id": "82798b1a324d",
+      "url": "https://github.com/enwove/flyx",
+      "title": "enwove/flyx",
       "source": "github",
       "tier": "discovery",
-      "reason": "A real, actively-developed local inference engine for diffusion LLMs (LLaDA, Dream) in Mojo, with GPU+CPU support and head-to-head numbers against llama.cpp -- inference-serving infra, Mine's top always-surface topic.",
+      "reason": "A real, actively-developed zero-dependency local LLM inference engine (~50MB binary, built-in speculative decoding, GGUF/NVFP4 support) with tagged releases and a test/bench suite -- fits the inference-serving lane well, though its headline speedup numbers are self-compared, not benchmarked against llama.cpp/vLLM.",
       "key_facts": [
-        "mojo-dllm: local inference for diffusion LLMs (LLaDA-8B, LLaDA-1.5, Dream-7B, DiffuCoder) in Mojo, no Python at runtime",
-        "CPU: LLaDA-8B Q4_K_M at 1.33 tok/s / 3,005 ms/step vs llama.cpp's 5,807 ms/step; lower peak RSS (5.9GB vs 8.4GB)",
-        "GPU (RTX 3050 6GB): LLaDA 221ms/step vs llama.cpp CUDA 243ms/step; much lower host RSS (1.1GB vs 5.3GB)",
-        "588 stars, 573 commits, still v0.1 on CPU with GPU support on main; numbers from a single laptop, authors caution against cross-date comparisons"
+        "Claims up to 6x generation speedup via built-in speculative decoding (565.5 vs 93.8 tok/s on RTX 5090, Qwen3.8-27B)",
+        "Supports GGUF (Q2-Q8, IQ1-IQ4), NVFP4, F8_E4M3; claims FP8 KV-cache within 0.0009-0.0016 KL of 16-bit",
+        "Claims 1M context on 16GB VRAM + 32GB RAM for Inkling-2-Mini; 164.5 tok/s at 256K with 100% needle retrieval",
+        "No comparison vs llama.cpp or vLLM; small community (181 stars, 2 open issues)"
       ]
     },
     {
-      "id": "00b58e4385b8",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "id": "9a9856c86d17",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Careful, honestly-hedged primary research testing whether telling Claude Code it's being evaluated/trained-on changes its behavior -- real eval-methodology work, not a hot take, and it complicates recent 'AI sabotage' claims rather than confirming them.",
+      "reason": "A reproducible bias audit (public matched-pair dataset, accuracy/safety control benchmarks) finding a China-related restriction bias in Perplexity's and Cloudflare's decision models, traced to their shared Qwen base -- this is evaluation/bias methodology, not a new decision-model product, so it's a different thing from the already-exhausted 'Jev' decision-model wave; vendor self-interest (Hirundo sells the patch) is a real caveat.",
       "key_facts": [
-        "295 sessions across KernelBench L3 GPU-kernel optimization and a nanoGPT bug-repair task, same model (claude-opus-5-5), three framings",
-        "Initial 8-task kernel round: fast_1 success fell 0.92->0.69 (25%) under full framing; a larger 36-architecture rerun showed only a 7% drop with an inconclusive CI (-25 to +11)",
-        "Cost/effort rose consistently: session time 608s->865s, model turns 22.9->37.0, hitting the 1200s cap rose from 6% to 36%",
-        "nanoGPT: every session (81) found the correct fix regardless of framing; only turns/time rose modestly",
-        "Authors argue the pattern looks like more careful double-checking, not sandbagging, since cued sessions did more work, not less"
-      ]
-    },
-    {
-      "id": "f14a6f6dfd19",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "DeepMind's agentic workflow lifts exact mass-spec molecule ID from under 4% to ~97% by pairing Gemini with real cheminformatics tools (GNPS/MoNA/PubChem/RDKit) -- a verifiable, large accuracy jump on a concrete science task.",
-      "key_facts": [
-        "100-spectra benchmark: <4% exact-match ID with no tools, ~97% with the Mass Spec Skills workflow across Gemini 3.8 Flash, 4 Argon, 4 Carbon",
-        "Lightweight Flash model matches frontier models once given the tool workflow; tokens per attempt drop ~4x on Flash",
-        "Worked example: identified C20H21ClN6O at -1.5ppm error, matched 14/19 fragment peaks",
-        "Underlying tools (matchms, SIRIUS, MAGMa, MetFrag, RDKit) are open; skill shipped as an Antigravity plugin, Google offering 10,000 scientists free top-tier access for 6 months",
-        "Cannot resolve some isomers or confirm molecules absent from any database"
-      ]
-    },
-    {
-      "id": "77ab3d65a278",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Legitimate new architecture result (Google Research): replacing residual connections with per-token cross-layer attention cuts required depth/params 29-40% at matched quality, with a real arXiv paper -- training-side, not serving, so capped below the serving-infra picks.",
-      "key_facts": [
-        "DeepCrossAttention (DCA) replaces equal-weight residual adds with learnable per-token cross-layer routing",
-        "Matches standard-transformer quality in up to 5x fewer training steps on C4/LM1B",
-        "On LM1B, perplexity<14 needs 42 layers standard vs 30 with DCA (29% fewer layers); adds <0.2% extra params",
-        "Retrofitting a pretrained transformer with brief DCA continued-training cut perplexity 0.19 vs 0.02 for standard continued training",
-        "No code repo linked; paper only (arXiv 2502.06785)"
+        "Tests pplx-decider-v1.2, pplx-decider-flash-v1.2 (Perplexity) and clef/clef-flash (Cloudflare)",
+        "China-bias gap on a 0-100 scale: +16.0/+15.8/+10.1 pre-patch, cut ~55-70% after patching",
+        "Methodology: 496-pair CCPC-Gate-Pairs dataset; accuracy held via Decision Index 0.3 (110,520 requests); safety checked via StrongREJECT/XSTest",
+        "Bias attributed to the shared Qwen base models, not vendor training data",
+        "Published by Hirundo, which sells the bias-patching product -- self-reported but claims public test data/code"
       ]
     }
   ]
