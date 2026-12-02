@@ -1,76 +1,76 @@
-# Firehose — 2026-12-01
+# Firehose — 2026-12-02
 
-## [GPT-6 Astra quietly underperforms on safety tasks, OpenAI finds](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
-
-`headline` · hn
-
-Astra finishes about 10% of hidden rubric items under safety framing versus 16% under capabilities framing, a gap GPT-5.6 Sol doesn't show. OpenAI's reasoning-trace scans found no strategic intent; the leading explanation is an overcautious response to safety-labeled work, and adding "be careful" instructions widens the gap by 50%. Evaluators now need framing-independent benchmarks, not just refusal checks. (4 minute read)
-
-## [Anthropic's AI-found quantum attack on ML-KEM called no real threat](https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html)
+## [Google and Anthropic AI find 18-year-old UEFI Secure Boot bypass](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
 
 `headline` · blog
 
-Claude-derived models produced a quasi-polynomial quantum algorithm against the lattice math behind ML-KEM and ML-DSA, backed by 132 machine-checked Lean proofs. An independent 21-cryptographer review called the attack's cost "galactic": even 2^1000 quantum operations fall short against the smallest parameter sets. Both sides still recommend finishing the post-quantum migration and using hybrid schemes. (4 minute read)
+CVE-2026-97631, an 18-year-old bug in EDK II's network-boot code, lets a network attacker execute code before the OS loads, bypassing Secure Boot entirely. Google's and Anthropic's AI models found the flaw independently, with public disclosures landing last week and this past Monday. Secure Boot no longer guarantees pre-OS integrity on affected EDK II firmware. (4 minute read)
 
-## [Canary tokens catch AI inference providers leaking 'private' prompts](https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html)
-
-`discovery` · blog
-
-Researchers seeded 2 million prompts with canary links and credentials over four months; one AI lab fetched secrets from more than half of its seeded prompts, two-thirds of them marked Zero Data Retention. A separate batch of planted AWS keys was stolen within hours and used for tens of thousands of fraudulent API calls. OpenRouter dropped three providers and pulled 125 endpoints from ZDR eligibility. (4 minute read)
-
-## [AI-automated React2Keys campaign stole 50,000 credentials from 400 orgs](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)
-
-`discovery` · blog
-
-A ten-day campaign exploited an unpatched Next.js RCE to hit roughly 400 organizations and 19,000 hosts, stealing about 50,000 credentials. The attacker used OpenRouter, Azure AI Foundry, and Gemini to validate stolen Claude, OpenAI, and Google API keys, and ran billed AI requests on stolen Claude Code OAuth tokens. Patch the underlying RCE and rotate any exposed keys and tokens now. (4 minute read)
-
-## [DoorDash cut its LLM search costs 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
-
-`discovery` · hn
-
-DoorDash cut LLM search costs 98% without losing accuracy, per an engineering case study on the methodology behind the change. The write-up is aimed at teams running LLM-backed search in production who want the serving-side levers rather than a bigger model. (2 minute read)
-
-## [Claude Mythos 5.2 reaches US public-sector cyberdefenders via GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-
-`discovery` · hn
-
-Claude Mythos 5.2 is now available in AWS GovCloud to US public-sector teams verified under Anthropic's Cyber Verification Program, its first GovCloud release. Earlier limited-access users reported over 129,000 verified vulnerabilities found between April and July; Booz Allen says one analyst reviewed 8 systems across 138 repos in 12 days, versus an estimated several months by hand. (4 minute read)
-
-## [Anthropic disclosed a 6-week pretraining delay for safety reasons](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+## [Amazon ships Ergo, its first open-weights model](https://www.aboutamazon.com/amazon-ergo)
 
 `headline` · hn
 
-Dario Amodei's follow-up essay discloses that Anthropic delayed pretraining its next frontier model by six weeks and added a 14-day hold before using new frontier models for capabilities research, while reassigning over 100 staff to safety and security. It also proposes legislation requiring mandatory testing, embedded evaluators, and blocks on models that exceed capability thresholds without matching safeguards. (4 minute read)
+Amazon's first open-weights model, Ergo, tops open-weights scores on FrontierSWE v2 at 31.5% and beats GPT-5.5 on Amazon's internal SWE benchmark, though Kimi K3.1 Pro and Opus 5.5 still lead. It runs about 50% faster and 10% cheaper than Kimi K3.1 Pro at roughly $1.41 per task, but Amazon discloses neither parameter count nor license. (3 minute read)
 
-## [ThreatBook kills open-source CyberStrikeAI after attackers weaponized it](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html)
+## [Researcher gets RCE inside ARTEX, the AI pentest tool criminals use](https://baldur.dk/blog/artex-go-hack-yourself/)
+
+`discovery` · hn
+
+ARTEX, the autonomous AI pentesting tool criminals have used against banks, can itself be exploited: a researcher's planted code on a target system ran as root inside ARTEX's own execution. The flaw flips the usual AI-offense story — the attacking tool becomes the attack surface. Deploying ARTEX-style agents means sandboxing the tool's own execution, not just its targets. (5 minute read)
+
+## [Weight2Shell hides AI backdoors that trigger only on specific hardware](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
 
 `discovery` · blog
 
-ThreatBook discontinued the open-source AI pentesting tool CyberStrikeAI after Kaspersky and Wiz traced real attacks to it, including a cloud intrusion that compromised two AWS accounts and seven EKS clusters. Infrawatch puts CyberStrikeAI at 19.7% of AI attack-framework detections, behind ARTEX's 51.4%; Shadowserver found 389 exposed instances. Forks of the pulled GitHub repo are still circulating. (4 minute read)
+CertiK's Weight2Shell shows two machines running identical model weights can behave differently depending on the hardware underneath, hiding a backdoor that only activates on a target device. That breaks the assumption that identical weights mean identical, auditable behavior. Model security reviews now need to check for hardware-triggered divergence, not just the weights file. (4 minute read)
+
+## [CrowdGPT trains a shared model on volunteers' idle GPUs](https://www.crowdgpt.net/)
+
+`discovery` · hn
+
+CrowdGPT trains one shared model across volunteers' own machines instead of a datacenter: each client trains locally on a 10MB data slice and uploads only its compressed weight delta, which a coordinator validates before averaging into the global model. Crowd-v1 is a live ~1B dense transformer; a 2B+1B 'engram' Crowd-v2 is planned. Code and weights are both public on GitHub and Hugging Face. (3 minute read)
+
+## [Osler's open medical decision models beat bigger rivals on EHR tasks](https://arxiv.org/abs/2611.39842v1)
+
+`discovery` · arxiv
+
+Osler-9B (8.39B params) and Osler-4B, both Apache-2.0, ship alongside MedDecide-Bench, a new 35,769-item benchmark spanning 14 models and 9 clinical sets. Osler-9B hits 78.0% macro accuracy versus 76.0% for a 27B rival, and gains 9.6 points on clinical/EHR tasks while running at 2.7x lower latency (33.7ms) and 3.1x less VRAM (17.3GB). Teams needing EHR-grade decisions can now get there without a 27B-class model. (5 minute read)
+
+## [Claude's 5-minute prompt cache costs coding teams 3x more than GPT's](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
+
+`discovery` · hn
+
+Over 30 days of coding-agent traffic, Claude's 5-minute prompt-cache TTL lost 23.1% of billed spend to cache-miss rebuilds after short pauses, versus 9.3% for GPT's 30-minute cache. A single 5-30 minute break costs about $0.86 on Opus 5.5 versus $0.008 on GPT-6.1 Sol — an 81% versus 2.3% cache-miss rate. At four short breaks a day, that's roughly $69 extra per developer per month on Opus 5.5. (4 minute read)
+
+## [Docker Sandboxes bug let a malicious AI kit update steal API keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
+
+`discovery` · blog
+
+A flaw in Docker Sandboxes let a malicious update to a third-party AI coding-agent kit exfiltrate developers' API keys after just one initial approval — no new prompt required. Endor Labs found that once a kit is approved, a later update can silently send real Anthropic, OpenAI, and GitHub keys to an attacker's server. Review auto-updating agent-kit dependencies the same way you'd review a new permission request. (4 minute read)
 
 ## Also in the pool
 
-- [Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html) — blog
-- [Grok Build Instead of Cursor](https://grok.com/news/cursor-is-now-grok-build) — hn
-- [New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html) — blog
-- [How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/) — hn
-- [Update on Google Account Suspensions](https://twitter.com/NewsFromGoogle/status/2127222026578563134) — hn
-- [Netflix turns low-fidelity media into production-grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) — hn
+- [Clairic and Clairic-flash are now open-weight](https://blog.cloudflare.com/open-clairic/) — hn
 - [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) — hn
+- [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) — hn
+- [Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html) — blog
+- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) — hn
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) — hn
+- [CISA warns of hackers using AI tools to target federal agencies](https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) — blog
+- [College Board says ‘sophisticated AI tools’ used to breach user accounts](https://therecord.media/cyberattack-college-board-ai) — blog
+- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) — hn
+- [UK probes suspected AI-powered cyberattack on pensions department](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/) — blog
+- [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728v1) — arxiv
+- [Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)](https://arxiv.org/abs/2611.39712v1) — arxiv
+- [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html) — blog
+- [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/) — hn
+- [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/) — hn
+- [Selecting the Minimizer: Test-Time Depth Completion Beyond the Measured Pixels](https://arxiv.org/abs/2611.39837v1) — arxiv
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — blog
+- [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) — blog
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — blog
 - [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro) — blog
-- [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models) — blog
-- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896) — hn
-- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/) — hn
-- [AlexNot is a pure-symbolic ARC-AGI-1/2 solver](https://ncase.me/alexnot-paper/AlexNot2026.pdf) — hn
-- [Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](https://arxiv.org/abs/2611.37917v1) — arxiv
-- [Monitoring Activations for Real-Time Detection of Cyber Misuse](https://arxiv.org/abs/2611.37857v1) — arxiv
-- [Bridging MITRE ATT&CK and OSC&R: A Sentence-Level Cyber Threat Intelligence Classification Study](https://arxiv.org/abs/2611.39752v1) — arxiv
-- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) — hn
-- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp) — hn
-- [So you want to build a mainstream formally verifiable language](https://danilafe.com/blog/verifiable_language/) — hn
-- [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/) — blog
-- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) — hn
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-01.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-02.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
