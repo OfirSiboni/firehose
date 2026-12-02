@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "c91957f1152d",
@@ -8,7 +8,8 @@
       "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
       "source": "blog",
       "tier": "headline",
-      "summary": "CVE-2026-97631, an 18-year-old bug in EDK II's network-boot code, lets a network attacker execute code before the OS loads, bypassing Secure Boot entirely. Google's and Anthropic's AI models found the flaw independently, with public disclosures landing last week and this past Monday. Secure Boot no longer guarantees pre-OS integrity on affected EDK II firmware. (4 minute read)"
+      "summary": "CVE-2026-97631, an 18-year-old bug in EDK II's network-boot code, lets a network attacker execute code before the OS loads, bypassing Secure Boot entirely. Google's and Anthropic's AI models found the flaw independently, with public disclosures landing last week and this past Monday. Secure Boot no longer guarantees pre-OS integrity on affected EDK II firmware. (4 minute read)",
+      "message_id": 618
     },
     {
       "id": "2fab1b5d17b3",
@@ -16,7 +17,8 @@
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "source": "hn",
       "tier": "headline",
-      "summary": "Amazon's first open-weights model, Ergo, tops open-weights scores on FrontierSWE v2 at 31.5% and beats GPT-5.5 on Amazon's internal SWE benchmark, though Kimi K3.1 Pro and Opus 5.5 still lead. It runs about 50% faster and 10% cheaper than Kimi K3.1 Pro at roughly $1.41 per task, but Amazon discloses neither parameter count nor license. (3 minute read)"
+      "summary": "Amazon's first open-weights model, Ergo, tops open-weights scores on FrontierSWE v2 at 31.5% and beats GPT-5.5 on Amazon's internal SWE benchmark, though Kimi K3.1 Pro and Opus 5.5 still lead. It runs about 50% faster and 10% cheaper than Kimi K3.1 Pro at roughly $1.41 per task, but Amazon discloses neither parameter count nor license. (3 minute read)",
+      "message_id": 619
     },
     {
       "id": "c00d1fafa37f",
@@ -24,7 +26,8 @@
       "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "ARTEX, the autonomous AI pentesting tool criminals have used against banks, can itself be exploited: a researcher's planted code on a target system ran as root inside ARTEX's own execution. The flaw flips the usual AI-offense story — the attacking tool becomes the attack surface. Deploying ARTEX-style agents means sandboxing the tool's own execution, not just its targets. (5 minute read)"
+      "summary": "ARTEX, the autonomous AI pentesting tool criminals have used against banks, can itself be exploited: a researcher's planted code on a target system ran as root inside ARTEX's own execution. The flaw flips the usual AI-offense story — the attacking tool becomes the attack surface. Deploying ARTEX-style agents means sandboxing the tool's own execution, not just its targets. (5 minute read)",
+      "message_id": 620
     },
     {
       "id": "b4b4304da442",
@@ -32,7 +35,8 @@
       "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "CertiK's Weight2Shell shows two machines running identical model weights can behave differently depending on the hardware underneath, hiding a backdoor that only activates on a target device. That breaks the assumption that identical weights mean identical, auditable behavior. Model security reviews now need to check for hardware-triggered divergence, not just the weights file. (4 minute read)"
+      "summary": "CertiK's Weight2Shell shows two machines running identical model weights can behave differently depending on the hardware underneath, hiding a backdoor that only activates on a target device. That breaks the assumption that identical weights mean identical, auditable behavior. Model security reviews now need to check for hardware-triggered divergence, not just the weights file. (4 minute read)",
+      "message_id": 621
     },
     {
       "id": "c66d4d19a424",
@@ -40,7 +44,8 @@
       "url": "https://www.crowdgpt.net/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "CrowdGPT trains one shared model across volunteers' own machines instead of a datacenter: each client trains locally on a 10MB data slice and uploads only its compressed weight delta, which a coordinator validates before averaging into the global model. Crowd-v1 is a live ~1B dense transformer; a 2B+1B 'engram' Crowd-v2 is planned. Code and weights are both public on GitHub and Hugging Face. (3 minute read)"
+      "summary": "CrowdGPT trains one shared model across volunteers' own machines instead of a datacenter: each client trains locally on a 10MB data slice and uploads only its compressed weight delta, which a coordinator validates before averaging into the global model. Crowd-v1 is a live ~1B dense transformer; a 2B+1B 'engram' Crowd-v2 is planned. Code and weights are both public on GitHub and Hugging Face. (3 minute read)",
+      "message_id": 622
     },
     {
       "id": "fe00f22e2af0",
@@ -48,7 +53,8 @@
       "url": "https://arxiv.org/abs/2611.39842v1",
       "source": "arxiv",
       "tier": "discovery",
-      "summary": "Osler-9B (8.39B params) and Osler-4B, both Apache-2.0, ship alongside MedDecide-Bench, a new 35,769-item benchmark spanning 14 models and 9 clinical sets. Osler-9B hits 78.0% macro accuracy versus 76.0% for a 27B rival, and gains 9.6 points on clinical/EHR tasks while running at 2.7x lower latency (33.7ms) and 3.1x less VRAM (17.3GB). Teams needing EHR-grade decisions can now get there without a 27B-class model. (5 minute read)"
+      "summary": "Osler-9B (8.39B params) and Osler-4B, both Apache-2.0, ship alongside MedDecide-Bench, a new 35,769-item benchmark spanning 14 models and 9 clinical sets. Osler-9B hits 78.0% macro accuracy versus 76.0% for a 27B rival, and gains 9.6 points on clinical/EHR tasks while running at 2.7x lower latency (33.7ms) and 3.1x less VRAM (17.3GB). Teams needing EHR-grade decisions can now get there without a 27B-class model. (5 minute read)",
+      "message_id": 623
     },
     {
       "id": "61444d911f5b",
@@ -56,7 +62,8 @@
       "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Over 30 days of coding-agent traffic, Claude's 5-minute prompt-cache TTL lost 23.1% of billed spend to cache-miss rebuilds after short pauses, versus 9.3% for GPT's 30-minute cache. A single 5-30 minute break costs about $0.86 on Opus 5.5 versus $0.008 on GPT-6.1 Sol — an 81% versus 2.3% cache-miss rate. At four short breaks a day, that's roughly $69 extra per developer per month on Opus 5.5. (4 minute read)"
+      "summary": "Over 30 days of coding-agent traffic, Claude's 5-minute prompt-cache TTL lost 23.1% of billed spend to cache-miss rebuilds after short pauses, versus 9.3% for GPT's 30-minute cache. A single 5-30 minute break costs about $0.86 on Opus 5.5 versus $0.008 on GPT-6.1 Sol — an 81% versus 2.3% cache-miss rate. At four short breaks a day, that's roughly $69 extra per developer per month on Opus 5.5. (4 minute read)",
+      "message_id": 624
     },
     {
       "id": "7533c27b713d",
@@ -64,7 +71,8 @@
       "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "A flaw in Docker Sandboxes let a malicious update to a third-party AI coding-agent kit exfiltrate developers' API keys after just one initial approval — no new prompt required. Endor Labs found that once a kit is approved, a later update can silently send real Anthropic, OpenAI, and GitHub keys to an attacker's server. Review auto-updating agent-kit dependencies the same way you'd review a new permission request. (4 minute read)"
+      "summary": "A flaw in Docker Sandboxes let a malicious update to a third-party AI coding-agent kit exfiltrate developers' API keys after just one initial approval — no new prompt required. Endor Labs found that once a kit is approved, a later update can silently send real Anthropic, OpenAI, and GitHub keys to an attacker's server. Review auto-updating agent-kit dependencies the same way you'd review a new permission request. (4 minute read)",
+      "message_id": 625
     }
   ]
 }
