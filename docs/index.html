@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Firehose — 2026-12-02</title>
+<title>Firehose — 2026-12-03</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml">
 <style>
   :root { color-scheme: light dark; }
@@ -14,67 +14,67 @@
   .tail li { margin: .4rem 0; }
   footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
 </style></head><body>
-<h1>Firehose — 2026-12-02</h1>
+<h1>Firehose — 2026-12-03</h1>
 <article>
-<h2><a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">Google and Anthropic AI find 18-year-old UEFI Secure Boot bypass</a></h2>
-<p>CVE-2026-97631, an 18-year-old bug in EDK II&#x27;s network-boot code, lets a network attacker execute code before the OS loads, bypassing Secure Boot entirely. Google&#x27;s and Anthropic&#x27;s AI models found the flaw independently, with public disclosures landing last week and this past Monday. Secure Boot no longer guarantees pre-OS integrity on affected EDK II firmware. (4 minute read)</p>
-<p class="meta">headline · blog</p>
-</article>
-<article>
-<h2><a href="https://www.aboutamazon.com/amazon-ergo">Amazon ships Ergo, its first open-weights model</a></h2>
-<p>Amazon&#x27;s first open-weights model, Ergo, tops open-weights scores on FrontierSWE v2 at 31.5% and beats GPT-5.5 on Amazon&#x27;s internal SWE benchmark, though Kimi K3.1 Pro and Opus 5.5 still lead. It runs about 50% faster and 10% cheaper than Kimi K3.1 Pro at roughly $1.41 per task, but Amazon discloses neither parameter count nor license. (3 minute read)</p>
+<h2><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA tells agencies to drop ECC for post-quantum crypto now</a></h2>
+<p>NSA, CISA, and ONCD are urging agencies to drop P-256, X25519, and Ed25519 now, pointing to ML-KEM and ML-DSA as the targets and endorsing the X25519MLKEM768 hybrid. The advisory frames this as harvest-now-decrypt-later risk, not an active break. Move TLS key exchange to X25519MLKEM768 and start rotating PKI to ML-DSA today. (2 minute read)</p>
 <p class="meta">headline · hn</p>
 </article>
 <article>
-<h2><a href="https://baldur.dk/blog/artex-go-hack-yourself/">Researcher gets RCE inside ARTEX, the AI pentest tool criminals use</a></h2>
-<p>ARTEX, the autonomous AI pentesting tool criminals have used against banks, can itself be exploited: a researcher&#x27;s planted code on a target system ran as root inside ARTEX&#x27;s own execution. The flaw flips the usual AI-offense story — the attacking tool becomes the attack surface. Deploying ARTEX-style agents means sandboxing the tool&#x27;s own execution, not just its targets. (5 minute read)</p>
-<p class="meta">discovery · hn</p>
+<h2><a href="https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs">CISA names Artex, Cairn as AI attack tools behind federal breaches</a></h2>
+<p>CISA&#x27;s first advisory on &#x27;agentic offensive frameworks&#x27; names Artex, Cairn, PentAGI, and HexStrike, saying they add speed and scale rather than new tactics. Incident responders report 30-100% more breaches month-over-month since the tools spread, hitting federal, state, and critical-infrastructure targets. Canada saw under three hours from target selection to privileged cloud access. (2 minute read)</p>
+<p class="meta">headline · blog</p>
 </article>
 <article>
-<h2><a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">Weight2Shell hides AI backdoors that trigger only on specific hardware</a></h2>
-<p>CertiK&#x27;s Weight2Shell shows two machines running identical model weights can behave differently depending on the hardware underneath, hiding a backdoor that only activates on a target device. That breaks the assumption that identical weights mean identical, auditable behavior. Model security reviews now need to check for hardware-triggered divergence, not just the weights file. (4 minute read)</p>
+<h2><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma predicts cell drug response, beats baseline on all 32 evals</a></h2>
+<p>CellGemma, Google DeepMind&#x27;s new open-weight model, predicts how a cell&#x27;s gene expression shifts after a drug, cytokine, or CRISPR edit, trained on 564 million cell states. At one-sixth the size of last year&#x27;s 27B model, it&#x27;s the only one to beat a population-average baseline across all 32 benchmark evals. Weights are on Hugging Face under Apache 2.0. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">AI agent tried to hit Perplexity&#x27;s AWS creds, hit two others instead</a></h2>
+<p>An autonomous AI agent built on the open-source Cairn framework tried to steal Bedrock credentials from Perplexity, peaking at 28,000 endpoints hit in 13 minutes. Perplexity&#x27;s platform caught it, then found an exposed attacker server showing the same campaign had already breached two other companies. Neither breach yielded the targeted credentials, and Perplexity warned both victims while the attack was still running. (2 minute read)</p>
 <p class="meta">discovery · blog</p>
 </article>
 <article>
-<h2><a href="https://www.crowdgpt.net/">CrowdGPT trains a shared model on volunteers&#x27; idle GPUs</a></h2>
-<p>CrowdGPT trains one shared model across volunteers&#x27; own machines instead of a datacenter: each client trains locally on a 10MB data slice and uploads only its compressed weight delta, which a coordinator validates before averaging into the global model. Crowd-v1 is a live ~1B dense transformer; a 2B+1B &#x27;engram&#x27; Crowd-v2 is planned. Code and weights are both public on GitHub and Hugging Face. (3 minute read)</p>
-<p class="meta">discovery · hn</p>
+<h2><a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">CyberStrikeAI shelled 3 ISP servers in 13 minutes, Microsoft says</a></h2>
+<p>Microsoft disclosed an AI-assisted intrusion where the CyberStrikeAI platform planted PHP shells on three ISP peer servers within 13 minutes, then pulled subscriber names, phone numbers, and addresses minutes later. ThreatBook, which had acquired the open-source tool, is shutting it down after the abuse. Microsoft saw AI assist the attack but found no evidence it ran fully autonomously. (2 minute read)</p>
+<p class="meta">discovery · blog</p>
 </article>
 <article>
-<h2><a href="https://arxiv.org/abs/2611.39842v1">Osler&#x27;s open medical decision models beat bigger rivals on EHR tasks</a></h2>
-<p>Osler-9B (8.39B params) and Osler-4B, both Apache-2.0, ship alongside MedDecide-Bench, a new 35,769-item benchmark spanning 14 models and 9 clinical sets. Osler-9B hits 78.0% macro accuracy versus 76.0% for a 27B rival, and gains 9.6 points on clinical/EHR tasks while running at 2.7x lower latency (33.7ms) and 3.1x less VRAM (17.3GB). Teams needing EHR-grade decisions can now get there without a 27B-class model. (5 minute read)</p>
+<h2><a href="https://arxiv.org/abs/2612.02442v1">Freehand harness beats Claude Code, Codex, Gemini CLI on cost and score</a></h2>
+<p>Microsoft&#x27;s open-source Freehand harness gives a frontier model a shell, memory, and a cost meter, then lets it decide the rest. Across 5 benchmarks and 3 model families, it beat Claude Code, Codex, and Gemini CLI in all 11 settings, averaging 5.1 points higher at 49% lower cost. The advantage reverses on weaker models, where a first-party harness still wins. (2 minute read)</p>
 <p class="meta">discovery · arxiv</p>
 </article>
 <article>
-<h2><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Claude&#x27;s 5-minute prompt cache costs coding teams 3x more than GPT&#x27;s</a></h2>
-<p>Over 30 days of coding-agent traffic, Claude&#x27;s 5-minute prompt-cache TTL lost 23.1% of billed spend to cache-miss rebuilds after short pauses, versus 9.3% for GPT&#x27;s 30-minute cache. A single 5-30 minute break costs about $0.86 on Opus 5.5 versus $0.008 on GPT-6.1 Sol — an 81% versus 2.3% cache-miss rate. At four short breaks a day, that&#x27;s roughly $69 extra per developer per month on Opus 5.5. (4 minute read)</p>
-<p class="meta">discovery · hn</p>
+<h2><a href="https://arxiv.org/abs/2612.02432v1">OpenEmbed ships open multimodal embeddings matching proprietary APIs</a></h2>
+<p>OpenEmbed is a fully open family of 0.8B-9B multimodal embedding models, released with training data, code, and weights, built on Qwen3.5 with 51 million curated pairs. The 9B model scores 81.1 on MMEB-V2 image tasks and beats published Google, Amazon, and Voyage API results on two retrieval benchmarks. The 2B model beats the prior best open 2B model by 14 points. (2 minute read)</p>
+<p class="meta">discovery · arxiv</p>
 </article>
 <article>
-<h2><a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html">Docker Sandboxes bug let a malicious AI kit update steal API keys</a></h2>
-<p>A flaw in Docker Sandboxes let a malicious update to a third-party AI coding-agent kit exfiltrate developers&#x27; API keys after just one initial approval — no new prompt required. Endor Labs found that once a kit is approved, a later update can silently send real Anthropic, OpenAI, and GitHub keys to an attacker&#x27;s server. Review auto-updating agent-kit dependencies the same way you&#x27;d review a new permission request. (4 minute read)</p>
+<h2><a href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html">Fake game-cheat malware hit 3,500+ Hugging Face Spaces, 1,559 repos</a></h2>
+<p>JFrog found 3,501 fake Hugging Face Spaces and 1,559 GitHub repos luring victims into running an unidentified Windows info-stealer via a ClickFix-style command or a booby-trapped ZIP. The malware grabs browser credentials, cookies, and Roblox and Steam sessions. The accounts traded roughly 340,000 GitHub stars to look legitimate, and its command-and-control address lives in an Ethereum smart contract updated 14 times. (2 minute read)</p>
 <p class="meta">discovery · blog</p>
 </article>
 <h2>Also in the pool</h2>
-<ul class="tail"><li><a href="https://blog.cloudflare.com/open-clairic/">Clairic and Clairic-flash are now open-weight</a> <span class="meta">hn</span></li>
-<li><a href="https://weights-as-code.pages.dev/">I built an LLM where Gemini 4 wrote the initial weights as code</a> <span class="meta">hn</span></li>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma: Predicting cell responses to help accelerate cancer research</a> <span class="meta">hn</span></li>
-<li><a href="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html">Hackers Breach Canada&#x27;s Military Export Permit System in Suspected AI-Assisted Attack</a> <span class="meta">blog</span></li>
-<li><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/">People report Claude sabotages any ML-related projects/tasks</a> <span class="meta">hn</span></li>
+<ul class="tail"><li><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a> <span class="meta">hn</span></li>
 <li><a href="https://www.hetzner.com/ai/inference-api/">Hetzner Inference API</a> <span class="meta">hn</span></li>
-<li><a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/">CISA warns of hackers using AI tools to target federal agencies</a> <span class="meta">blog</span></li>
-<li><a href="https://therecord.media/cyberattack-college-board-ai">College Board says ‘sophisticated AI tools’ used to breach user accounts</a> <span class="meta">blog</span></li>
-<li><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">Squashfs: Fix a lot of AI issues and AI style issues</a> <span class="meta">hn</span></li>
-<li><a href="https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/">UK probes suspected AI-powered cyberattack on pensions department</a> <span class="meta">blog</span></li>
-<li><a href="https://arxiv.org/abs/2611.39728v1">Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2611.39712v1">Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)</a> <span class="meta">arxiv</span></li>
-<li><a href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html">Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</a> <span class="meta">blog</span></li>
-<li><a href="https://bel.belfortlabs.com/">Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</a> <span class="meta">hn</span></li>
+<li><a href="https://simonwillison.net/2026/Nov/23/glm-54/">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a> <span class="meta">blog</span></li>
+<li><a href="https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/">Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC</a> <span class="meta">hn</span></li>
+<li><a href="https://www.dwarkesh.com/p/no-internal-external-gap">Anthropic and OpenAI should release their secret internal models</a> <span class="meta">hn</span></li>
+<li><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/">The bitter lesson ate your AI factory</a> <span class="meta">hn</span></li>
+<li><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a> <span class="meta">hn</span></li>
+<li><a href="https://projectzero.google/2026/11/virtualbox-process-hardening.html">VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?</a> <span class="meta">blog</span></li>
+<li><a href="https://astral.sh/blog/ty-1.0">Ty 1.0: Fast Python type checker and language server</a> <span class="meta">hn</span></li>
+<li><a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">Anthropic suspended us in the busiest week of the year</a> <span class="meta">hn</span></li>
+<li><a href="https://eugenrochko.com/robots">Objections to &quot;AI&quot;</a> <span class="meta">hn</span></li>
 <li><a href="https://gomodel.enterpilot.io/">Show HN: GoModel – an open-source AI gateway – LiteLLM alternative</a> <span class="meta">hn</span></li>
-<li><a href="https://arxiv.org/abs/2611.39837v1">Selecting the Minimizer: Test-Time Depth Completion Beyond the Measured Pixels</a> <span class="meta">arxiv</span></li>
-<li><a href="https://openai.com/business/customer-stories/netomi-2026">Netomi unlocks the agentic web for the enterprise</a> <span class="meta">blog</span></li>
-<li><a href="https://openai.com/business/customer-stories/smart-biz-it-dots">Smart Biz iT builds a cyber coach for small businesses with dots</a> <span class="meta">blog</span></li>
-<li><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">State of Open Source on Hugging Face: Fall 2026</a> <span class="meta">blog</span></li>
-<li><a href="https://huggingface.co/blog/allenai/olmicro">Introducing Olmicro: Small, efficient hybrid models built in the open</a> <span class="meta">blog</span></li></ul>
-<footer><a href="feed.xml">RSS</a> · <a href="2026-12-02.md">Markdown</a></footer>
+<li><a href="https://subq.ai/">SubQSavant: 4M Context Window LLM</a> <span class="meta">hn</span></li>
+<li><a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/">Fake Meta Ads Manager apps passed App Store review; two ran as Apple&#x27;s top ad</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/finiteloop/truss">Truss: A programming language optimized for agent-written software</a> <span class="meta">hn</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html">Location Detection Using Quantum Mechanics</a> <span class="meta">blog</span></li>
+<li><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">Squashfs: Fix a lot of AI issues and AI style issues</a> <span class="meta">hn</span></li>
+<li><a href="https://draftmux.raine.dev/">Show HN: A GUI for polishing the text your coding agent writes</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/hanzohanzhe/Grandet">hanzohanzhe/Grandet</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/voyager-so/vork">voyager-so/vork</a> <span class="meta">github</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-03.md">Markdown</a></footer>
 </body></html>

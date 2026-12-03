@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-03",
+  "sent": false,
+  "items": [
+    {
+      "id": "1743731249f4",
+      "title": "NSA tells agencies to drop ECC for post-quantum crypto now",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "hn",
+      "tier": "headline",
+      "summary": "NSA, CISA, and ONCD are urging agencies to drop P-256, X25519, and Ed25519 now, pointing to ML-KEM and ML-DSA as the targets and endorsing the X25519MLKEM768 hybrid. The advisory frames this as harvest-now-decrypt-later risk, not an active break. Move TLS key exchange to X25519MLKEM768 and start rotating PKI to ML-DSA today. (2 minute read)"
+    },
+    {
+      "id": "4458a1356a35",
+      "title": "CISA names Artex, Cairn as AI attack tools behind federal breaches",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "CISA's first advisory on 'agentic offensive frameworks' names Artex, Cairn, PentAGI, and HexStrike, saying they add speed and scale rather than new tactics. Incident responders report 30-100% more breaches month-over-month since the tools spread, hitting federal, state, and critical-infrastructure targets. Canada saw under three hours from target selection to privileged cloud access. (2 minute read)"
+    },
+    {
+      "id": "0a209611f4bf",
+      "title": "CellGemma predicts cell drug response, beats baseline on all 32 evals",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source": "hn",
+      "tier": "headline",
+      "summary": "CellGemma, Google DeepMind's new open-weight model, predicts how a cell's gene expression shifts after a drug, cytokine, or CRISPR edit, trained on 564 million cell states. At one-sixth the size of last year's 27B model, it's the only one to beat a population-average baseline across all 32 benchmark evals. Weights are on Hugging Face under Apache 2.0. (2 minute read)"
+    },
+    {
+      "id": "da9ad9354ccd",
+      "title": "AI agent tried to hit Perplexity's AWS creds, hit two others instead",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "An autonomous AI agent built on the open-source Cairn framework tried to steal Bedrock credentials from Perplexity, peaking at 28,000 endpoints hit in 13 minutes. Perplexity's platform caught it, then found an exposed attacker server showing the same campaign had already breached two other companies. Neither breach yielded the targeted credentials, and Perplexity warned both victims while the attack was still running. (2 minute read)"
+    },
+    {
+      "id": "3a51881186ac",
+      "title": "CyberStrikeAI shelled 3 ISP servers in 13 minutes, Microsoft says",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "Microsoft disclosed an AI-assisted intrusion where the CyberStrikeAI platform planted PHP shells on three ISP peer servers within 13 minutes, then pulled subscriber names, phone numbers, and addresses minutes later. ThreatBook, which had acquired the open-source tool, is shutting it down after the abuse. Microsoft saw AI assist the attack but found no evidence it ran fully autonomously. (2 minute read)"
+    },
+    {
+      "id": "a4e36b23cff6",
+      "title": "Freehand harness beats Claude Code, Codex, Gemini CLI on cost and score",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "source": "arxiv",
+      "tier": "discovery",
+      "summary": "Microsoft's open-source Freehand harness gives a frontier model a shell, memory, and a cost meter, then lets it decide the rest. Across 5 benchmarks and 3 model families, it beat Claude Code, Codex, and Gemini CLI in all 11 settings, averaging 5.1 points higher at 49% lower cost. The advantage reverses on weaker models, where a first-party harness still wins. (2 minute read)"
+    },
+    {
+      "id": "5e771121ab57",
+      "title": "OpenEmbed ships open multimodal embeddings matching proprietary APIs",
+      "url": "https://arxiv.org/abs/2612.02432v1",
+      "source": "arxiv",
+      "tier": "discovery",
+      "summary": "OpenEmbed is a fully open family of 0.8B-9B multimodal embedding models, released with training data, code, and weights, built on Qwen3.5 with 51 million curated pairs. The 9B model scores 81.1 on MMEB-V2 image tasks and beats published Google, Amazon, and Voyage API results on two retrieval benchmarks. The 2B model beats the prior best open 2B model by 14 points. (2 minute read)"
+    },
+    {
+      "id": "31d74a7dcc44",
+      "title": "Fake game-cheat malware hit 3,500+ Hugging Face Spaces, 1,559 repos",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "JFrog found 3,501 fake Hugging Face Spaces and 1,559 GitHub repos luring victims into running an unidentified Windows info-stealer via a ClickFix-style command or a booby-trapped ZIP. The malware grabs browser credentials, cookies, and Roblox and Steam sessions. The accounts traded roughly 340,000 GitHub stars to look legitimate, and its command-and-control address lives in an Ethereum smart contract updated 14 times. (2 minute read)"
+    }
+  ]
+}

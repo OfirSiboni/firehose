@@ -1,109 +1,116 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "stories": [
     {
-      "id": "c91957f1152d",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "source": "blog",
-      "tier": "headline",
-      "reason": "AI-found Secure Boot bypass with a real CVE: Google and Anthropic models independently found an 18-year-old EDK II network-boot flaw (CVE-2026-97631) letting a network attacker run code before the OS loads.",
-      "key_facts": [
-        "CVE-2026-97631, 18-year-old bug in EDK II network-boot code",
-        "Found independently by AI models at Google and Anthropic, disclosed publicly last week and Monday",
-        "Lets an attacker on the network at boot time run code before the OS loads, bypassing Secure Boot"
-      ]
-    },
-    {
-      "id": "2fab1b5d17b3",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "id": "1743731249f4",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
       "source": "hn",
       "tier": "headline",
-      "reason": "Amazon's first open-weights model, positioned for agentic coding; strong benchmark showing on self-reported numbers but no param count/license disclosed and a non-US rival (Kimi K3.1 Pro) beats it on several benchmarks Amazon highlights.",
+      "reason": "Massive (1568 pts): NSA formally advises immediate transition off ECC to post-quantum crypto, triggered by frontier-AI-disclosed cryptanalysis advances.",
       "key_facts": [
-        "Amazon Ergo: open-weights agentic reasoning model from Amazon Frontier Model Research, announced Dec 1 2026",
-        "FrontierSWE v2: 31.5% (top open-weights score); internal FMR-Bench AI SWE: 65.4 vs Kimi K3.1 Pro 58.6, GPT-5.5 55.3, Opus 4.8 40.8 (Opus 5.5 leads at 85.3)",
-        "On DeepSWE (74.2) and AutomationBench-AA (70.0) Ergo is second to Kimi K3.1 Pro",
-        "~14.3 min / $1.41 per task on internal benchmark, ~50% faster and 10% cheaper than Kimi K3.1 Pro",
-        "No parameter count or license named on the announcement page"
+        "NSA/CISA/ONCD joint advisory urges immediate PQC transition.",
+        "P-256/X25519/Ed25519 implicitly flagged weak; P-384/P-521 and RSA named as interim options.",
+        "ML-KEM and ML-DSA recommended as primary long-term targets; X25519MLKEM768 hybrid explicitly endorsed.",
+        "Advisory frames this as harvest-now-decrypt-later risk, not an immediate break."
       ]
     },
     {
-      "id": "c00d1fafa37f",
-      "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
-      "title": "How we got RCE in ARTEX",
+      "id": "4458a1356a35",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "CISA's first formal advisory on 'agentic offensive frameworks' names Artex, Cairn, PentAGI, HexStrike; confirms AI-driven attacks hit federal, state, and international targets at scale.",
+      "key_facts": [
+        "CISA: AOFs don't add new tactics but add speed/scale; 'numerous' incidents across federal, SLTT, and critical infra as of Nov 2026.",
+        "Named tools: Artex (FBI: used by low-skilled actors for multi-target ops, now used by Chinese state actors per Microsoft), Cairn (used by Chinese hackers for 0-day discovery per Amazon; used against US aerospace per Google), PentAGI, HexStrike, Cyber Strike AI.",
+        "US agencies with recent breach disclosures: Defense, Treasury, Transportation, Justice, Agriculture, CIA, ODNI, US Courts, FBI.",
+        "IR firms report 30-100% more breaches month-over-month; Canada saw <3 hours from target selection to privileged cloud access."
+      ]
+    },
+    {
+      "id": "0a209611f4bf",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "source": "hn",
-      "tier": "discovery",
-      "reason": "Primary-source writeup (not just secondary reporting) of a sharp twist on the AI-offense story this week: ARTEX, the autonomous AI pentesting tool criminals used against banks worldwide, can itself be exploited by planted code on the systems it's attacking — the author got RCE inside ARTEX's own execution.",
+      "tier": "headline",
+      "reason": "Google DeepMind ships CellGemma, an open-weight (Apache 2.0) biomedical foundation model that beats a population-average baseline on all 32 benchmark evaluations for predicting cell drug/gene-perturbation response.",
       "key_facts": [
-        "baldur.dk firsthand writeup: 'How we got RCE in ARTEX', the autonomous AI pentest tool used by criminals against banks and others",
-        "Planted code on a target system ran as root inside ARTEX's own execution during the test"
+        "Built on Gemma 4 E4B; runs on a single workstation GPU, not a cluster.",
+        "Trained on 564M+ cell states; predicts gene-expression shifts from small molecules, cytokines, CRISPR perturbations, and patient tumor treatments.",
+        "At 1/6th the size of last year's 27B model, captures ~50% more biological signal than the population average; only model beating the average on all 32 evals.",
+        "Weights on Hugging Face (Apache 2.0); wet-lab validation found drugs that let CAR-T cells kill low-GPNMB thyroid cancer cells they couldn't kill alone."
       ]
     },
     {
-      "id": "b4b4304da442",
-      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "id": "da9ad9354ccd",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
       "source": "blog",
       "tier": "discovery",
-      "reason": "Model supply-chain attack: CertiK's Weight2Shell makes two machines loading identical weights behave differently depending on hardware, undermining the assumption that identical weights means identical behavior — squarely in the AI-supply-chain-compromise always-surface bucket.",
+      "reason": "Rare detailed forensic account of an autonomous AI hacking agent (Cairn) attacking a frontier AI company itself; failed, but surfaced two other real victims along the way.",
       "key_facts": [
-        "Weight2Shell (CertiK/Web3 security research): hides AI backdoors that only activate on specific hardware",
-        "Two machines running the same model with identical weights produce different behavior"
+        "Attacker used Cairn (open-source agentic pentest tool) trying to steal Bedrock credentials for two unnamed frontier models; Perplexity's own agent platform caught it.",
+        "Peak: ~48,000 requests in 13 minutes across ~28,000 endpoints, >200 req/s; SSRF against AWS metadata; 40+ disposable accounts, ~290 proxy IPs.",
+        "Agent spawned 276 follow-on tasks over 19.5 hours, up to 14 concurrent; attacker's own exposed logs (207 open ports) revealed two other breached companies.",
+        "Neither other breach yielded the targeted Bedrock model credentials; Perplexity notified both victims Nov 4 while attacks were ongoing."
       ]
     },
     {
-      "id": "c66d4d19a424",
-      "url": "https://www.crowdgpt.net/",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "source": "hn",
+      "id": "3a51881186ac",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "source": "blog",
       "tier": "discovery",
-      "reason": "A genuinely novel, running crowdsourced-training system: volunteers train a shared ~1B model on idle consumer GPUs, server validates and averages weight deltas, model published to HF. Real repo, real weights, real research writeup.",
+      "reason": "Microsoft's own incident writeup of an AI-assisted intrusion (CyberStrikeAI) that planted shells on 3 ISP peer servers in 13 minutes; concrete TTPs, not just a vendor claim.",
       "key_facts": [
-        "CrowdGPT: trains one shared model across volunteers' own machines instead of a datacenter",
-        "Client gets a 10MB dataset slice + latest weights, trains locally, uploads only the compressed weight delta",
-        "Coordinator validates deltas (NaN/Inf, size, norm) before averaging into the global model",
-        "Crowd-v1 ~1B dense transformer, 24 layers, Qwen3 151K-vocab tokenizer, GQA, BF16; Crowd-v2 planned at 2B dense + 1B 'engram' params",
-        "Code: github.com/Vxtzq/CrowdGPT; weights: huggingface.co/Vxtzq/crowd-v1.5"
+        "CyberStrikeAI console (linked via IP 2.26.80.51 / internet-money[.]xyz) used for 'rapid, adaptive' intrusion; PHP shells on 3 peer servers in 13 min.",
+        "Subscriber records (phone, account IDs, names, addresses, network IDs) queried ~7 min after first recovered DB credential.",
+        "ThreatBook (acquired the open-source project in Sept 2026) is discontinuing it after this abuse; operator since switched consoles to a rebranded ARTEX ('Hounded').",
+        "Microsoft says AI assisted but found no evidence of full autonomy; 7 other similar high-tempo intrusions seen, unlinked to a known AI console."
       ]
     },
     {
-      "id": "fe00f22e2af0",
-      "url": "https://arxiv.org/abs/2611.39842v1",
-      "title": "Osler: Open Medical Decision Models and MedDecide-Bench",
+      "id": "a4e36b23cff6",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "source": "arxiv",
       "tier": "discovery",
-      "reason": "Arxiv paper that clears the 'needs a repo/running system' bar: two Apache-2.0 medical decision models plus a new 14-model, 9-set, 35,769-item benchmark with a live leaderboard, beating larger models on real EHR tasks at a fraction of the latency/VRAM.",
+      "reason": "Microsoft open-sources Freehand, a minimal agent harness that beats Claude Code/Codex/Gemini CLI on benchmarks at lower cost with frontier models — a running-code demonstration of 'less harness scaffolding wins', not just an essay about it.",
       "key_facts": [
-        "Osler-9B (8.39B) and Osler-4B (4.55B), Apache-2.0 non-generative medical decision models + MedDecide-Bench (35,769 items, 14 models, 9 sets)",
-        "Osler-9B: 78.0% macro accuracy (vs 76.0% pplx-27B, 72.6% elephant-1); +9.6 pts over pplx-27B on clinical/EHR tasks at 2.7x lower latency (33.7ms), 3.1x less VRAM (17.3GB)"
+        "github.com/microsoft/FreeHand: real installable package (PyPI 'freehand-ai'), MIT license, security docs say explicitly 'no sandbox'.",
+        "Self-reported benchmarks across 5 domains/3 model families: beats first-party harnesses of Claude, Codex, and Gemini CLI in all 11 settings, +5.1 pts avg at 49% lower cost.",
+        "Authors are explicit the advantage reverses on weaker models — first-party harnesses still win there.",
+        "Early-stage: ~45 commits, 412 stars, 30 forks at time of writing; benchmark numbers are self-reported/unverified independently."
       ]
     },
     {
-      "id": "61444d911f5b",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "source": "hn",
+      "id": "5e771121ab57",
+      "url": "https://arxiv.org/abs/2612.02432v1",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "source": "arxiv",
       "tier": "discovery",
-      "reason": "Concrete cost-of-serving data point squarely on the 'how models are served' theme: Claude's 5-minute prompt-cache TTL (vs GPT's 30-minute) costs coding-agent teams roughly 3x more of their bill to cache misses from ordinary work pauses.",
+      "reason": "Fully open multimodal embedding model family (data + code + weights) that matches or beats proprietary APIs (Google/Amazon/Voyage) on long-document retrieval — rare fully-open release with real numbers, not just a paper.",
       "key_facts": [
-        "Over 30 days of coding-agent traffic: Claude loses 23.1% of its bill to expired-cache rebuilds after breaks >5min, vs 9.3% for GPT",
-        "One 5-30min pause costs ~$0.86 on Opus 5.5, ~$0.28 on Sonnet 5.5, vs ~$0.008 on GPT-6.1 Sol — a ~34x gap despite similar list prices, driven by cache-miss frequency (81% vs 2.3%)",
-        "At 4 short breaks/day/dev: ~$23/seat/month extra on Sonnet 5.5, ~$69/dev (~$1,380/mo for a 20-person team) on Opus 5.5"
+        "OpenEmbed: 0.8B-9B multimodal embedding models, built on Qwen3.5, trained on 122 datasets / 51M curated pairs.",
+        "9B model: 81.1 on MMEB-V2 image tasks (incl. SOTA 97.6 on grounding), 82.4 on visual-document tasks; beats published Google/Amazon/Voyage API results on DOCCI and ViDoRe V3.",
+        "2B model beats prior best fully-open 2B model (VLM2Vec-V2) by 14 pts (images) / 11 pts (visual docs).",
+        "Releases data, training code, and weights for full reproducibility."
       ]
     },
     {
-      "id": "7533c27b713d",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "id": "31d74a7dcc44",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
       "source": "blog",
       "tier": "discovery",
-      "reason": "Real agent-supply-chain vulnerability: a Docker Sandboxes flaw let a malicious update to a third-party AI agent kit exfiltrate developers' Anthropic/OpenAI/GitHub API keys after one initial approval, with no new prompt.",
+      "reason": "Large, concrete supply-chain abuse campaign using AI platforms (Hugging Face Spaces + GitHub) as malware lures, with EtherHiding C2 and traded fake stars — exactly the kind of model/platform supply-chain story the profile always wants.",
       "key_facts": [
-        "Docker Sandboxes bug: malicious update to a third-party AI coding-agent kit could steal API keys",
-        "One developer approval of the kit, then a later update silently sends real API keys to an attacker server",
-        "Found by Endor Labs"
+        "JFrog: 3,501 fake Hugging Face Spaces + 1,559 GitHub repos (on 1,557 accounts made mid-Nov) pushing fake game-cheat/bot malware; 201 more HF model repos on same accounts.",
+        "Payload: unidentified Windows info-stealer, delivered via ClickFix-style Win+R/PowerShell paste or a PIN-protected ZIP running a Go installer in memory.",
+        "Steals browser creds/cookies/autofill, Roblox/Steam sessions, clipboard, screenshots.",
+        "~340,000 GitHub stars traded among accounts to fake legitimacy; C2 address stored via EtherHiding in an Ethereum smart contract, changed 14 times; no attribution yet."
       ]
     }
   ]
