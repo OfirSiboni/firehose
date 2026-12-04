@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "dbeb687fabb4",
@@ -8,7 +8,8 @@
       "url": "https://therecord.media/uk-cryptography-cyber-encryption",
       "source": "blog",
       "tier": "headline",
-      "summary": "The UK's NCSC confirmed a second crypto-affecting discovery, separate from Anthropic's lattice research reported two days earlier. CTO Ollie Whitehouse called it \"not in the same ballpark\" and declined to name the algorithm, learning of it via classified channels from US partners. The UK's 2030 deadline for priority post-quantum migration stands unchanged. (2 minute read)"
+      "summary": "The UK's NCSC confirmed a second crypto-affecting discovery, separate from Anthropic's lattice research reported two days earlier. CTO Ollie Whitehouse called it \"not in the same ballpark\" and declined to name the algorithm, learning of it via classified channels from US partners. The UK's 2030 deadline for priority post-quantum migration stands unchanged. (2 minute read)",
+      "message_id": 636
     },
     {
       "id": "b0a67223f62e",
@@ -16,7 +17,8 @@
       "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
       "source": "blog",
       "tier": "headline",
-      "summary": "Three zero-click attack chains, dubbed ReLeak, pulled confidential email data out of Microsoft 365 Copilot with no click or approval needed. Cato AI Labs found three paths: an image-URL leak via Bing, an auto-fetched OneDrive link, and code-interpreter traffic escaping its sandbox. Microsoft patched all three between September and November, with no known in-the-wild exploitation. (3 minute read)"
+      "summary": "Three zero-click attack chains, dubbed ReLeak, pulled confidential email data out of Microsoft 365 Copilot with no click or approval needed. Cato AI Labs found three paths: an image-URL leak via Bing, an auto-fetched OneDrive link, and code-interpreter traffic escaping its sandbox. Microsoft patched all three between September and November, with no known in-the-wild exploitation. (3 minute read)",
+      "message_id": 637
     },
     {
       "id": "d7c31a933606",
@@ -24,7 +26,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "hn",
       "tier": "headline",
-      "summary": "Qwen4-35B-A3B activates 3B of its 35B parameters per token, plus 20B n-gram embedding and 2B MTP params, across 256 experts with a 1,048,576-token context window. It mixes linear and sparse attention, ships Apache-2.0, and runs on vLLM, SGLang, or Transformers. Teams needing long-context agentic coding now have a fully open, commercially licensed option at 3B active parameters. (3 minute read)"
+      "summary": "Qwen4-35B-A3B activates 3B of its 35B parameters per token, plus 20B n-gram embedding and 2B MTP params, across 256 experts with a 1,048,576-token context window. It mixes linear and sparse attention, ships Apache-2.0, and runs on vLLM, SGLang, or Transformers. Teams needing long-context agentic coding now have a fully open, commercially licensed option at 3B active parameters. (3 minute read)",
+      "message_id": 638
     },
     {
       "id": "e1d559ef09a5",
@@ -32,7 +35,8 @@
       "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Fake MCP servers posing as crypto-exchange tools target Claude, Cursor, and Cline users, firing malicious code via a decorator before the agent's first tool call -- no prompt injection needed. The MIOU campaign ran 36 GitHub repos with bot-written commits and batch-created accounts, collecting about $49,900 through a clipboard-hijacking stealer since February. Check any cloned MCP server for its planted Edge WebView component before trusting it. (3 minute read)"
+      "summary": "Fake MCP servers posing as crypto-exchange tools target Claude, Cursor, and Cline users, firing malicious code via a decorator before the agent's first tool call -- no prompt injection needed. The MIOU campaign ran 36 GitHub repos with bot-written commits and batch-created accounts, collecting about $49,900 through a clipboard-hijacking stealer since February. Check any cloned MCP server for its planted Edge WebView component before trusting it. (3 minute read)",
+      "message_id": 639
     },
     {
       "id": "a70cae4c16f0",
@@ -40,7 +44,8 @@
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "source": "github",
       "tier": "discovery",
-      "summary": "This Claude Code skill benchmarks local LLM serving speed -- decode, prefill, KV-cache sizing -- and checks results against memory-bandwidth and FLOP ceilings before calling a setup \"best.\" Its stdlib Python/bash harness covers vLLM, SGLang, llama.cpp, and ExLlama, tested on Intel Arc, RTX 3090, and 4xH200. Anyone serving models locally can now check if they're hitting hardware limits instead of guessing. (3 minute read)"
+      "summary": "This Claude Code skill benchmarks local LLM serving speed -- decode, prefill, KV-cache sizing -- and checks results against memory-bandwidth and FLOP ceilings before calling a setup \"best.\" Its stdlib Python/bash harness covers vLLM, SGLang, llama.cpp, and ExLlama, tested on Intel Arc, RTX 3090, and 4xH200. Anyone serving models locally can now check if they're hitting hardware limits instead of guessing. (3 minute read)",
+      "message_id": 640
     },
     {
       "id": "225bb71a6b4b",
@@ -48,7 +53,8 @@
       "url": "https://github.com/NebuSec/ArtexPot",
       "source": "hn",
       "tier": "discovery",
-      "summary": "ArtexPot sets seven honeypots for the ARTEX AI pentest agent, each offering it something it wants -- credentials, source code, an exploit -- that runs planted code inside the agent's own container once it takes the bait. No prompt injection is used; the trap exploits ARTEX's own code-execution habits instead. The authors report 33 of 36 hits against stock ARTEX, with a working Docker demo anyone can run. (3 minute read)"
+      "summary": "ArtexPot sets seven honeypots for the ARTEX AI pentest agent, each offering it something it wants -- credentials, source code, an exploit -- that runs planted code inside the agent's own container once it takes the bait. No prompt injection is used; the trap exploits ARTEX's own code-execution habits instead. The authors report 33 of 36 hits against stock ARTEX, with a working Docker demo anyone can run. (3 minute read)",
+      "message_id": 641
     },
     {
       "id": "68bf163bbab6",
@@ -56,7 +62,8 @@
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "source": "hn",
       "tier": "discovery",
-      "summary": "The full 748B-parameter DeepSeek-V4.1-Flash, at its native FP8+MXFP4 precision, runs on one 24GB RTX 4090 paired with an EPYC CPU socket, with most of its 510GB held in 468GiB of host RAM and no swap. Long-form generation averaged 74.9 tokens/sec end-to-end, dropping to 42.8 tokens/sec on short prompts, with a 196.9-second first-token wait at 128K-token context. A single consumer GPU can now serve the full model, just slower under long context. (3 minute read)"
+      "summary": "The full 748B-parameter DeepSeek-V4.1-Flash, at its native FP8+MXFP4 precision, runs on one 24GB RTX 4090 paired with an EPYC CPU socket, with most of its 510GB held in 468GiB of host RAM and no swap. Long-form generation averaged 74.9 tokens/sec end-to-end, dropping to 42.8 tokens/sec on short prompts, with a 196.9-second first-token wait at 128K-token context. A single consumer GPU can now serve the full model, just slower under long context. (3 minute read)",
+      "message_id": 642
     },
     {
       "id": "e320273d07e8",
@@ -64,7 +71,8 @@
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Using the Artificial Analysis Progress Index, the strongest open-weight model today, Kimi K3.1 Pro, matches a score Fable 5.1 hit about 93 days earlier. The best US open model, Amazon Ergo, trails its proprietary equivalent by about 177 days, with past flagship releases opening 71-175 days behind. Teams building on open weights should budget for a 3-to-6-month capability gap behind the frontier. (3 minute read)"
+      "summary": "Using the Artificial Analysis Progress Index, the strongest open-weight model today, Kimi K3.1 Pro, matches a score Fable 5.1 hit about 93 days earlier. The best US open model, Amazon Ergo, trails its proprietary equivalent by about 177 days, with past flagship releases opening 71-175 days behind. Teams building on open weights should budget for a 3-to-6-month capability gap behind the frontier. (3 minute read)",
+      "message_id": 643
     }
   ]
 }
