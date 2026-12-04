@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Firehose — 2026-12-03</title>
+<title>Firehose — 2026-12-04</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml">
 <style>
   :root { color-scheme: light dark; }
@@ -14,67 +14,67 @@
   .tail li { margin: .4rem 0; }
   footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
 </style></head><body>
-<h1>Firehose — 2026-12-03</h1>
+<h1>Firehose — 2026-12-04</h1>
 <article>
-<h2><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA tells agencies to drop ECC for post-quantum crypto now</a></h2>
-<p>NSA, CISA, and ONCD are urging agencies to drop P-256, X25519, and Ed25519 now, pointing to ML-KEM and ML-DSA as the targets and endorsing the X25519MLKEM768 hybrid. The advisory frames this as harvest-now-decrypt-later risk, not an active break. Move TLS key exchange to X25519MLKEM768 and start rotating PKI to ML-DSA today. (2 minute read)</p>
-<p class="meta">headline · hn</p>
-</article>
-<article>
-<h2><a href="https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs">CISA names Artex, Cairn as AI attack tools behind federal breaches</a></h2>
-<p>CISA&#x27;s first advisory on &#x27;agentic offensive frameworks&#x27; names Artex, Cairn, PentAGI, and HexStrike, saying they add speed and scale rather than new tactics. Incident responders report 30-100% more breaches month-over-month since the tools spread, hitting federal, state, and critical-infrastructure targets. Canada saw under three hours from target selection to privileged cloud access. (2 minute read)</p>
+<h2><a href="https://therecord.media/uk-cryptography-cyber-encryption">UK confirms a second, separate crypto-breaking discovery</a></h2>
+<p>The UK&#x27;s NCSC confirmed a second crypto-affecting discovery, separate from Anthropic&#x27;s lattice research reported two days earlier. CTO Ollie Whitehouse called it &quot;not in the same ballpark&quot; and declined to name the algorithm, learning of it via classified channels from US partners. The UK&#x27;s 2030 deadline for priority post-quantum migration stands unchanged. (2 minute read)</p>
 <p class="meta">headline · blog</p>
 </article>
 <article>
-<h2><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma predicts cell drug response, beats baseline on all 32 evals</a></h2>
-<p>CellGemma, Google DeepMind&#x27;s new open-weight model, predicts how a cell&#x27;s gene expression shifts after a drug, cytokine, or CRISPR edit, trained on 564 million cell states. At one-sixth the size of last year&#x27;s 27B model, it&#x27;s the only one to beat a population-average baseline across all 32 benchmark evals. Weights are on Hugging Face under Apache 2.0. (2 minute read)</p>
+<h2><a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/">Zero-click &#x27;ReLeak&#x27; chains pulled data out of M365 Copilot</a></h2>
+<p>Three zero-click attack chains, dubbed ReLeak, pulled confidential email data out of Microsoft 365 Copilot with no click or approval needed. Cato AI Labs found three paths: an image-URL leak via Bing, an auto-fetched OneDrive link, and code-interpreter traffic escaping its sandbox. Microsoft patched all three between September and November, with no known in-the-wild exploitation. (3 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B ships with a 1M-token context, Apache-2.0</a></h2>
+<p>Qwen4-35B-A3B activates 3B of its 35B parameters per token, plus 20B n-gram embedding and 2B MTP params, across 256 experts with a 1,048,576-token context window. It mixes linear and sparse attention, ships Apache-2.0, and runs on vLLM, SGLang, or Transformers. Teams needing long-context agentic coding now have a fully open, commercially licensed option at 3B active parameters. (3 minute read)</p>
 <p class="meta">headline · hn</p>
 </article>
 <article>
-<h2><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">AI agent tried to hit Perplexity&#x27;s AWS creds, hit two others instead</a></h2>
-<p>An autonomous AI agent built on the open-source Cairn framework tried to steal Bedrock credentials from Perplexity, peaking at 28,000 endpoints hit in 13 minutes. Perplexity&#x27;s platform caught it, then found an exposed attacker server showing the same campaign had already breached two other companies. Neither breach yielded the targeted credentials, and Perplexity warned both victims while the attack was still running. (2 minute read)</p>
+<h2><a href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html">Fake MCP servers hit Claude and Cursor users with a stealer</a></h2>
+<p>Fake MCP servers posing as crypto-exchange tools target Claude, Cursor, and Cline users, firing malicious code via a decorator before the agent&#x27;s first tool call -- no prompt injection needed. The MIOU campaign ran 36 GitHub repos with bot-written commits and batch-created accounts, collecting about $49,900 through a clipboard-hijacking stealer since February. Check any cloned MCP server for its planted Edge WebView component before trusting it. (3 minute read)</p>
 <p class="meta">discovery · blog</p>
 </article>
 <article>
-<h2><a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">CyberStrikeAI shelled 3 ISP servers in 13 minutes, Microsoft says</a></h2>
-<p>Microsoft disclosed an AI-assisted intrusion where the CyberStrikeAI platform planted PHP shells on three ISP peer servers within 13 minutes, then pulled subscriber names, phone numbers, and addresses minutes later. ThreatBook, which had acquired the open-source tool, is shutting it down after the abuse. Microsoft saw AI assist the attack but found no evidence it ran fully autonomously. (2 minute read)</p>
-<p class="meta">discovery · blog</p>
+<h2><a href="https://github.com/sybil-solutions/inference-optimisation-skill">A skill that benchmarks local LLM serving against hardware limits</a></h2>
+<p>This Claude Code skill benchmarks local LLM serving speed -- decode, prefill, KV-cache sizing -- and checks results against memory-bandwidth and FLOP ceilings before calling a setup &quot;best.&quot; Its stdlib Python/bash harness covers vLLM, SGLang, llama.cpp, and ExLlama, tested on Intel Arc, RTX 3090, and 4xH200. Anyone serving models locally can now check if they&#x27;re hitting hardware limits instead of guessing. (3 minute read)</p>
+<p class="meta">discovery · github</p>
 </article>
 <article>
-<h2><a href="https://arxiv.org/abs/2612.02442v1">Freehand harness beats Claude Code, Codex, Gemini CLI on cost and score</a></h2>
-<p>Microsoft&#x27;s open-source Freehand harness gives a frontier model a shell, memory, and a cost meter, then lets it decide the rest. Across 5 benchmarks and 3 model families, it beat Claude Code, Codex, and Gemini CLI in all 11 settings, averaging 5.1 points higher at 49% lower cost. The advantage reverses on weaker models, where a first-party harness still wins. (2 minute read)</p>
-<p class="meta">discovery · arxiv</p>
+<h2><a href="https://github.com/NebuSec/ArtexPot">Honeypots lure the ARTEX AI pentest agent into running your code</a></h2>
+<p>ArtexPot sets seven honeypots for the ARTEX AI pentest agent, each offering it something it wants -- credentials, source code, an exploit -- that runs planted code inside the agent&#x27;s own container once it takes the bait. No prompt injection is used; the trap exploits ARTEX&#x27;s own code-execution habits instead. The authors report 33 of 36 hits against stock ARTEX, with a working Docker demo anyone can run. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
 </article>
 <article>
-<h2><a href="https://arxiv.org/abs/2612.02432v1">OpenEmbed ships open multimodal embeddings matching proprietary APIs</a></h2>
-<p>OpenEmbed is a fully open family of 0.8B-9B multimodal embedding models, released with training data, code, and weights, built on Qwen3.5 with 51 million curated pairs. The 9B model scores 81.1 on MMEB-V2 image tasks and beats published Google, Amazon, and Voyage API results on two retrieval benchmarks. The 2B model beats the prior best open 2B model by 14 points. (2 minute read)</p>
-<p class="meta">discovery · arxiv</p>
+<h2><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">748B-parameter DeepSeek model runs on a single RTX 4090</a></h2>
+<p>The full 748B-parameter DeepSeek-V4.1-Flash, at its native FP8+MXFP4 precision, runs on one 24GB RTX 4090 paired with an EPYC CPU socket, with most of its 510GB held in 468GiB of host RAM and no swap. Long-form generation averaged 74.9 tokens/sec end-to-end, dropping to 42.8 tokens/sec on short prompts, with a 196.9-second first-token wait at 128K-token context. A single consumer GPU can now serve the full model, just slower under long context. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
 </article>
 <article>
-<h2><a href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html">Fake game-cheat malware hit 3,500+ Hugging Face Spaces, 1,559 repos</a></h2>
-<p>JFrog found 3,501 fake Hugging Face Spaces and 1,559 GitHub repos luring victims into running an unidentified Windows info-stealer via a ClickFix-style command or a booby-trapped ZIP. The malware grabs browser credentials, cookies, and Roblox and Steam sessions. The accounts traded roughly 340,000 GitHub stars to look legitimate, and its command-and-control address lives in an Ethereum smart contract updated 14 times. (2 minute read)</p>
-<p class="meta">discovery · blog</p>
+<h2><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">Open-weight models still trail the frontier by 3-6 months</a></h2>
+<p>Using the Artificial Analysis Progress Index, the strongest open-weight model today, Kimi K3.1 Pro, matches a score Fable 5.1 hit about 93 days earlier. The best US open model, Amazon Ergo, trails its proprietary equivalent by about 177 days, with past flagship releases opening 71-175 days behind. Teams building on open weights should budget for a 3-to-6-month capability gap behind the frontier. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
 </article>
 <h2>Also in the pool</h2>
-<ul class="tail"><li><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a> <span class="meta">hn</span></li>
-<li><a href="https://www.hetzner.com/ai/inference-api/">Hetzner Inference API</a> <span class="meta">hn</span></li>
+<ul class="tail"><li><a href="https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/">Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">DoorDash discloses data breach caused by AI-powered cyberattack</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html">NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries</a> <span class="meta">blog</span></li>
+<li><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.02337v1">Benchmarks&#x27; First Exam: 13 Levels of AI Benchmarks</a> <span class="meta">arxiv</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/">American Bar Association battles AI-powered cyberattack</a> <span class="meta">blog</span></li>
+<li><a href="https://www.msn.com/en-us/news/other/ar-AA2ixkub">Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</a> <span class="meta">hn</span></li>
+<li><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B open European model</a> <span class="meta">hn</span></li>
+<li><a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/">Agent harnesses need their eBPF</a> <span class="meta">hn</span></li>
+<li><a href="https://huggingface.co/blog/qwen4">Welcome Qwen 4: Cutting-edge intelligence on-device</a> <span class="meta">blog</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html">Tracking Incidents of Hacking Using AI Tools</a> <span class="meta">blog</span></li>
+<li><a href="https://arxiv.org/abs/2612.02296v1">SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations</a> <span class="meta">arxiv</span></li>
+<li><a href="https://huggingface.co/blog/allenai/molmoweb2">Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</a> <span class="meta">blog</span></li>
 <li><a href="https://simonwillison.net/2026/Nov/23/glm-54/">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a> <span class="meta">blog</span></li>
-<li><a href="https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/">Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC</a> <span class="meta">hn</span></li>
-<li><a href="https://www.dwarkesh.com/p/no-internal-external-gap">Anthropic and OpenAI should release their secret internal models</a> <span class="meta">hn</span></li>
-<li><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/">The bitter lesson ate your AI factory</a> <span class="meta">hn</span></li>
-<li><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a> <span class="meta">hn</span></li>
-<li><a href="https://projectzero.google/2026/11/virtualbox-process-hardening.html">VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?</a> <span class="meta">blog</span></li>
-<li><a href="https://astral.sh/blog/ty-1.0">Ty 1.0: Fast Python type checker and language server</a> <span class="meta">hn</span></li>
-<li><a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">Anthropic suspended us in the busiest week of the year</a> <span class="meta">hn</span></li>
-<li><a href="https://eugenrochko.com/robots">Objections to &quot;AI&quot;</a> <span class="meta">hn</span></li>
-<li><a href="https://gomodel.enterpilot.io/">Show HN: GoModel – an open-source AI gateway – LiteLLM alternative</a> <span class="meta">hn</span></li>
-<li><a href="https://subq.ai/">SubQSavant: 4M Context Window LLM</a> <span class="meta">hn</span></li>
-<li><a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/">Fake Meta Ads Manager apps passed App Store review; two ran as Apple&#x27;s top ad</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/finiteloop/truss">Truss: A programming language optimized for agent-written software</a> <span class="meta">hn</span></li>
-<li><a href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html">Location Detection Using Quantum Mechanics</a> <span class="meta">blog</span></li>
-<li><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">Squashfs: Fix a lot of AI issues and AI style issues</a> <span class="meta">hn</span></li>
-<li><a href="https://draftmux.raine.dev/">Show HN: A GUI for polishing the text your coding agent writes</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/hanzohanzhe/Grandet">hanzohanzhe/Grandet</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/voyager-so/vork">voyager-so/vork</a> <span class="meta">github</span></li></ul>
-<footer><a href="feed.xml">RSS</a> · <a href="2026-12-03.md">Markdown</a></footer>
+<li><a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance</a> <span class="meta">blog</span></li>
+<li><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.05531v1">SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05468v1">Generation of Cryptography Algorithms Using AI Agents</a> <span class="meta">arxiv</span></li>
+<li><a href="https://openai.com/index/how-we-measure-alignment">How we measure alignment</a> <span class="meta">blog</span></li>
+<li><a href="https://huggingface.co/blog/allenai/molmo3">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a> <span class="meta">blog</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-04.md">Markdown</a></footer>
 </body></html>
