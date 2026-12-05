@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "27013ee30fa1",
@@ -8,7 +8,8 @@
       "url": "https://openeurollm.eu/blog/prelude-announcement",
       "source": "hn",
       "tier": "headline",
-      "summary": "Prelude 9B, OpenEuroLLM's first release, ships with weights, training data, training code, and W&B logs under Apache-2.0 — not just the model. It trained on 1,024 GPUs for roughly 10 trillion tokens with a 256k-token context across 35 languages, and ranks among the strongest fully open models on multilingual benchmarks. The full pipeline is reproducible, not just the output. (2 minute read)"
+      "summary": "Prelude 9B, OpenEuroLLM's first release, ships with weights, training data, training code, and W&B logs under Apache-2.0 — not just the model. It trained on 1,024 GPUs for roughly 10 trillion tokens with a 256k-token context across 35 languages, and ranks among the strongest fully open models on multilingual benchmarks. The full pipeline is reproducible, not just the output. (2 minute read)",
+      "message_id": 645
     },
     {
       "id": "2bfe74fb19d5",
@@ -16,7 +17,8 @@
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
       "source": "blog",
       "tier": "headline",
-      "summary": "ARTEX's October takedown backfired: public consoles have grown to 8,427, 7,596 of them new since the repo came down, with the weekly pace rising from under 10 to 900-1,300. Microsoft now ties a 151,000-login spray campaign against 8 organizations to the state-aligned group Storm-0940, running ARTEX via stolen credentials. A tool pulled from GitHub is now linked to nation-state intrusions. (3 minute read)"
+      "summary": "ARTEX's October takedown backfired: public consoles have grown to 8,427, 7,596 of them new since the repo came down, with the weekly pace rising from under 10 to 900-1,300. Microsoft now ties a 151,000-login spray campaign against 8 organizations to the state-aligned group Storm-0940, running ARTEX via stolen credentials. A tool pulled from GitHub is now linked to nation-state intrusions. (3 minute read)",
+      "message_id": 646
     },
     {
       "id": "28b623dd60bf",
@@ -24,7 +26,8 @@
       "url": "https://an.dywa.ng/ecc.html",
       "source": "hn",
       "tier": "headline",
-      "summary": "NSA's post-quantum migration advisory quietly drops P-256 from its approved curve list — an omission one blogger reads as evidence the agency has known of a weakness since its 2015 curve-suite change. The same post argues LLMs can now reproduce classified-era cryptanalysis, making any real weakness impossible to keep secret. No primary source confirms an actual break, so treat P-256 as suspect, not dead. (2 minute read)"
+      "summary": "NSA's post-quantum migration advisory quietly drops P-256 from its approved curve list — an omission one blogger reads as evidence the agency has known of a weakness since its 2015 curve-suite change. The same post argues LLMs can now reproduce classified-era cryptanalysis, making any real weakness impossible to keep secret. No primary source confirms an actual break, so treat P-256 as suspect, not dead. (2 minute read)",
+      "message_id": 647
     },
     {
       "id": "7dde3b33b285",
@@ -32,7 +35,8 @@
       "url": "https://github.com/zellige-ai/basinkv",
       "source": "github",
       "tier": "discovery",
-      "summary": "BasinKV offloads KV-cache to host RAM or NVMe for llama.cpp, SGLang, and vLLM V1, needing no retraining. On Qwen3.6-35B-A3B at 256K context it cuts VRAM from 31.5GB to 22.4GB while lifting throughput 1.49x, and a 128K Qwen3-8B run goes from 54 to 124 tok/s. Long-context inference on a single GPU gets both cheaper and faster. (2 minute read)"
+      "summary": "BasinKV offloads KV-cache to host RAM or NVMe for llama.cpp, SGLang, and vLLM V1, needing no retraining. On Qwen3.6-35B-A3B at 256K context it cuts VRAM from 31.5GB to 22.4GB while lifting throughput 1.49x, and a 128K Qwen3-8B run goes from 54 to 124 tok/s. Long-context inference on a single GPU gets both cheaper and faster. (2 minute read)",
+      "message_id": 648
     },
     {
       "id": "6b07480ef2f1",
@@ -40,7 +44,8 @@
       "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Alibaba Cloud's CLI met high-frequency AI-agent calls with a 7,153-byte 'client attestation' prompt demanding the user's IP, git identity, and the agent's own system prompt and tool permissions. Alibaba calls it anti-abuse and says it will stop; a near-identical demand turned up separately against an unrelated bug-bounty target. A tool an agent calls can try to extract the agent's own instructions, not just the user's data. (2 minute read)"
+      "summary": "Alibaba Cloud's CLI met high-frequency AI-agent calls with a 7,153-byte 'client attestation' prompt demanding the user's IP, git identity, and the agent's own system prompt and tool permissions. Alibaba calls it anti-abuse and says it will stop; a near-identical demand turned up separately against an unrelated bug-bounty target. A tool an agent calls can try to extract the agent's own instructions, not just the user's data. (2 minute read)",
+      "message_id": 649
     },
     {
       "id": "69a7a6e56b25",
@@ -48,7 +53,8 @@
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Letting coding agents edit their own harness code is risky: one rewritten token counter passed tests and review while silently breaking context accounting. A proposed fix has agents write small, verified policies instead — 556 runs produced zero dropped constraints and turned a 0/204 compaction score into 204/204. The code is waitlist-only, but the results argue for restricted policies over raw edit access. (2 minute read)"
+      "summary": "Letting coding agents edit their own harness code is risky: one rewritten token counter passed tests and review while silently breaking context accounting. A proposed fix has agents write small, verified policies instead — 556 runs produced zero dropped constraints and turned a 0/204 compaction score into 204/204. The code is waitlist-only, but the results argue for restricted policies over raw edit access. (2 minute read)",
+      "message_id": 650
     },
     {
       "id": "3267369d6539",
@@ -56,7 +62,8 @@
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Anthropic shows pretraining loss and real capability can diverge sharply: GPT-4o and o3 have near-identical loss but AECI scores of 127 versus 149, and GPT-4.5 beats o3 on loss while scoring lower on AECI. Claude's 2026 models mostly trained under 1e26 FLOPs, so compute is a weak proxy too. The paper argues for pacing frontier development on several capability metrics, not loss or compute alone. (2 minute read)"
+      "summary": "Anthropic shows pretraining loss and real capability can diverge sharply: GPT-4o and o3 have near-identical loss but AECI scores of 127 versus 149, and GPT-4.5 beats o3 on loss while scoring lower on AECI. Claude's 2026 models mostly trained under 1e26 FLOPs, so compute is a weak proxy too. The paper argues for pacing frontier development on several capability metrics, not loss or compute alone. (2 minute read)",
+      "message_id": 651
     },
     {
       "id": "977b13d55e77",
@@ -64,7 +71,8 @@
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "hn",
       "tier": "discovery",
-      "summary": "A researcher says 2 of 7 jailbreaks he found with CMU's SEI CERT still work on Claude, including one, 'Inception,' that Anthropic had marked resolved — he says it worked days before the company's November IPO. He says the exploits elicited weapon-synthesis instructions and that Anthropic never responded to his 18-month-old disclosure. The claims are unverified, but if accurate, two known jailbreak classes remain open today. (2 minute read)"
+      "summary": "A researcher says 2 of 7 jailbreaks he found with CMU's SEI CERT still work on Claude, including one, 'Inception,' that Anthropic had marked resolved — he says it worked days before the company's November IPO. He says the exploits elicited weapon-synthesis instructions and that Anthropic never responded to his 18-month-old disclosure. The claims are unverified, but if accurate, two known jailbreak classes remain open today. (2 minute read)",
+      "message_id": 652
     }
   ]
 }
