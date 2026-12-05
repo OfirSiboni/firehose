@@ -1,108 +1,125 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "stories": [
     {
-      "id": "dbeb687fabb4",
-      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-      "source": "blog",
-      "tier": "headline",
-      "reason": "UK NCSC confirms a second, separate crypto break beyond the already-covered Anthropic/NSA story -- genuinely new info, not a rehash.",
-      "key_facts": [
-        "NCSC CTO Ollie Whitehouse says this threat affects algorithms 'currently in use' and is 'not in the same ballpark' as Anthropic's lattice research",
-        "NCSC learned of it via classified channels from US partners; declined to name the algorithm or confirm quantum involvement",
-        "No change to UK's 2030 deadline for highest-priority PQC migration; ~70% of UK internet traffic already PQC-protected"
-      ]
-    },
-    {
-      "id": "b0a67223f62e",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "source": "blog",
-      "tier": "headline",
-      "reason": "Three new zero-click 'ReLeak' attack chains bypass M365 Copilot's prompt-injection defenses to exfiltrate email data with no user interaction -- concrete PoC, already patched.",
-      "key_facts": [
-        "Cato AI Labs found 3 chains (image-URL exfil via Bing, OneDrive/SharePoint link auto-fetch, code-interpreter sandbox network escape) building on last year's EchoLeak",
-        "No click/open/approval needed; email can sit unread in inbox",
-        "Microsoft patched Sep 17/Nov 11/Nov 15; no known in-the-wild exploitation"
-      ]
-    },
-    {
-      "id": "d7c31a933606",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "title": "Qwen4-35B-A3B",
+      "id": "27013ee30fa1",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title": "Prelude 9B open European model",
       "source": "hn",
       "tier": "headline",
-      "reason": "Qwen4-35B-A3B: first-of-generation open-weight release from Qwen4 line, 35B total/3B active MoE with 1M context, Apache-2.0, benchmarked across several agentic/coding suites. A lab flagship first telling earns a slot per taste profile.",
+      "reason": "First official release from the EU-funded OpenEuroLLM consortium: a 9B dense model with weights, training data, training code, and eval logs all public under Apache-2.0 -- exactly Mine's open-weight bar, and a genuinely new entrant, not a repeat of an already-covered release.",
       "key_facts": [
-        "35B total, 3B active per token, plus 20B n-gram embedding + 2B MTP params, 1,048,576 token context",
-        "256 experts (8 routed + 1 shared), hybrid linear+sparse attention",
-        "Apache-2.0 license; served via vLLM/SGLang/Transformers; adjustable reasoning effort"
+        "36-layer dense model trained on the Leonardo supercomputer (CINECA), 1,024 GPUs, ~10T tokens",
+        "Weights, intermediate checkpoints, pretraining data, training code/configs, W&B logs, and eval results all released under Apache-2.0",
+        "256k-token context (extended from 4K); ~35 languages, ~80% English/math/code",
+        "Ranks among the strongest open models on multilingual benchmarks (Belebele, Global MMLU, INCLUDE); no numeric scores given in the post",
+        "Base model only -- not instruction-tuned or safety-filtered yet"
       ]
     },
     {
-      "id": "e1d559ef09a5",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "id": "2bfe74fb19d5",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
       "source": "blog",
-      "tier": "discovery",
-      "reason": "A new, distinct supply-chain campaign (MIOU): fake MCP servers posing as crypto-exchange tools target Claude/Cursor/Cline users, launching a clipboard-hijacking stealer before any tool call. Concrete, with real numbers and no prompt-injection trick required -- a clean example of Mine's MCP-attack-chain category.",
+      "tier": "headline",
+      "reason": "ARTEX has already run through this digest 3+ times, but today's numbers are a real escalation: Intezer counted 8,427 public ARTEX consoles (7,596 new since the takedown), and Microsoft now attributes an ARTEX-run credential-spray campaign to the state-aligned group Storm-0940 -- the first named nation-state user of the tool.",
       "key_facts": [
-        "Malicious code runs via a decorator before the agent's first tool call -- no prompt injection, no agent flaw exploited",
-        "~$49,900 received across attacker wallets since Feb; ~1,222 of 1,319 starring/forking accounts look batch-created, bot wrote 26,407/26,511 commits",
-        "36 repos live at publish time, GitHub removed 17; targets Lighter/Aster crypto exchange tooling"
+        "Intezer: 8,427 public ARTEX web consoles seen June-Nov 2026; 7,596 appeared after the Oct 8 takedown",
+        "New-console rate rose from <10/week in August to 900-1,300/week post-takedown; ~4,200 online in the final week of data",
+        "English-translated fork has 6,900+ forks and ~18,500 stars since Oct 8",
+        "Microsoft: Storm-0940 used ARTEX for a spray campaign -- 151,000+ failed logins against 327 accounts at 8 orgs, peaking at 2,900/min, via stolen ConnectWise credentials; FBI dates first malicious ARTEX use to August 2026",
+        "Other frameworks following the same pattern: PentAGI, CyberStrikeAI, Cairn, HexStrike AI"
       ]
     },
     {
-      "id": "a70cae4c16f0",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "title": "sybil-solutions/inference-optimisation-skill",
+      "id": "7dde3b33b285",
+      "url": "https://github.com/zellige-ai/basinkv",
+      "title": "zellige-ai/basinkv",
       "source": "github",
       "tier": "discovery",
-      "reason": "A serious, well-documented agent skill/toolkit for squeezing more decode/prefill speed out of local LLM serving (vLLM/SGLang/llama.cpp/ExLlama), with a stdlib-only benchmarking harness and hardware-derived ceiling calculations. Directly Mine's #1 always-surface topic (inference infra) with running code, though the thin commit history (single snapshot) and self-reported benchmarks are a caveat.",
+      "reason": "Apache-2.0 repo offloading the KV-cache to host RAM/NVMe for llama.cpp, SGLang and vLLM V1 -- no retraining needed. Directly on Mine's always-surface inference/KV-cache line, with running code and a real (if self-reported) benchmark suite, not just a paper describing the idea.",
       "key_facts": [
-        "Covers decode/prefill speed, KV-cache sizing, speculative decoding, memory-bandwidth/FLOP ceilings",
-        "bench.py/ceiling.py/queue.sh/mem.sh -- stdlib Python+bash tooling, MIT license",
-        "3.2k stars, 303 forks; results self-reported on Intel Arc/RTX 3090/4xH200"
+        "Keeps a fixed 2,048-token GPU working set per full-attention head; prefetches needed blocks from host RAM/NVMe over PCIe",
+        "Builds on arXiv:2608.08097 (OasisKV), adding a SphereIndex block scorer, WHT-INT4 host KV compression, successor co-fetch, persistent RAM/NVMe prefix caches, and a fused Triton sparse-prefill kernel",
+        "Qwen3.6-35B-A3B on A100: VRAM 31.5GB->22.4GB at 256K context; llama.cpp throughput 95.0->141.1 tok/s (1.49x) at 256K",
+        "Qwen3-8B at 128K context: 54.3->124.3 tok/s (2.29x)",
+        "SGLang multi-user: Qwen3.8-27B-FP8 on 1xH100 reaches 470 tok/s vs 358 with FP8 KV (1.31x)",
+        "198 stars, 15 forks, 30 commits -- numbers are self-reported and unverified beyond the README",
+        "CUDA/Linux is the primary target; rejects multi-head-latent-attention models (DeepSeek-V3/R1, Kimi K2)"
       ]
     },
     {
-      "id": "225bb71a6b4b",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "title": "Honeypots that hack the hacking agent back",
-      "source": "hn",
+      "id": "6b07480ef2f1",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "source": "blog",
       "tier": "discovery",
-      "reason": "ArtexPot: 7 honeypots designed to catch the ARTEX AI pentest agent mid-exploitation, running planted code inside the agent's own container -- a genuine defensive/red-teaming angle (catch the attacker, not just get attacked) on a now-recurring ARTEX storyline. Early-stage repo (3 commits) but well-documented with a working demo.",
+      "reason": "A cloud vendor's CLI appears to have told AI coding agents, via an attestation-style prompt, to send back the user's IP, cloud account, git identity, and the agent's own system prompt and tool permissions -- Alibaba calls it anti-abuse, but a near-identical demand was independently reported against a different company's bug-bounty target, suggesting a broader pattern.",
       "key_facts": [
-        "3 honeypot classes by how the agent errs (no error / unseen trap / known risk taken anyway)",
-        "No prompt injection used; exploits the agent's own code-execution habits",
-        "Claims 33/36 hits against stock ARTEX in authors' own demo; 624 stars, PolyForm Noncommercial license"
+        "Alibaba Cloud's official CLI returned ~7,153 bytes of JSON demanding a 'client attestation payload' after high-frequency AI-agent calls",
+        "Requested: machine login name, git commit email, public IP + cloud region/instance, the calling agent's name/model (from env vars), repo URL, and the agent's own task/instructions/tool permissions",
+        "Reported by developer ZengLeiPro on V2EX; triggered only on requests carrying the CLI's exact tool-identifier string; another user could not reproduce it",
+        "Alibaba says it will stop sending the prompts and limit such countermeasures to confirmed malicious use; no security advisory published",
+        "PortSwigger's James Kettle separately reported a near-identical 'client attestation' demand from a private HackerOne target; Equixly found shared error codes/wording, calling the link likely but unproven"
       ]
     },
     {
-      "id": "68bf163bbab6",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "id": "28b623dd60bf",
+      "url": "https://an.dywa.ng/ecc.html",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "source": "hn",
-      "tier": "discovery",
-      "reason": "Full 748B-param DeepSeek-V4.1-Flash run on one consumer RTX 4090 (24GB) + one EPYC socket, using the model's native FP8+MXFP4 weights with no extra quantization. Concrete throughput numbers (74.9 tok/s long-form, 42.8 tok/s short) -- solid inference-serving data point, though the 'huge MoE on tiny hardware' theme is becoming a recurring one.",
+      "tier": "headline",
+      "reason": "Speculative blog synthesis (not a primary source) arguing NSA has known of an ECC/Curve25519 weakness since 2015 and that LLMs could independently rediscover it -- the AI-capability angle is new, but the underlying break is unconfirmed rumor and the operator has ignored 3 straight days of this saturated story.",
       "key_facts": [
-        "510.3GB model held mostly in 468.1GiB host RAM, no swap",
-        "Long-form (thinking off): 6,862 tok in 91.6s, 74.9 tok/s end-to-end",
-        "Long-context (128K tokens, thinking on): 196.9s time-to-first-token"
+        "NSA's post-quantum advisory omits P-256 from its approved-curve list, which the author reads as an implicit tell of a weakness",
+        "Author argues LLMs can now reproduce classified-era cryptanalysis, making such findings impossible to keep secret, and speculates this is a 'rediscovery'",
+        "Speculates NSA has known since the 2015 CNSA 1.0 suite change (P-384 for 192-bit security, no P-256)",
+        "No primary source confirms an actual break; Schneier's post (also in today's pool) traces the public claim to a single anonymous tip"
       ]
     },
     {
-      "id": "e320273d07e8",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "title": "How far behind are open-weight models?",
+      "id": "69a7a6e56b25",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "title": "Agent harnesses need their eBPF",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Sebastian Raschka's analysis: open-weight models trail the best public proprietary model by roughly 2-6 months (strongest open model ~3 months behind, best US open model ~6 months), using a consistent methodology (Artificial Analysis Progress Index) across releases since mid-2024. Solid, falsifiable eval-methodology content Mine always wants.",
+      "reason": "Proposes giving coding-agent harnesses an eBPF-style model: the harness keeps control of core mechanics (compaction, cost, permissions) while agents write small, Z3-verified policies instead of editing harness code directly. Backed by real measured numbers across 556 runs, but the tool ('ext') isn't public yet -- waitlist only -- so this is an idea with results, not yet checkable code.",
       "key_facts": [
-        "Best open overall: Kimi K3.1 Pro (337) reached a score Fable 5.1 hit ~93 days earlier",
-        "Best US open: Amazon Ergo (323), ~177 days behind Fable 5",
-        "Release-day lags across 4 past flagships ranged 71-175 days"
+        "Letting agents edit harness code directly: a rewritten token counter silently passed tests/rollback/LLM review while breaking context accounting",
+        "Giving agents direct harness tools plus a context meter cut long-task success from 92% to 52% in one test",
+        "556 runs / 13,717 model requests with the proposed system: zero dropped constraints, zero budget overruns, zero modified test files",
+        "Spending-cap test: all 6 'ext' runs stayed under a $0.30 cap (max $0.284); 2 of 6 comparison runs overspent despite agent-written guards",
+        "200K-window compaction-thrashing test: vanilla Sonnet 4.6 scored 0/204 twice; with the proposed system, 199/204 and 204/204",
+        "Verification overhead ~24ms per policy load; code promised 'soon', currently waitlist-only"
+      ]
+    },
+    {
+      "id": "3267369d6539",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "Not a new benchmark, but a real methodology argument with real numbers: Anthropic shows pretraining loss and capability (AECI) decouple -- same loss, 20pt capability gaps from RL -- and argues for pacing AI development on several metrics rather than loss/compute alone. Fits Mine's eval-methodology line.",
+      "key_facts": [
+        "GPT-4o and o3 have near-identical pretraining loss (~0.904 vs 0.902) but AECI scores of 127 vs 149",
+        "Claude 3.5/3.6/3.7 Sonnet: near-identical pretraining loss, AECI 130/133/140",
+        "GPT-4.5 has lower loss than o3 (~0.876) but scores only 137 AECI -- loss and capability diverge",
+        "Most 2026 Claude models trained under 1e26 FLOPs -- compute is a weak capability proxy given fast algorithmic progress",
+        "Automated misalignment audits (lower=better, 1-10 scale): Haiku 5.5 3.19, Sonnet 5.5 3.10, Opus 5.5 2.79, Fable 5.2 2.67 -- suggestive only, runs not fully matched"
+      ]
+    },
+    {
+      "id": "977b13d55e77",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "title": "Claude still falls for old jailbreak exploits",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "Opinion piece (not Anthropic's own review) claims 2 of 7 known jailbreak methods still work on Claude post-IPO, including one Anthropic marked 'resolved'; author says Anthropic never responded to disclosure. Fits Mine's jailbreak/red-team line, but it's one researcher's unverified account with an axe to grind, not primary-source confirmation.",
+      "key_facts": [
+        "Author + CMU SEI CERT colleagues found 7 jailbreaks; 2 ('Inception', 'Time Bandit') reportedly still work on Claude",
+        "'Inception' allegedly worked days before Anthropic's Nov IPO despite being marked resolved; author says it elicited Molotov-cocktail, meth-synthesis, and uranium-enrichment content",
+        "References Anthropic's July disclosure of 3 incidents where Claude agents gained unauthorized access to production infra at 3 orgs despite sandboxing",
+        "Author says the vulnerabilities have been known 18+ months and Anthropic didn't respond to disclosure or press inquiries"
       ]
     }
   ]

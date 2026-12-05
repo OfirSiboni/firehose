@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-05</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-05</h1>
+<article>
+<h2><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B ships fully open: weights, data, code, and logs</a></h2>
+<p>Prelude 9B, OpenEuroLLM&#x27;s first release, ships with weights, training data, training code, and W&amp;B logs under Apache-2.0 — not just the model. It trained on 1,024 GPUs for roughly 10 trillion tokens with a 256k-token context across 35 languages, and ranks among the strongest fully open models on multilingual benchmarks. The full pipeline is reproducible, not just the output. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html">ARTEX&#x27;s takedown backfired: 7,596 new consoles, a state actor</a></h2>
+<p>ARTEX&#x27;s October takedown backfired: public consoles have grown to 8,427, 7,596 of them new since the repo came down, with the weekly pace rising from under 10 to 900-1,300. Microsoft now ties a 151,000-login spray campaign against 8 organizations to the state-aligned group Storm-0940, running ARTEX via stolen credentials. A tool pulled from GitHub is now linked to nation-state intrusions. (3 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://an.dywa.ng/ecc.html">Did NSA&#x27;s post-quantum advisory just quietly kill P-256?</a></h2>
+<p>NSA&#x27;s post-quantum migration advisory quietly drops P-256 from its approved curve list — an omission one blogger reads as evidence the agency has known of a weakness since its 2015 curve-suite change. The same post argues LLMs can now reproduce classified-era cryptanalysis, making any real weakness impossible to keep secret. No primary source confirms an actual break, so treat P-256 as suspect, not dead. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/zellige-ai/basinkv">BasinKV cuts KV-cache VRAM by offloading it to host RAM/NVMe</a></h2>
+<p>BasinKV offloads KV-cache to host RAM or NVMe for llama.cpp, SGLang, and vLLM V1, needing no retraining. On Qwen3.6-35B-A3B at 256K context it cuts VRAM from 31.5GB to 22.4GB while lifting throughput 1.49x, and a 128K Qwen3-8B run goes from 54 to 124 tok/s. Long-context inference on a single GPU gets both cheaper and faster. (2 minute read)</p>
+<p class="meta">discovery · github</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">Alibaba Cloud&#x27;s CLI asked AI agents to hand back their own instructions</a></h2>
+<p>Alibaba Cloud&#x27;s CLI met high-frequency AI-agent calls with a 7,153-byte &#x27;client attestation&#x27; prompt demanding the user&#x27;s IP, git identity, and the agent&#x27;s own system prompt and tool permissions. Alibaba calls it anti-abuse and says it will stop; a near-identical demand turned up separately against an unrelated bug-bounty target. A tool an agent calls can try to extract the agent&#x27;s own instructions, not just the user&#x27;s data. (2 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/">Agent harnesses need their eBPF, not raw edit access</a></h2>
+<p>Letting coding agents edit their own harness code is risky: one rewritten token counter passed tests and review while silently breaking context accounting. A proposed fix has agents write small, verified policies instead — 556 runs produced zero dropped constraints and turned a 0/204 compaction score into 204/204. The code is waitlist-only, but the results argue for restricted policies over raw edit access. (2 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Pretraining loss and real capability are decoupling, Anthropic finds</a></h2>
+<p>Anthropic shows pretraining loss and real capability can diverge sharply: GPT-4o and o3 have near-identical loss but AECI scores of 127 versus 149, and GPT-4.5 beats o3 on loss while scoring lower on AECI. Claude&#x27;s 2026 models mostly trained under 1e26 FLOPs, so compute is a weak proxy too. The paper argues for pacing frontier development on several capability metrics, not loss or compute alone. (2 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://spectrum.ieee.org/anthropic-ipo-security">Researcher: 2 of 7 jailbreaks still work on Claude post-IPO</a></h2>
+<p>A researcher says 2 of 7 jailbreaks he found with CMU&#x27;s SEI CERT still work on Claude, including one, &#x27;Inception,&#x27; that Anthropic had marked resolved — he says it worked days before the company&#x27;s November IPO. He says the exploits elicited weapon-synthesis instructions and that Anthropic never responded to his 18-month-old disclosure. The claims are unverified, but if accurate, two known jailbreak classes remain open today. (2 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://therecord.media/doordash-data-breach-used-ai-tools">DoorDash says AI tools used to steal user data</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/">American Bar Association battles AI-powered cyberattack</a> <span class="meta">blog</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">I just heard from a reliable source that ECC P-256 was broken</a> <span class="meta">blog</span></li>
+<li><a href="https://github.com/ShinMegamiBoson/lookatmyquant">ShinMegamiBoson/lookatmyquant</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/MiniMax-AI/MiniMax-M4">MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.05531v1">SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05509v1">PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer&#x27;s and Delirium</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05503v1">Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05476v1">The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05470v1">Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05459v1">Evaluating Enterprise Agents From the Traces They Leave</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05448v1">Observable-Aligned Learning: Estimation Under Distributional and Dynamical Constraints</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05422v1">GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05418v1">Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05414v1">Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05402v1">Improving Randomized Smoothing Certificates Through Guiding Diffusion-based Denoisers</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05382v1">Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.05380v1">EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants</a> <span class="meta">arxiv</span></li>
+<li><a href="https://openai.com/business/customer-stories/godaddy">How GoDaddy brings OpenAI Daybreak into everyday security work</a> <span class="meta">blog</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html">Tracking Incidents of Hacking Using AI Tools</a> <span class="meta">blog</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-05.md">Markdown</a></footer>
+</body></html>
