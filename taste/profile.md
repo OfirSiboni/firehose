@@ -32,7 +32,7 @@ Weighting notes:
 
 ## Learned (regenerated weekly from labels — edit freely, it will be overwritten)
 
-- Arxiv is 0-for-27 across every sub-topic seen (serving/KV-cache,
+- Arxiv is 0-for-30 across every sub-topic seen (serving/KV-cache,
   agent-safety research, benchmark critique, local-vs-frontier economics,
   robotics scaling laws, cyber evals), including both explicit downvotes
   (KV-cache sink-suppression, prefill/decode quantization splitting) — and
@@ -44,16 +44,17 @@ Weighting notes:
 - A category's first "breakout" story is accepted, but any entrant that
   follows into an already-covered category is dead: the "Jev" decision-model
   wave is 7-for-7 rejected follow-ons (Jevals, the JEV-vs-rubric-judges
-  paper, Ollaya, Jevmem, NeoHorse, Microsoft-Decision-1, Strands Decider)
-  against the single accepted post that started it, and the separate "give
-  an agent memory" tool wave is 3-for-3 dead (Jevmem again, SodaMem,
-  agent-memory) despite each claiming its own differentiator (accuracy
-  number, determinism, cross-tool sharing). Treat any new entrant in a
-  category that already had its breakout as a near-duplicate, not a fresh
-  item, regardless of the specific number or framing it leads with.
+  paper, Ollaya, Jevmem, NeoHorse, Microsoft-Decision-1, Strands Decider,
+  plus a later fingerprinting story outing the original Jev as a relabeled
+  Qwen3.5-35B-A3B) against the single accepted post that started it, and the
+  separate "give an agent memory" tool wave is 3-for-3 dead (Jevmem again,
+  SodaMem, agent-memory) despite each claiming its own differentiator
+  (accuracy number, determinism, cross-tool sharing). Treat any new entrant
+  in a category that already had its breakout as a near-duplicate, not a
+  fresh item, regardless of the specific number or framing it leads with.
 - A lab's flagship/first-of-generation release still gets accepted (Opus
   5.5, GPT-6 Sol & Luna, Xiaomi MiMo v2.6 — 3-for-3), but repeat coverage of
-  that same release is 0-for-21 ignored: point-release variants (GPT-6.1
+  that same release is 0-for-22 ignored: point-release variants (GPT-6.1
   Sol, GPT-6.2 Astra & Sol), tier rollouts of the same number (Sonnet 5.5
   going free-tier default, Claude Haiku 5.5's 90%-cheaper pricing), the same
   relaunch posted multiple ways (Gemini 4 Argon x2, Gemini 4 Carbon, Gemini
@@ -68,30 +69,40 @@ Weighting notes:
   an open-weight flagship is a Mine always-surface topic. The rule is about
   the specific release being re-covered, not just "same model family" —
   only the first telling of any given release earns a slot. Exception:
-  Claude's own Fable/Mythos line is 0-for-5 (Fable 5.2/Mythos 5.2's own
+  Claude's own Fable/Mythos line is 0-for-6 (Fable 5.2/Mythos 5.2's own
   debut, Fable 5.1's image-message trick, a LiveCodeBench comparison where
   other models beat Fable 5, a pentest/bug-finding comparison, an
-  AMD-kernel-porting demo) — unlike Opus/Sonnet/Haiku, Fable/Mythos doesn't
-  break through even on first telling, so skip the line entirely unless a
-  specific post carries a hard benchmark or security result on its own.
-- Legal and regulatory process stories about AI companies — lawsuits, court
-  rulings, arrests, agency orders, and political appointments/export-control
-  moves with no technical result attached — are 0-for-9 ignored (the
-  Anthropic supply-chain-risk appeals ruling, unsealed OpenAI piracy briefs,
-  the Jay Clayton Super Intelligence Force appointment, Anthropic's reported
-  Claude-diary felony referral, an OpenAI engineer's arrest, DHS ordering
-  agencies to rip out DeepSeek, Texas's suit against OpenAI and Altman,
-  Stanford professors suing Anthropic, China's frontier AI export controls).
-  Distinct from Mine's funding-round exclusion — this is the company (or AI
-  policy generally) as legal/political subject, not a technology result, so
-  skip it even when the names or numbers are big.
-- Corporate-finance news about AI companies — funding rounds, M&A talk, IPO
-  filings, revenue disclosures — is 0-for-5 ignored (Typesafe AI's $870M
-  raise, Nvidia/Reflection AI acquisition talk, Anthropic's IPO filing,
-  Anthropic's Q3 revenue, OpenAI's revenue shortfall) regardless of deal
-  size. Extend Mine's sub-$50M funding exclusion: skip this category
-  outright unless a genuine AI-systems result rides along with the dollar
-  figure.
+  AMD-kernel-porting demo, and Mythos 5.2 reaching GovCloud) — unlike
+  Opus/Sonnet/Haiku, Fable/Mythos doesn't break through even on first
+  telling, so skip the line entirely unless a specific post carries a hard
+  benchmark or security result on its own.
+- A recurring named cyber incident/tool saga goes stale fast and stays dead
+  even when new coverage adds hard numbers: the ARTEX AI-pentest-tool story
+  is 0-for-8 ignored over ten weeks (Oct 12 - Dec 5), spanning both blog and
+  HN, from the first Korean-bank breach report through an FBI warning, a
+  CISA naming, a researcher RCE, a honeypot writeup, and a "takedown
+  backfired" follow-up — none of it landed despite sitting squarely in
+  Mine's AI x cyber always-surface lane. The Judge's own stored reason on
+  the ARTEX GitHub repo calls it "extremely saturated after four straight
+  days of coverage"; treat any new ARTEX (or similarly-named recurring
+  tool/actor) story past its first one or two tellings as saturated noise,
+  not a fresh always-surface item, even when it leads with a new victim
+  count or agency statement.
+- Company-as-subject stories — legal/regulatory process (lawsuits, court
+  rulings, arrests, agency orders, political appointments, export-control
+  moves) and corporate-finance news (funding rounds, M&A talk, IPO filings,
+  revenue disclosures) — are 0-for-14 ignored with no technical result
+  attached (the Anthropic supply-chain-risk ruling, unsealed OpenAI piracy
+  briefs, the Jay Clayton appointment, Anthropic's Claude-diary felony
+  referral, an OpenAI engineer's arrest, DHS ordering DeepSeek ripped out,
+  Texas v. OpenAI/Altman, Stanford professors suing Anthropic, China's
+  export controls, Typesafe AI's $870M raise, Nvidia/Reflection AI
+  acquisition talk, Anthropic's IPO filing, Anthropic's Q3 revenue, OpenAI's
+  revenue shortfall) regardless of deal size or how big the names are. This
+  is the company (or AI policy) as legal/political/financial subject, not a
+  technology result — distinct from and broader than Mine's sub-$50M
+  funding exclusion — so skip it unless a genuine AI-systems result rides
+  along with the headline.
 - Agent-product/runtime/harness launches are 0-for-12 ignored (OpenAI's
   Dots, ChatGPT Sites, Claude Duet, Docker's agent builder, DeepSeek Harness
   Desktop, OpenMausBot, Talorys, Microsoft's MXC, NVIDIA's OpenShell,
