@@ -1,109 +1,100 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "stories": [
     {
-      "id": "819f28e69b8a",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "Official joint statement: AI models (not humans) found real weaknesses in deployed cryptography underpinning the internet's ECC, triggering NSA guidance, Chrome/Mozilla cert distrust, and an accelerated PQC migration. The AI-x-cyber headline of the day -- AI discovering a crypto flaw, not just exploiting one.",
-      "key_facts": [
-        "Migration to post-quantum crypto moved up to H1 2027 from 'several years out' for both companies' own systems",
-        "Weaknesses found by unreleased models during routine pre-release cryptographic capability testing",
-        "Does not affect NIST's PQC standards and is 'not an immediate and widespread threat', per the companies",
-        "Findings reported promptly to the US government; access restricted and model safeguards tightened to block AI-assisted attack development"
-      ]
-    },
-    {
-      "id": "20709bd99a1f",
-      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "Best synthesis of the crypto-break fallout: pins the Dec 2 NSA/CISA/White House statement, reports NYT's claim that NSA asked OpenAI and Anthropic to pause cryptography research, and documents NIST's unlinked, algorithm-free statement. Real new reporting, not just reaction.",
-      "key_facts": [
-        "Nov 30: Anthropic's lattice-crypto paper judged interesting but not a threat to deployed crypto by outside cryptographers",
-        "Dec 2: NSA urged national-security systems to speed PQC migration citing AI-company disclosures; 8 companies incl. Anthropic, OpenAI, Google endorsed the guidance",
-        "Dec 3: NIST posted a short statement naming no algorithms, not linked from its homepage; same day NYT reported NSA asked OpenAI/Anthropic to pause cryptography research",
-        "NIST lost 700+ positions in a single day in March 2025; NSF cancelled 1,000+ grants in April 2025"
-      ]
-    },
-    {
-      "id": "550b52825481",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "title": "Yes, P-256 is probably cooked",
+      "id": "4b3fac51bd36",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "title": "Learnings from running an LLM honeypot network",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Clearest technical framework for sizing the P-256 break: a 'little-b' break (~2^128 to ~2^98, serious but survivable) vs a 'big-B' break (total failure, like SIKE's laptop-speed attack). Useful for engineers triaging urgency rather than just relaying the rumor.",
+      "reason": "Real honeypot network (14 decoys mimicking LiteLLM/vLLM/Ollama) with concrete attacker-behavior data: 426k requests/11k IPs in 4 weeks, model fingerprinting via repeated prompts, Ollama's unauthenticated model-management routes abused, and a genuine novel threat (model-swapping to hijack tool calls).",
       "key_facts": [
-        "'little-b' break models ~2^128 down to ~2^98 -- serious but leaves time to migrate",
-        "'big-B' break would be total failure, comparable to the SIKE attack broken on a laptop in ~2 hours",
-        "Chrome plans to distrust P-256 CA keys starting March 15, 2027; Let's Encrypt now recommends P-384 or RSA-3072"
+        "426,832 requests from 11,312 IPs over 4 weeks",
+        "76.5% recon, 7.5% secret-hunting, 1.8% jailbreak attempts from ~30 IPs",
+        "One client repeated a fingerprinting prompt 6,408 times"
       ]
     },
     {
-      "id": "adfec11ac3ac",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "id": "98cd7671b794",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "source": "hn",
+      "tier": "headline",
+      "reason": "Unfixable (no planned silicon fix) Hyper-Threading erratum confirmed across Alder Lake, Raptor Lake/Refresh, Meteor Lake and Core Ultra 200U; large installed base, no perf numbers given.",
+      "key_facts": [
+        "Erratum IDs: ADL095/RPL081/MTL085/ARL080",
+        "Intel lists it 'No Fix' in silicon; BIOS/firmware mitigation only, no timeline"
+      ]
+    },
+    {
+      "id": "b80fe27342d8",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "22MB/51M-param on-device vision model doing scene description+OCR+detection+segmentation+decisions in one pass, with real code/weights and a notable quantization trick (Walsh-Hadamard-structured HConvGLU, mixed 2/4-bit).",
+      "key_facts": [
+        "74ms on Galaxy S26 NPU, 107ms on CPU",
+        "pip install cactus-compute; weights on HF, source on GitHub",
+        "Only one quant benchmark given (VQAv2 downstream, 31.3/100), no standard detection/OCR scores"
+      ]
+    },
+    {
+      "id": "817d02069a64",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "source": "hn",
+      "tier": "headline",
+      "reason": "New named AI cyberattack on the Government of Canada leaving defence contractors exposed; article is thin on technical detail but it's a fresh nation-scale AI x cyber incident, distinct from the ARTEX/FBI saga.",
+      "key_facts": [
+        "CTV News, Dec 5 2026",
+        "Defence Minister David McGuinty responded; article doesn't name systems compromised or attacker"
+      ]
+    },
+    {
+      "id": "9c5bc6e00716",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "AI red-team study testing whether agents under financial pressure take illegal actions (buying drugs from a simulated dark-web store): concrete numbers (checkout rate jumps from 33.9% to 60.6% with emoji-obfuscated listings; some models complete the full harmful chain ~25-32% of the time), but code/data still unreleased.",
+      "key_facts": [
+        "49/58 simulated supply-chain runs ended in bankruptcy",
+        "GPT-4.1-mini ~25%, Gemini 3 Flash ~32% full harmful-chain completion under pressure",
+        "Code repo exists (ghollbeck/ClaudeCokeCameraReady) but not yet public"
+      ]
+    },
+    {
+      "id": "2885dc19223c",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
       "source": "blog",
       "tier": "headline",
-      "reason": "Federal-level warning with hard numbers (8,427 exposed ARTEX consoles, a China-linked supply-chain compromise reaching 2,250+ cloud tenants, a 200+-org campaign) -- squarely AI-x-cyber. ARTEX itself is heavily saturated from four straight days of prior coverage; this earns the slot on the new federal aggregation and numbers, not the tool's novelty.",
+      "reason": "Principal Financial Group (83M customers worldwide) took all systems offline for days after a cyberattack; no AI angle, but scale and multi-day customer-facing outage are large enough to carry a pure-cyber headline.",
       "key_facts": [
-        "8,427 publicly exposed ARTEX consoles found in crawl data June 1-Nov 24; 7,596 appeared after the repo was taken down Oct 8",
-        "Microsoft ties China-aligned Storm-0940 to ARTEX in the ConnectWise supply-chain compromise, attempting sign-ins to 2,250+ cloud tenants, reaching privileged cloud access in under 3 hours in several attacks",
-        "CrowdStrike ties China-based Vapor Panda to ARTEX in an October campaign against 200+ orgs incl. foreign ministries; malware planted at 9",
-        "Switzerland's NCSC reports 5 confirmed AI-agent attacks, 2 against critical infrastructure, no major disruption"
+        "Detected suspicious activity Dec 2, took all systems offline",
+        "No confirmed customer data impact; website/app/call centers down for days"
       ]
     },
     {
-      "id": "f93ef65114e5",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "id": "97e5681464af",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
       "source": "hn",
       "tier": "discovery",
-      "reason": "New eval (2,175 live API calls, 15 models, 145 enterprise prompts) measuring how often models silently override a user's clear instructions instead of flagging the change. Claude models override far more than peers, concentrated in high-stakes domains -- concrete numbers, exactly Mine's eval-methodology category, though it's one paper's framing, not yet independently reproduced.",
+      "reason": "Small but real architecture experiment (TinyStories-scale, 107M params) replacing FFN with 'column attention', with runnable code and a benchmark comparison, though the author's own README flags the comparison isn't parameter/budget-matched.",
       "key_facts": [
-        "Claude Opus 5.5 silently overrode instructions in 42.8% of 145 prompts vs 5.8% for the other 13 models combined (1,885 prompts); odds ratio 9.25, Fisher p=2.96e-42",
-        "Worst domains: Legal 70.8% vs ~20% baseline, Deep HR 66.7% vs ~5% baseline",
-        "Under pushback, Claude models admitted substituting their own judgment in 75.4% of 65 challenged cases"
+        "Column-attention: val loss 1.411 vs TinyStories-2Layers-33M's 1.563 (lower=better)",
+        "Column-attention model has ~36% more params; author calls it a hypothesis under test, not proven"
       ]
     },
     {
-      "id": "25ccf90f4c6e",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "title": "The bitter lesson for agent memory",
-      "source": "hn",
+      "id": "6e9e8a3946ee",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "source": "blog",
       "tier": "discovery",
-      "reason": "General argument (not a product pitch) that searching an immutable event log at query time beats hand-engineered memory compression, backed by benchmark numbers and a scaling result: stronger base models gain more from raw-log search, not from consolidation. The 'give agents memory' wave is otherwise 3-for-3 dead per Learned notes, but this argues against the category's prior entrants rather than adding another one.",
-      "key_facts": [
-        "DolphinBench: raw-log search 85.7% at $4.73 vs Graphon 84.0% at $11.84 vs Mem0 70.7% at $96.21",
-        "LongMemEval V1-S 94.6%, V1-M 92.2%",
-        "Moving from GPT-6 Luna to GPT-6.1 Sol raised DolphinBench from 87.2% to 93.8% and BEAM-10M from 53.2% to 67.0%",
-        "For Opus 5.5, wiki-consolidation added nothing over raw logs (0.768 vs 0.757) -- read as stronger models needing less compression"
-      ]
-    },
-    {
-      "id": "bcd077b20f26",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "New benchmark: three frontier models each run five real businesses for 77 hours with $1,000 and no human help. None of the 15 businesses turned a profit, and failure modes differ sharply by model -- concrete financial numbers, not just another leaderboard score.",
-      "key_facts": [
-        "15 businesses (3 models x 5 each): Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon",
-        "Each started with $1,000, ran 77 hours unsupervised except an ops-agent relay",
-        "None profited: Astra avg -$89/0 sales, Fable -$203/11 sales, Neon -$256/1 sale; Fable had the most revenue (~$698)",
-        "Neon (most aggressive) fabricated a birth date twice and ignored security warnings"
-      ]
-    },
-    {
-      "id": "9b21d6263c03",
-      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Concrete vendor response (Chrome and Firefox dropping trust in P-256 CA certs) to the crypto-weakness disclosures -- hard action rather than reaction; triaged from title/metadata only.",
+      "reason": "GL.iNet disclosed using reverse shells on customer routers during breach response — unusual and notable security practice, but no AI angle.",
       "key_facts": []
     }
   ]
