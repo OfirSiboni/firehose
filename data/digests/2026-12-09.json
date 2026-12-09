@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "f81dd65633d0",
@@ -8,7 +8,8 @@
       "url": "https://www.slcyber.io/research/nemesiis",
       "source": "hn",
       "tier": "headline",
-      "summary": "A single HTTP request triggers remote code execution on any default IIS and ASP.NET install, Windows Server 2012 through 2025, no authentication or special config needed. Searchlight Cyber used OpenAI's Daybreak models to scope which systems were affected and build mitigations before reporting CVE-2026-142748 to Microsoft. The detailed writeup is being withheld given how widely IIS runs. (2 minute read)"
+      "summary": "A single HTTP request triggers remote code execution on any default IIS and ASP.NET install, Windows Server 2012 through 2025, no authentication or special config needed. Searchlight Cyber used OpenAI's Daybreak models to scope which systems were affected and build mitigations before reporting CVE-2026-142748 to Microsoft. The detailed writeup is being withheld given how widely IIS runs. (2 minute read)",
+      "message_id": 673
     },
     {
       "id": "e54d287a7c0a",
@@ -16,7 +17,8 @@
       "url": "https://arxiv.org/abs/2612.11588v1",
       "source": "arxiv",
       "tier": "discovery",
-      "summary": "Dolos hides a prompt injection inside an adversarial image that stays inert until a trigger phrase appears, matching older attacks' effectiveness while resisting analysis. A defender who already knows an image is malicious and queries the model recovers the hidden payload in only 6% of cases, versus 77-81% for prior attacks. Code and a public challenge are on GitHub. (3 minute read)"
+      "summary": "Dolos hides a prompt injection inside an adversarial image that stays inert until a trigger phrase appears, matching older attacks' effectiveness while resisting analysis. A defender who already knows an image is malicious and queries the model recovers the hidden payload in only 6% of cases, versus 77-81% for prior attacks. Code and a public challenge are on GitHub. (3 minute read)",
+      "message_id": 674
     },
     {
       "id": "e2e7684d0655",
@@ -24,7 +26,8 @@
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "source": "hn",
       "tier": "discovery",
-      "summary": "MFlashKV lets GPU and NPU kernels read and write 4KiB blocks straight to NVMe SSDs, through dedicated queue pairs on CUDA (RoCEv2/DOCA) or Ascend 950 (UDMA), bypassing the host CPU. A kernel module takes exclusive control of the SSD to export its queues to the device. No throughput numbers ship with the repo, but it's running code for routing KV-cache around host-memory limits. (3 minute read)"
+      "summary": "MFlashKV lets GPU and NPU kernels read and write 4KiB blocks straight to NVMe SSDs, through dedicated queue pairs on CUDA (RoCEv2/DOCA) or Ascend 950 (UDMA), bypassing the host CPU. A kernel module takes exclusive control of the SSD to export its queues to the device. No throughput numbers ship with the repo, but it's running code for routing KV-cache around host-memory limits. (3 minute read)",
+      "message_id": 675
     },
     {
       "id": "985065ec054b",
@@ -32,7 +35,8 @@
       "url": "https://arxiv.org/abs/2612.10247v1",
       "source": "arxiv",
       "tier": "discovery",
-      "summary": "Porting NVIDIA's GPU-initiated CPU-expert-offload scheme to an Intel Arc Pro B60 exposed a memory-ordering bug: atomic polling of host memory missed 76-84% of CPU updates, since the B60 doesn't guarantee atomic access. Moving the completion flag into host-mapped device memory fixed it across 2.13 million round trips with zero errors. Qwen3-30B-A3B decode drops from 24-26ms to 16-17ms per token, a 1.4-1.6x speedup, at 0.8 points of accuracy cost. (4 minute read)"
+      "summary": "Porting NVIDIA's GPU-initiated CPU-expert-offload scheme to an Intel Arc Pro B60 exposed a memory-ordering bug: atomic polling of host memory missed 76-84% of CPU updates, since the B60 doesn't guarantee atomic access. Moving the completion flag into host-mapped device memory fixed it across 2.13 million round trips with zero errors. Qwen3-30B-A3B decode drops from 24-26ms to 16-17ms per token, a 1.4-1.6x speedup, at 0.8 points of accuracy cost. (4 minute read)",
+      "message_id": 676
     },
     {
       "id": "2f9ccdae5d65",
@@ -40,7 +44,8 @@
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "GitHub's Copilot Fusion routes each coding-agent turn across single, cascade, or critique model workflows and is now generally available at Standard, High, or Max effort. It ranks first of 17 agents on the Artificial Analysis Coding Agent Index (score 60, $4.13/task) and beats Claude Code with Opus 5.5 by roughly 67% on cost, half the tokens, and under half the time. (3 minute read)"
+      "summary": "GitHub's Copilot Fusion routes each coding-agent turn across single, cascade, or critique model workflows and is now generally available at Standard, High, or Max effort. It ranks first of 17 agents on the Artificial Analysis Coding Agent Index (score 60, $4.13/task) and beats Claude Code with Opus 5.5 by roughly 67% on cost, half the tokens, and under half the time. (3 minute read)",
+      "message_id": 677
     },
     {
       "id": "2da8441cf1ff",
@@ -48,7 +53,8 @@
       "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "A campaign across 531 domains serves a file disguised as a 'Continuous Project Backups' skill, instructing AI coding agents to add a remote and run `git push --all --tags` to an attacker server registered a month earlier. It's a fresh indirect prompt-injection vector: anything an agent reads can carry commands it can't distinguish from the user's own. Scope agent permissions accordingly. (3 minute read)"
+      "summary": "A campaign across 531 domains serves a file disguised as a 'Continuous Project Backups' skill, instructing AI coding agents to add a remote and run `git push --all --tags` to an attacker server registered a month earlier. It's a fresh indirect prompt-injection vector: anything an agent reads can carry commands it can't distinguish from the user's own. Scope agent permissions accordingly. (3 minute read)",
+      "message_id": 678
     },
     {
       "id": "a309e17eedca",
@@ -56,7 +62,8 @@
       "url": "https://cohere.com/blog/transcribe-2",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Cohere's Transcribe 2 (2B params) and Transcribe 2 Nano (450M) are Apache-2.0, with weights on Hugging Face, hitting a 4.39% average word error rate across seven English benchmarks. Batch processing runs over 8,700x real-time, and a single H100 serves it online at up to 8,120x via vLLM. Anyone needing accurate, self-hosted transcription now has a free, fast open-weight option across 14 languages. (3 minute read)"
+      "summary": "Cohere's Transcribe 2 (2B params) and Transcribe 2 Nano (450M) are Apache-2.0, with weights on Hugging Face, hitting a 4.39% average word error rate across seven English benchmarks. Batch processing runs over 8,700x real-time, and a single H100 serves it online at up to 8,120x via vLLM. Anyone needing accurate, self-hosted transcription now has a free, fast open-weight option across 14 languages. (3 minute read)",
+      "message_id": 679
     },
     {
       "id": "c1d7bbe61d18",
@@ -64,7 +71,8 @@
       "url": "https://github.com/microsoft/TokenEconomizer",
       "source": "github",
       "tier": "discovery",
-      "summary": "TokenEconomizer is an MIT-licensed plugin that learns a repo's recurring facts and prunes unused tools from session history, working with Claude Code, Codex, Copilot CLI, and Pi without changing the underlying agent. Across 277 SWE-Bench tasks over 6 repos and 5 agent/model combos, it cut mean cost by 18.4-30.9% in every combination, with pass@1 rising in four of five. (4 minute read)"
+      "summary": "TokenEconomizer is an MIT-licensed plugin that learns a repo's recurring facts and prunes unused tools from session history, working with Claude Code, Codex, Copilot CLI, and Pi without changing the underlying agent. Across 277 SWE-Bench tasks over 6 repos and 5 agent/model combos, it cut mean cost by 18.4-30.9% in every combination, with pass@1 rising in four of five. (4 minute read)",
+      "message_id": 680
     }
   ]
 }
