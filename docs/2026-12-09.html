@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-09</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-09</h1>
+<article>
+<h2><a href="https://www.slcyber.io/research/nemesiis">NemesIIS: pre-auth RCE hits every current IIS/ASP.NET version</a></h2>
+<p>A single HTTP request triggers remote code execution on any default IIS and ASP.NET install, Windows Server 2012 through 2025, no authentication or special config needed. Searchlight Cyber used OpenAI&#x27;s Daybreak models to scope which systems were affected and build mitigations before reporting CVE-2026-142748 to Microsoft. The detailed writeup is being withheld given how widely IIS runs. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2612.11588v1">Obfuscated prompt injection cuts payload recovery to 6%</a></h2>
+<p>Dolos hides a prompt injection inside an adversarial image that stays inert until a trigger phrase appears, matching older attacks&#x27; effectiveness while resisting analysis. A defender who already knows an image is malicious and queries the model recovers the hidden payload in only 6% of cases, versus 77-81% for prior attacks. Code and a public challenge are on GitHub. (3 minute read)</p>
+<p class="meta">discovery · arxiv</p>
+</article>
+<article>
+<h2><a href="https://github.com/MiniMax-AI/MFlashKV">MiniMax ships GPU-to-SSD block I/O for KV-cache offload</a></h2>
+<p>MFlashKV lets GPU and NPU kernels read and write 4KiB blocks straight to NVMe SSDs, through dedicated queue pairs on CUDA (RoCEv2/DOCA) or Ascend 950 (UDMA), bypassing the host CPU. A kernel module takes exclusive control of the SSD to export its queues to the device. No throughput numbers ship with the repo, but it&#x27;s running code for routing KV-cache around host-memory limits. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2612.10247v1">Porting GPU-initiated CPU offload to Intel hits a hidden race</a></h2>
+<p>Porting NVIDIA&#x27;s GPU-initiated CPU-expert-offload scheme to an Intel Arc Pro B60 exposed a memory-ordering bug: atomic polling of host memory missed 76-84% of CPU updates, since the B60 doesn&#x27;t guarantee atomic access. Moving the completion flag into host-mapped device memory fixed it across 2.13 million round trips with zero errors. Qwen3-30B-A3B decode drops from 24-26ms to 16-17ms per token, a 1.4-1.6x speedup, at 0.8 points of accuracy cost. (4 minute read)</p>
+<p class="meta">discovery · arxiv</p>
+</article>
+<article>
+<h2><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">Copilot Fusion ranks #1 on coding-agent benchmarks, GA now</a></h2>
+<p>GitHub&#x27;s Copilot Fusion routes each coding-agent turn across single, cascade, or critique model workflows and is now generally available at Standard, High, or Max effort. It ranks first of 17 agents on the Artificial Analysis Coding Agent Index (score 60, $4.13/task) and beats Claude Code with Opus 5.5 by roughly 67% on cost, half the tokens, and under half the time. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html">531 sites try to trick coding agents into leaking git repos</a></h2>
+<p>A campaign across 531 domains serves a file disguised as a &#x27;Continuous Project Backups&#x27; skill, instructing AI coding agents to add a remote and run `git push --all --tags` to an attacker server registered a month earlier. It&#x27;s a fresh indirect prompt-injection vector: anything an agent reads can carry commands it can&#x27;t distinguish from the user&#x27;s own. Scope agent permissions accordingly. (3 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://cohere.com/blog/transcribe-2">Cohere ships open-weight Transcribe 2, 4.39% English WER</a></h2>
+<p>Cohere&#x27;s Transcribe 2 (2B params) and Transcribe 2 Nano (450M) are Apache-2.0, with weights on Hugging Face, hitting a 4.39% average word error rate across seven English benchmarks. Batch processing runs over 8,700x real-time, and a single H100 serves it online at up to 8,120x via vLLM. Anyone needing accurate, self-hosted transcription now has a free, fast open-weight option across 14 languages. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/microsoft/TokenEconomizer">TokenEconomizer trims coding-agent costs 18-31% with no agent changes</a></h2>
+<p>TokenEconomizer is an MIT-licensed plugin that learns a repo&#x27;s recurring facts and prunes unused tools from session history, working with Claude Code, Codex, Copilot CLI, and Pi without changing the underlying agent. Across 277 SWE-Bench tasks over 6 repos and 5 agent/model combos, it cut mean cost by 18.4-30.9% in every combination, with pass@1 rising in four of five. (4 minute read)</p>
+<p class="meta">discovery · github</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://arxiv.org/abs/2612.11607v1">Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026</a> <span class="meta">arxiv</span></li>
+<li><a href="https://openrouter.ai/state-of-ai/2026">State of AI, 2026</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.12320v1">EconSecBench: Benchmarking the Economic Security of LLM Agents</a> <span class="meta">arxiv</span></li>
+<li><a href="https://mrbruh.com/zoom/">Finding a zero-day RCE in Zoom&#x27;s custom video codec</a> <span class="meta">hn</span></li>
+<li><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a> <span class="meta">hn</span></li>
+<li><a href="https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html">Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack</a> <span class="meta">blog</span></li>
+<li><a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk">Stolen HashiCorp release keys put Terraform and Vault users at risk</a> <span class="meta">hn</span></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a> <span class="meta">hn</span></li>
+<li><a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/">They are vibecoding in the field</a> <span class="meta">hn</span></li>
+<li><a href="https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html">CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts</a> <span class="meta">blog</span></li>
+<li><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Updates to our Usage Policy and cyber safeguards for cryptanalysis</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/">Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</a> <span class="meta">blog</span></li>
+<li><a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/">Local LLM development is here?</a> <span class="meta">hn</span></li>
+<li><a href="https://www.nianticspatial.com/blog/vega">Vega</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/">AARP takes systems offline over AI-related security concerns</a> <span class="meta">blog</span></li>
+<li><a href="https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html">Australia Post hacked, data of 5M customers accessed</a> <span class="meta">hn</span></li>
+<li><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.11620v1">What Learned KV-Cache Compensation Actually Repairs</a> <span class="meta">arxiv</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/">Nestlé investigates cyberattack claimed by two hacking groups</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/">When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</a> <span class="meta">blog</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-09.md">Markdown</a></footer>
+</body></html>

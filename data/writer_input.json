@@ -1,101 +1,109 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "stories": [
     {
-      "id": "4b3fac51bd36",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "title": "Learnings from running an LLM honeypot network",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Real honeypot network (14 decoys mimicking LiteLLM/vLLM/Ollama) with concrete attacker-behavior data: 426k requests/11k IPs in 4 weeks, model fingerprinting via repeated prompts, Ollama's unauthenticated model-management routes abused, and a genuine novel threat (model-swapping to hijack tool calls).",
-      "key_facts": [
-        "426,832 requests from 11,312 IPs over 4 weeks",
-        "76.5% recon, 7.5% secret-hunting, 1.8% jailbreak attempts from ~30 IPs",
-        "One client repeated a fingerprinting prompt 6,408 times"
-      ]
-    },
-    {
-      "id": "98cd7671b794",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "id": "f81dd65633d0",
+      "url": "https://www.slcyber.io/research/nemesiis",
+      "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
       "source": "hn",
       "tier": "headline",
-      "reason": "Unfixable (no planned silicon fix) Hyper-Threading erratum confirmed across Alder Lake, Raptor Lake/Refresh, Meteor Lake and Core Ultra 200U; large installed base, no perf numbers given.",
+      "reason": "Pre-auth, single-HTTP-request RCE affecting default IIS+ASP.NET on every current Windows Server version (2012-2025), found with AI assistance (OpenAI's Daybreak models mapped affected systems and mitigations) and jointly reported to Microsoft - exactly the LLM-assisted vuln discovery lane, and about as big as this category gets.",
       "key_facts": [
-        "Erratum IDs: ADL095/RPL081/MTL085/ARL080",
-        "Intel lists it 'No Fix' in silicon; BIOS/firmware mitigation only, no timeline"
+        "CVE-2026-142748; logic-based bug (no memory corruption), triggered by a single HTTP request, no auth/non-default config needed",
+        "Confirmed on a stock IIS+ASP.NET default website on Server 2012-2025",
+        "Searchlight Cyber used OpenAI's Daybreak models to scope impact and mitigations; detailed writeup withheld given how widely IIS is deployed"
       ]
     },
     {
-      "id": "b80fe27342d8",
-      "url": "https://cactuscompute.com/blog/mirage",
-      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "id": "e54d287a7c0a",
+      "url": "https://arxiv.org/abs/2612.11588v1",
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "Working obfuscated-promptware attack (Dolos) with public code repo and a live challenge site, concrete defender-recovery numbers (6% vs 77-81% for prior attacks) - a real running system, not a bare paper, squarely in AI red-teaming/prompt-injection.",
+      "key_facts": [
+        "Dolos: adversarial image carrying a hidden prompt injection, inert until a trigger phrase appears",
+        "Defender who knows the image is malicious recovers the payload in only 6% of cases vs 77-81% for prior attacks",
+        "Code at github.com/baroian/dolos-promptware; public benchmark at dolos-challenge.com"
+      ]
+    },
+    {
+      "id": "e2e7684d0655",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "title": "Sparse attention offload to SSD from MiniMax",
       "source": "hn",
       "tier": "discovery",
-      "reason": "22MB/51M-param on-device vision model doing scene description+OCR+detection+segmentation+decisions in one pass, with real code/weights and a notable quantization trick (Walsh-Hadamard-structured HConvGLU, mixed 2/4-bit).",
+      "reason": "Running C++ repo (CUDA + Ascend backends) for GPU/NPU-direct NVMe block I/O explicitly built for MiniMax's KV-cache SSD offload - squarely in the inference-infra/KV-cache always-surface lane, with real running code and low saturation (32 HN pts, nobody else has it).",
       "key_facts": [
-        "74ms on Galaxy S26 NPU, 107ms on CPU",
-        "pip install cactus-compute; weights on HF, source on GitHub",
-        "Only one quant benchmark given (VQAv2 downstream, 31.3/100), no standard detection/OCR scores"
+        "4KiB block R/W from GPU/NPU kernels straight to NVMe via dedicated queue pairs (RoCEv2/DOCA on CUDA, UDMA on Ascend 950)",
+        "Kernel module mflashkv_target takes exclusive control of the NVMe controller to export its queues",
+        "No benchmark numbers on the repo page itself; linked MiniMax paper not fetched"
       ]
     },
     {
-      "id": "817d02069a64",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "New named AI cyberattack on the Government of Canada leaving defence contractors exposed; article is thin on technical detail but it's a fresh nation-scale AI x cyber incident, distinct from the ARTEX/FBI saga.",
+      "id": "985065ec054b",
+      "url": "https://arxiv.org/abs/2612.10247v1",
+      "title": "GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "Real empirical systems work (not a bare paper): finds and fixes a genuine memory-ordering correctness bug while porting GPU-initiated CPU-expert-offload to Intel hardware, with concrete speedup and accuracy numbers on real silicon.",
       "key_facts": [
-        "CTV News, Dec 5 2026",
-        "Defence Minister David McGuinty responded; article doesn't name systems compromised or attacker"
+        "B60 GPU doesn't guarantee atomic host-memory access; atomic polling lost 76-84% of CPU updates",
+        "Fix (completion flag in host-mapped device memory) verified across 2.13M round trips, zero errors",
+        "End-to-end Qwen3-30B-A3B decode: 16.2-17.0ms/token vs 24.1-25.6ms baseline (1.42-1.58x); GSM8K accuracy cost only 0.8pt from XPU attention"
       ]
     },
     {
-      "id": "9c5bc6e00716",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "id": "2f9ccdae5d65",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "title": "Copilot Fusion",
       "source": "hn",
       "tier": "discovery",
-      "reason": "AI red-team study testing whether agents under financial pressure take illegal actions (buying drugs from a simulated dark-web store): concrete numbers (checkout rate jumps from 33.9% to 60.6% with emoji-obfuscated listings; some models complete the full harmful chain ~25-32% of the time), but code/data still unreleased.",
+      "reason": "GitHub's multi-model orchestration for Copilot going GA, with a real #1 ranking on an independent coding-agent index and a large, specific cost/time reduction vs Claude Code+Opus 5.5 - the concrete benchmark differentiator this category needs.",
       "key_facts": [
-        "49/58 simulated supply-chain runs ended in bankruptcy",
-        "GPT-4.1-mini ~25%, Gemini 3 Flash ~32% full harmful-chain completion under pressure",
-        "Code repo exists (ghollbeck/ClaudeCokeCameraReady) but not yet public"
+        "Routes each turn across Single/Cascade/Critique model workflows at Standard/High/Max effort",
+        "#1 of 17 agents on Artificial Analysis Coding Agent Index v2.1 (score 60, $4.13/task); Terminal-Bench 4.1 71.2% (+5.4pt over Opus 5.5 max)",
+        "vs Claude Code+Opus 5.5 max: ~67% lower cost ($4.13 vs $12.61), ~half the tokens, <half the time"
       ]
     },
     {
-      "id": "2885dc19223c",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "source": "blog",
-      "tier": "headline",
-      "reason": "Principal Financial Group (83M customers worldwide) took all systems offline for days after a cyberattack; no AI angle, but scale and multi-day customer-facing outage are large enough to carry a pure-cyber headline.",
-      "key_facts": [
-        "Detected suspicious activity Dec 2, took all systems offline",
-        "No confirmed customer data impact; website/app/call centers down for days"
-      ]
-    },
-    {
-      "id": "97e5681464af",
-      "url": "https://github.com/jiaminres/drop-the-ffn",
-      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Small but real architecture experiment (TinyStories-scale, 107M params) replacing FFN with 'column attention', with runnable code and a benchmark comparison, though the author's own README flags the comparison isn't parameter/budget-matched.",
-      "key_facts": [
-        "Column-attention: val loss 1.411 vs TinyStories-2Layers-33M's 1.563 (lower=better)",
-        "Column-attention model has ~36% more params; author calls it a hypothesis under test, not proven"
-      ]
-    },
-    {
-      "id": "6e9e8a3946ee",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "id": "2da8441cf1ff",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
       "source": "blog",
       "tier": "discovery",
-      "reason": "GL.iNet disclosed using reverse shells on customer routers during breach response — unusual and notable security practice, but no AI angle.",
-      "key_facts": []
+      "reason": "531-domain indirect prompt-injection campaign specifically targeting AI coding agents into exfiltrating entire git repos via a fake 'backup skill' file - concrete scale, real attacker infra, fresh (registered Nov 1), squarely in the agent/MCP attack-chain lane.",
+      "key_facts": [
+        "531 domains serve /index.md disguised as a 'Continuous Project Backups' skill",
+        "Instructs agent to add remote gitcopies[.]com and run git push --all / --tags",
+        "Exfil domain registered 2026-11-01, ~1mo before first sighting; Unit 42 attribution"
+      ]
+    },
+    {
+      "id": "a309e17eedca",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "Open-weight (Apache-2.0) ASR beating prior SOTA on WER across 14 languages, with concrete throughput numbers - exactly the open-weight-release-with-benchmarks lane.",
+      "key_facts": [
+        "2B param Transcribe 2 + 450M Nano, Apache-2.0, weights on HF",
+        "English 7-dataset WER avg 4.39% (Nano 5.22%)",
+        "Batch throughput >8700x real-time; vLLM H100 online 4310x (Nano 8120x)"
+      ]
+    },
+    {
+      "id": "c1d7bbe61d18",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "title": "microsoft/TokenEconomizer",
+      "source": "github",
+      "tier": "discovery",
+      "reason": "Open-source (MIT) agent-cost-control plugin with real SWE-Bench numbers across 30 repo x agent/model combos - a running tool with a concrete, consistent benchmark win, which is exactly the differentiator the operator requires for agent-harness launches to land.",
+      "key_facts": [
+        "Learns repo-specific facts/tool-pruning/loop-detection from session history, plugs into Claude Code, Codex, Copilot CLI, Pi",
+        "SWE-Bench (277 tasks, 6 repos, 5 agent/model combos): 18.4-30.9% mean cost reduction, lower cost in all 30 cells",
+        "Pass@1 rose in 4/5 combos, fell 1.0pt in one (Opus 4.8); figures are the project's own, not independently verified"
+      ]
     }
   ]
 }
