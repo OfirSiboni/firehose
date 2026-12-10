@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-10",
+  "sent": false,
+  "items": [
+    {
+      "id": "bb3d53942d34",
+      "title": "State of AI 2026: agentic tokens hit 79% of OpenRouter volume",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "hn",
+      "tier": "headline",
+      "summary": "Agentic API keys sent 79% of OpenRouter's tokens in November, up from 19% a year ago, as total volume grew 25x to 3.13 quadrillion. Open-weight models took 78% of that traffic (up from 31%), while the blended price per million tokens fell 84% to $0.14 on caching and model migration, not list-price cuts. Benchmark-topping models often saw little real usage — cost and reliability drive adoption more than leaderboard rank. (4 minute read)"
+    },
+    {
+      "id": "b8c9c88f32c8",
+      "title": "AI-assisted attackers hit Apereo CAS, stole signing keys and TOTP seeds",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "CrowdStrike attributes October intrusions at a US logistics firm and two insurers to an AI-assisted attack framework, inferred from sub-second command timing and rapid adaptation to failed paths. Attackers exploited an unpatched Apereo CAS SpEL injection to steal roughly 9,000 TOTP seeds, Kerberos keytabs, and SAML/OAuth signing material from one victim, and reverse-engineered a proprietary crypto component in under six minutes at another. The campaign shows AI tooling compressing credential-harvesting steps that used to take attackers days. (4 minute read)"
+    },
+    {
+      "id": "73e090e83b0c",
+      "title": "Open-weight Kimi K3.1 matches Claude Mythos 5 in UK hacking tests",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "UK AISI pitted Moonshot's open-weight Kimi K3.1 Pro against Anthropic's Claude Mythos 5 on simulated corporate networks with no human defenders, and Kimi matched Mythos on attack completion — 3 of 10 full runs versus 2 of 10 — without needing a single jailbreak. Each successful attack cost about $42. Neither model cracked the hardest range, which AISI says GPT-6 Astra compromised the week before; AISI puts the open-weight gap at roughly four to seven months behind the closed frontier. (4 minute read)"
+    },
+    {
+      "id": "ca703b2957d0",
+      "title": "Theta trains a 3B model directly on other models' weights",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "Theta compresses a neural network's weights into a latent embedding and decodes them back into working weights, trained on 50,000 open models pulled from 3.2 million on Hugging Face. Training a small CIFAR-10 CNN through its latent space hit 66% accuracy in a median 2,822 steps versus 7,934 for standard Adam — about 2.8x fewer steps — though the model wasn't built for that task. Results are self-reported and not yet peer-reviewed, but weights and code are open on Hugging Face and GitHub. (4 minute read)"
+    },
+    {
+      "id": "682968adc63c",
+      "title": "Most published LLM toxicity scores can't be reproduced",
+      "url": "https://arxiv.org/abs/2612.13623v1",
+      "source": "arxiv",
+      "tier": "discovery",
+      "summary": "A census of 8,215 papers found only 11.3% of toxicity-score instrument uses were even identifiable by version, and just 6.8% reproducible. Rescoring 52 datasets showed scores drift without versioning — Perspective API's German scores fell 0.32 since 2024 — and a survey of 177 authors found only 37% could still reproduce their own numbers. The authors release ToxTrace, a reporting schema, plus 386 million archived scores across 520 datasets so future work can actually be checked. (4 minute read)"
+    },
+    {
+      "id": "5c89b66aa0e5",
+      "title": "Four chained gVisor bugs gave root on the host, no config needed",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "Researchers chained three systrap bugs and one DirectFS flaw to escape gVisor's default sandbox entirely, landing read-write access to the host's root disk with no special flags required. The chain affects releases from October 19 through November 9; a later fix is already bypassed, with that follow-up still unresolved. gVisor backs Google's GKE Sandbox and Cloud Run, and is explicitly pitched for running code AI agents write — anyone relying on it for agent isolation needs the November 30 release at minimum. (4 minute read)"
+    },
+    {
+      "id": "4361114ff1ca",
+      "title": "Every tested LLM business agent lost money under attack",
+      "url": "https://arxiv.org/abs/2612.12320v1",
+      "source": "arxiv",
+      "tier": "discovery",
+      "summary": "EconSecBench ran 10 LLM agents through 2,880 episodes of economically consequential business tasks — purchases, refunds, contract changes — with and without an adversary. Every model lost money under adversarial pressure, with loss rates from 5.6% to 74.3%, and nine of ten models lost money even with no adversary present. No public code or dataset accompanies the paper yet. (3 minute read)"
+    },
+    {
+      "id": "e1b770f7816f",
+      "title": "Microsoft's biggest Patch Tuesday ever: 1,541 flaws, 2 under attack",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "December's Patch Tuesday fixed 1,541 vulnerabilities, the most in Microsoft's history, including 105 Critical bugs and four zero-days. Two are under active exploitation: an Azure API Management flaw tied to attacks on Equinor and Skagerak Energi, and an Exchange spoofing bug hitting Outlook on the web users. The batch also closes CVE-2026-142748 (\"NemesIIS\"), the Codex/Daybreak-discovered IIS RCE already covered yesterday — admins who haven't patched that one should prioritize this round regardless. (4 minute read)"
+    }
+  ]
+}

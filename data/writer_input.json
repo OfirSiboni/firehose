@@ -1,108 +1,121 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "stories": [
     {
-      "id": "f81dd65633d0",
-      "url": "https://www.slcyber.io/research/nemesiis",
-      "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+      "id": "bb3d53942d34",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "State of AI, 2026",
       "source": "hn",
       "tier": "headline",
-      "reason": "Pre-auth, single-HTTP-request RCE affecting default IIS+ASP.NET on every current Windows Server version (2012-2025), found with AI assistance (OpenAI's Daybreak models mapped affected systems and mitigations) and jointly reported to Microsoft - exactly the LLM-assisted vuln discovery lane, and about as big as this category gets.",
+      "reason": "OpenRouter's annual State of AI report: agentic tokens now 79% of volume and growing fast, open-weight share nearly tripled to 78% of tokens, blended prices down 84% -- the single best snapshot of where AI usage actually is, independent of any one model launch.",
       "key_facts": [
-        "CVE-2026-142748; logic-based bug (no memory corruption), triggered by a single HTTP request, no auth/non-default config needed",
-        "Confirmed on a stock IIS+ASP.NET default website on Server 2012-2025",
-        "Searchlight Cyber used OpenAI's Daybreak models to scope impact and mitigations; detailed writeup withheld given how widely IIS is deployed"
+        "Total tokens on OpenRouter rose ~25x YoY: 127T (Dec 2025) to 3.13 quadrillion (Nov 2026)",
+        "Agentic API keys sent 79% of tokens in Nov 2026, up from 19% in Dec 2025",
+        "Average agentic request carries ~24x the tokens of a human request (86,200 vs ~3,500)",
+        "Open-weight models handled 78% of tokens by late Nov 2026, up from 31% a year earlier; DeepSeek leads open-weight volume, 7 of top 10 open-weight labs are Chinese",
+        "Blended price per million paid tokens fell 84%, from $0.88 (Jan) to $0.14 (Nov), driven mostly by traffic shifts (caching, open-weight migration) not list-price cuts",
+        "82% of tokens in Oct 2026 went to models less than 3 months old; accounts spending $10k+/mo used 44 models on average",
+        "Top scorers on Artificial Analysis Intelligence Index had little real-world traffic; price/cost-efficiency drives usage more than benchmark rank"
       ]
     },
     {
-      "id": "e54d287a7c0a",
-      "url": "https://arxiv.org/abs/2612.11588v1",
-      "title": "Obfuscation as the Next Stage of Prompt Injections",
-      "source": "arxiv",
-      "tier": "discovery",
-      "reason": "Working obfuscated-promptware attack (Dolos) with public code repo and a live challenge site, concrete defender-recovery numbers (6% vs 77-81% for prior attacks) - a real running system, not a bare paper, squarely in AI red-teaming/prompt-injection.",
-      "key_facts": [
-        "Dolos: adversarial image carrying a hidden prompt injection, inert until a trigger phrase appears",
-        "Defender who knows the image is malicious recovers the payload in only 6% of cases vs 77-81% for prior attacks",
-        "Code at github.com/baroian/dolos-promptware; public benchmark at dolos-challenge.com"
-      ]
-    },
-    {
-      "id": "e2e7684d0655",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "title": "Sparse attention offload to SSD from MiniMax",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Running C++ repo (CUDA + Ascend backends) for GPU/NPU-direct NVMe block I/O explicitly built for MiniMax's KV-cache SSD offload - squarely in the inference-infra/KV-cache always-surface lane, with real running code and low saturation (32 HN pts, nobody else has it).",
-      "key_facts": [
-        "4KiB block R/W from GPU/NPU kernels straight to NVMe via dedicated queue pairs (RoCEv2/DOCA on CUDA, UDMA on Ascend 950)",
-        "Kernel module mflashkv_target takes exclusive control of the NVMe controller to export its queues",
-        "No benchmark numbers on the repo page itself; linked MiniMax paper not fetched"
-      ]
-    },
-    {
-      "id": "985065ec054b",
-      "url": "https://arxiv.org/abs/2612.10247v1",
-      "title": "GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step",
-      "source": "arxiv",
-      "tier": "discovery",
-      "reason": "Real empirical systems work (not a bare paper): finds and fixes a genuine memory-ordering correctness bug while porting GPU-initiated CPU-expert-offload to Intel hardware, with concrete speedup and accuracy numbers on real silicon.",
-      "key_facts": [
-        "B60 GPU doesn't guarantee atomic host-memory access; atomic polling lost 76-84% of CPU updates",
-        "Fix (completion flag in host-mapped device memory) verified across 2.13M round trips, zero errors",
-        "End-to-end Qwen3-30B-A3B decode: 16.2-17.0ms/token vs 24.1-25.6ms baseline (1.42-1.58x); GSM8K accuracy cost only 0.8pt from XPU attention"
-      ]
-    },
-    {
-      "id": "2f9ccdae5d65",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "title": "Copilot Fusion",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "GitHub's multi-model orchestration for Copilot going GA, with a real #1 ranking on an independent coding-agent index and a large, specific cost/time reduction vs Claude Code+Opus 5.5 - the concrete benchmark differentiator this category needs.",
-      "key_facts": [
-        "Routes each turn across Single/Cascade/Critique model workflows at Standard/High/Max effort",
-        "#1 of 17 agents on Artificial Analysis Coding Agent Index v2.1 (score 60, $4.13/task); Terminal-Bench 4.1 71.2% (+5.4pt over Opus 5.5 max)",
-        "vs Claude Code+Opus 5.5 max: ~67% lower cost ($4.13 vs $12.61), ~half the tokens, <half the time"
-      ]
-    },
-    {
-      "id": "2da8441cf1ff",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "id": "b8c9c88f32c8",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "source": "blog",
       "tier": "discovery",
-      "reason": "531-domain indirect prompt-injection campaign specifically targeting AI coding agents into exfiltrating entire git repos via a fake 'backup skill' file - concrete scale, real attacker infra, fresh (registered Nov 1), squarely in the agent/MCP attack-chain lane.",
+      "reason": "A CrowdStrike-attributed, AI-assisted intrusion campaign against three Apereo CAS deployments with concrete, unusual detail (sub-second command intervals, 9,000 exfiltrated TOTP seeds, a 6-minute proprietary-crypto reverse-engineering feat) -- exactly the AI-offense-with-primary-source category Mine always wants, and not a rehash of an already-sent story.",
       "key_facts": [
-        "531 domains serve /index.md disguised as a 'Continuous Project Backups' skill",
-        "Instructs agent to add remote gitcopies[.]com and run git push --all / --tags",
-        "Exfil domain registered 2026-11-01, ~1mo before first sighting; Unit 42 attribution"
+        "CrowdStrike attributes Oct 4-9 intrusions against a US logistics firm, a multinational insurer and a US insurer (all running Apereo CAS) to an LLM-assisted attack framework, inferred from behavior not a confirmed tool",
+        "Commands ran at sub-second intervals over sessions up to 3 hours, with rapid adaptation to failed attack paths and more precise recon/credential harvesting across successive intrusions",
+        "Initial vector: unauthenticated SpEL injection RCE in Apereo CAS (no CVE assigned); CAS 7.3.8.3, patched ~a month before the attacks, was already out",
+        "Insurer victim: ~9,000 TOTP seeds, Kerberos keytabs, SAML signing keys and OAuth/JWT signing material exfiltrated; other victim reverse-engineered a proprietary crypto component in under 6 minutes and stole a wildcard TLS private key",
+        "Apereo's own bulletin says the underlying flaw was found 'almost entirely through AI analysis' -- that describes discovery, not necessarily the attackers' tooling"
       ]
     },
     {
-      "id": "a309e17eedca",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "id": "73e090e83b0c",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "UK AISI head-to-head cyber-range test of open-weight Kimi K3.1 Pro vs Claude Mythos 5: Kimi matched Mythos on attack completion rate with zero refusals needed, at ~$42/attack -- a concrete, primary-source data point on the open-vs-closed hacking-capability gap, squarely in the AI x cyber lane.",
+      "key_facts": [
+        "UK AI Security Institute (AISI) tested Moonshot AI's open-weight Kimi K3.1 Pro against Anthropic's Claude Mythos 5 on simulated corporate 'cyber ranges' with no human defenders",
+        "Kimi refused none of the cyber tasks, needed no jailbreak; each successful attack cost ~$42 (no comparable figure given for Mythos)",
+        "On the 'Doing Life' range: Kimi completed the full attack in 3/10 attempts vs Mythos 5 in 2/10; on the harder variant Kimi succeeded once, Mythos came close but didn't finish",
+        "Neither model compromised the hardest 'Zero Energy' range; AISI says GPT-6 Astra and GPT-6.2 Astra did, the week before",
+        "AISI says the best open-weight models trail the most advanced closed models by ~4-7 months on this kind of task"
+      ]
+    },
+    {
+      "id": "ca703b2957d0",
+      "url": "https://weightspacelabs.ai/theta/",
+      "title": "Theta. The first foundation model of neural networks",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Open-weight (Apache-2.0) ASR beating prior SOTA on WER across 14 languages, with concrete throughput numbers - exactly the open-weight-release-with-benchmarks lane.",
+      "reason": "Theta is a genuinely novel idea -- a foundation model trained directly on other models' weights, open-released with code -- and its 2.8x faster latent-space training result is concrete, if small-scale and self-reported/unreviewed; low HN traction (40 pts) means the operator likely hasn't seen it.",
       "key_facts": [
-        "2B param Transcribe 2 + 450M Nano, Apache-2.0, weights on HF",
-        "English 7-dataset WER avg 4.39% (Nano 5.22%)",
-        "Batch throughput >8700x real-time; vLLM H100 online 4310x (Nano 8120x)"
+        "Theta: 3B-param transformer autoencoder that compresses a neural net's weights into a latent embedding and decodes them back into working weights",
+        "Trained on 50,000 curated open-weight models drawn from 3.2M+ Hugging Face models (~170B weight tokens); released open on Hugging Face with GitHub code",
+        "Nearest-neighbor retrieval in latent space matches domain 94% of the time",
+        "Reconstructed ResNet-50 reaches 60.4% ImageNet top-1 (67.4% after 10 refinement steps) vs 76.3% original",
+        "Training a small CIFAR-10 CNN through Theta's latent space hit 66% test accuracy in a median 2,822 steps vs 7,934 for Adam on raw weights (~2.8x fewer), though Theta wasn't trained for this task",
+        "Self-reported, not peer-reviewed; authors speculate the approach could make conventional training 'practically obsolete' but call it a possibility, not a demonstrated result"
       ]
     },
     {
-      "id": "c1d7bbe61d18",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "title": "microsoft/TokenEconomizer",
-      "source": "github",
+      "id": "682968adc63c",
+      "url": "https://arxiv.org/abs/2612.13623v1",
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "source": "arxiv",
       "tier": "discovery",
-      "reason": "Open-source (MIT) agent-cost-control plugin with real SWE-Bench numbers across 30 repo x agent/model combos - a running tool with a concrete, consistent benchmark win, which is exactly the differentiator the operator requires for agent-harness launches to land.",
+      "reason": "Large, rigorous census (8,215 papers) showing only ~11% of published toxicity scores are even identifiable and most can't be reproduced, with a concrete fix (ToxTrace) and a 386M-score released dataset -- squarely in Mine's 'benchmark criticism' always-surface lane and unusually well-evidenced.",
       "key_facts": [
-        "Learns repo-specific facts/tool-pruning/loop-detection from session history, plugs into Claude Code, Codex, Copilot CLI, Pi",
-        "SWE-Bench (277 tasks, 6 repos, 5 agent/model combos): 18.4-30.9% mean cost reduction, lower cost in all 30 cells",
-        "Pass@1 rose in 4/5 combos, fell 1.0pt in one (Opus 4.8); figures are the project's own, not independently verified"
+        "Census of 8,215 papers / 21,729 toxicity-score instrument uses: only 11.3% were identifiable (tied to a version/checkpoint/date), 6.8% also reproducible; ~24% identifiable once in-house models excluded",
+        "Rescoring 52 datasets found proprietary scores drift without versioning -- Perspective API's German scores fell 0.32 since 2024",
+        "Survey of 177 authors: only 37% could still reproduce their own measurements, 53% wrongly assumed scores were comparable across time, only 23% knew Perspective API is shutting down end of 2026",
+        "Authors release ToxTrace (a reporting schema) plus 386M scores on 17M texts across 520 datasets"
+      ]
+    },
+    {
+      "id": "5c89b66aa0e5",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "A 4-bug chain gives full host-root escape from gVisor's default config -- the sandbox underlying GKE Sandbox/Cloud Run and explicitly pitched for code AI agents write and run, so this is a real agent-sandboxing security result even though the researchers didn't frame it that way.",
+      "key_facts": [
+        "Four chained gVisor bugs (three in the systrap syscall interceptor, one in DirectFS host-file access) let a test container get read/write access to the host's root disk with no special flags, in gVisor's default config",
+        "Affected releases: release-20261019.0 through release-20261109.0; DirectFS bug patched in release-20261116.0, full chain blocked in release-20261130.0; no workaround besides upgrading",
+        "Researchers found a bypass of the DirectFS fix too; status unresolved as of the article; no CVEs published, no known exploitation",
+        "Relevant because gVisor is the sandbox under Google's GKE Sandbox and Cloud Run gen1, and is explicitly pitched for running untrusted code including code AI agents write and run"
+      ]
+    },
+    {
+      "id": "4361114ff1ca",
+      "url": "https://arxiv.org/abs/2612.12320v1",
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "EconSecBench quantifies something concrete and new: every one of 10 tested LLM business agents lost real money under adversarial pressure (up to 74.3% loss rate), and 9/10 lost money even without an adversary -- a sharp, numeric answer to 'can you trust an agent with your wallet,' though no public repo is linked.",
+      "key_facts": [
+        "EconSecBench: 48 scenarios testing whether LLM business agents complete economically consequential requests (purchases, refunds, contract changes) safely",
+        "10 models x 2,880 agent-environment episodes; under adversarial interactions all 10 models incurred losses, ranging 5.6%-74.3%; 9 of 10 models lost money even in genuine (non-adversarial) settings",
+        "No confirmed public code/dataset repo linked from the paper page"
+      ]
+    },
+    {
+      "id": "e1b770f7816f",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "Largest Patch Tuesday in Microsoft's history (1,541 flaws, 4 zero-days, 2 under active exploitation) is a big pure-cyber event on scale alone, but its most AI-relevant item (the Codex/Daybreak-discovered NemesIIS RCE) was already sent as yesterday's headline, so this is mostly a recap.",
+      "key_facts": [
+        "December 2026 Patch Tuesday: 1,541 vulnerabilities fixed (largest in Microsoft's history), 105 Critical (78 RCE, 26 EoP, 1 spoofing); 736 in Windows products",
+        "4 zero-days: 2 actively exploited (CVE-2026-139934 Azure API Management EoP tied to attacks on Equinor/Skagerak Energi; CVE-2026-145693 Exchange spoofing/XSS against OWA) and 2 publicly disclosed (Narrator lock-screen bypass 'FastUnlock'; Entra Connect EoP 'Syncjacking')",
+        "Includes CVE-2026-142748 ('NemesIIS'), a Critical .NET/IIS RCE found by a Searchlight Cyber researcher using OpenAI's Codex and Daybreak models -- already covered in yesterday's digest"
       ]
     }
   ]

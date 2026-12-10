@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-10</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-10</h1>
+<article>
+<h2><a href="https://openrouter.ai/state-of-ai/2026">State of AI 2026: agentic tokens hit 79% of OpenRouter volume</a></h2>
+<p>Agentic API keys sent 79% of OpenRouter&#x27;s tokens in November, up from 19% a year ago, as total volume grew 25x to 3.13 quadrillion. Open-weight models took 78% of that traffic (up from 31%), while the blended price per million tokens fell 84% to $0.14 on caching and model migration, not list-price cuts. Benchmark-topping models often saw little real usage — cost and reliability drive adoption more than leaderboard rank. (4 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/">AI-assisted attackers hit Apereo CAS, stole signing keys and TOTP seeds</a></h2>
+<p>CrowdStrike attributes October intrusions at a US logistics firm and two insurers to an AI-assisted attack framework, inferred from sub-second command timing and rapid adaptation to failed paths. Attackers exploited an unpatched Apereo CAS SpEL injection to steal roughly 9,000 TOTP seeds, Kerberos keytabs, and SAML/OAuth signing material from one victim, and reverse-engineered a proprietary crypto component in under six minutes at another. The campaign shows AI tooling compressing credential-harvesting steps that used to take attackers days. (4 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://therecord.media/china-anthropic-mythos-kimi">Open-weight Kimi K3.1 matches Claude Mythos 5 in UK hacking tests</a></h2>
+<p>UK AISI pitted Moonshot&#x27;s open-weight Kimi K3.1 Pro against Anthropic&#x27;s Claude Mythos 5 on simulated corporate networks with no human defenders, and Kimi matched Mythos on attack completion — 3 of 10 full runs versus 2 of 10 — without needing a single jailbreak. Each successful attack cost about $42. Neither model cracked the hardest range, which AISI says GPT-6 Astra compromised the week before; AISI puts the open-weight gap at roughly four to seven months behind the closed frontier. (4 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://weightspacelabs.ai/theta/">Theta trains a 3B model directly on other models&#x27; weights</a></h2>
+<p>Theta compresses a neural network&#x27;s weights into a latent embedding and decodes them back into working weights, trained on 50,000 open models pulled from 3.2 million on Hugging Face. Training a small CIFAR-10 CNN through its latent space hit 66% accuracy in a median 2,822 steps versus 7,934 for standard Adam — about 2.8x fewer steps — though the model wasn&#x27;t built for that task. Results are self-reported and not yet peer-reviewed, but weights and code are open on Hugging Face and GitHub. (4 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2612.13623v1">Most published LLM toxicity scores can&#x27;t be reproduced</a></h2>
+<p>A census of 8,215 papers found only 11.3% of toxicity-score instrument uses were even identifiable by version, and just 6.8% reproducible. Rescoring 52 datasets showed scores drift without versioning — Perspective API&#x27;s German scores fell 0.32 since 2024 — and a survey of 177 authors found only 37% could still reproduce their own numbers. The authors release ToxTrace, a reporting schema, plus 386 million archived scores across 520 datasets so future work can actually be checked. (4 minute read)</p>
+<p class="meta">discovery · arxiv</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html">Four chained gVisor bugs gave root on the host, no config needed</a></h2>
+<p>Researchers chained three systrap bugs and one DirectFS flaw to escape gVisor&#x27;s default sandbox entirely, landing read-write access to the host&#x27;s root disk with no special flags required. The chain affects releases from October 19 through November 9; a later fix is already bypassed, with that follow-up still unresolved. gVisor backs Google&#x27;s GKE Sandbox and Cloud Run, and is explicitly pitched for running code AI agents write — anyone relying on it for agent isolation needs the November 30 release at minimum. (4 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2612.12320v1">Every tested LLM business agent lost money under attack</a></h2>
+<p>EconSecBench ran 10 LLM agents through 2,880 episodes of economically consequential business tasks — purchases, refunds, contract changes — with and without an adversary. Every model lost money under adversarial pressure, with loss rates from 5.6% to 74.3%, and nine of ten models lost money even with no adversary present. No public code or dataset accompanies the paper yet. (3 minute read)</p>
+<p class="meta">discovery · arxiv</p>
+</article>
+<article>
+<h2><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/">Microsoft&#x27;s biggest Patch Tuesday ever: 1,541 flaws, 2 under attack</a></h2>
+<p>December&#x27;s Patch Tuesday fixed 1,541 vulnerabilities, the most in Microsoft&#x27;s history, including 105 Critical bugs and four zero-days. Two are under active exploitation: an Azure API Management flaw tied to attacks on Equinor and Skagerak Energi, and an Exchange spoofing bug hitting Outlook on the web users. The batch also closes CVE-2026-142748 (&quot;NemesIIS&quot;), the Codex/Daybreak-discovered IIS RCE already covered yesterday — admins who haven&#x27;t patched that one should prioritize this round regardless. (4 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://arxiv.org/abs/2612.12308v1">Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift</a> <span class="meta">arxiv</span></li>
+<li><a href="https://iis2bleed.com/">iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.13614v1">Heimdal: A PII Masking Model That Outperforms OpenAI&#x27;s Privacy Filter and GLiNER2</a> <span class="meta">arxiv</span></li>
+<li><a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">Perplexity builds and secures AI search with Codex and Daybreak</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html">Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/australia-post-hacked-employee-customer-data-breached">Australian postal service hack impacts 5 million, exposes employee salary and investment data</a> <span class="meta">blog</span></li>
+<li><a href="https://arxiv.org/abs/2612.13627v1">Blaze: Portable ML Compilation From Plain Loops for Humans and Agents</a> <span class="meta">arxiv</span></li>
+<li><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Updates to our Usage Policy and cyber safeguards for cryptanalysis</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.12358v1">Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.12229v1">Coding Agents (Don&#x27;t) Adhere to Process Requirements</a> <span class="meta">arxiv</span></li>
+<li><a href="https://simonwillison.net/2026/Dec/8/earshot/">Earshot: speech to text that stays on your device</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/">New macOS malware hides remote access behind virtual display</a> <span class="meta">blog</span></li>
+<li><a href="https://arxiv.org/abs/2612.13633v1">Safe Deployment-Time Learning from Untrusted Users</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.13502v1">AI4Sci-Bench: End-To-End Science Tasks for AI Agents</a> <span class="meta">arxiv</span></li>
+<li><a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html">Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</a> <span class="meta">blog</span></li>
+<li><a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</a> <span class="meta">hn</span></li>
+<li><a href="https://research.meta.ai/blog/muse-ember-1-1">Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.12373v1">Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.12344v1">StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.12340v1">Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning</a> <span class="meta">arxiv</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-10.md">Markdown</a></footer>
+</body></html>
