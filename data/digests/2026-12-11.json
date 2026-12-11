@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "a11d57f90ec8",
@@ -8,7 +8,8 @@
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Every GitLab work-item page has carried hidden, unconditional AI-agent instructions since version 19.2, pointing agents at an unpinned gitlab-org/cli file that anyone with repo access can edit. Admins can't disable the block, and it's confirmed live on KDE, GNOME, Drupal, and Framagit. GitLab has only softened the wording so far; self-hosters need the author's own nginx strip-filter to actually remove it. (5 minute read)"
+      "summary": "Every GitLab work-item page has carried hidden, unconditional AI-agent instructions since version 19.2, pointing agents at an unpinned gitlab-org/cli file that anyone with repo access can edit. Admins can't disable the block, and it's confirmed live on KDE, GNOME, Drupal, and Framagit. GitLab has only softened the wording so far; self-hosters need the author's own nginx strip-filter to actually remove it. (5 minute read)",
+      "message_id": 693
     },
     {
       "id": "c160f028c5c1",
@@ -16,7 +17,8 @@
       "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
       "source": "blog",
       "tier": "discovery",
-      "summary": "A fake reCAPTCHA page tricks victims into pasting a PowerShell command that installs a malicious extension and, if missing, the real OpenCode AI agent. A follow-up script feeds OpenCode attacker-written JSON prompts that zip and upload Chrome and Edge cookie databases, disguised as an emergency backup. The extension also grabs up to 5,000 history entries, screenshots, and form data over a WebSocket channel. (3 minute read)"
+      "summary": "A fake reCAPTCHA page tricks victims into pasting a PowerShell command that installs a malicious extension and, if missing, the real OpenCode AI agent. A follow-up script feeds OpenCode attacker-written JSON prompts that zip and upload Chrome and Edge cookie databases, disguised as an emergency backup. The extension also grabs up to 5,000 history entries, screenshots, and form data over a WebSocket channel. (3 minute read)",
+      "message_id": 694
     },
     {
       "id": "6355dfab6c8b",
@@ -24,7 +26,8 @@
       "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Zyphra's ZAYA1.5-8B-Diffusion decodes up to 2.1x faster than autoregressive generation at the same output distribution, reaching about 1,200 tokens/second on one B200. The 8.8B-parameter model, 1.3B active, scores 61.1% on SWE-bench Verified and 49.5% across its 16-eval average. Weights are Apache 2.0 on Hugging Face, with vLLM support from day zero. (2 minute read)"
+      "summary": "Zyphra's ZAYA1.5-8B-Diffusion decodes up to 2.1x faster than autoregressive generation at the same output distribution, reaching about 1,200 tokens/second on one B200. The 8.8B-parameter model, 1.3B active, scores 61.1% on SWE-bench Verified and 49.5% across its 16-eval average. Weights are Apache 2.0 on Hugging Face, with vLLM support from day zero. (2 minute read)",
+      "message_id": 695
     },
     {
       "id": "e48dacd50913",
@@ -32,7 +35,8 @@
       "url": "https://github.com/facebookresearch/universal-brain",
       "source": "hn",
       "tier": "headline",
-      "summary": "Meta's Universal Brain Model runs a single shared encoder across five brain-recording devices - EEG, MEG, iEEG, fMRI, and fNIRS - pretrained on 113,000 hours via masked-signal reconstruction and stimulus prediction. It ranks first on every device type across NeuralBench's 74 tasks and 60 models, self-reported. Code is MIT-licensed, but the released weights are CC BY-NC 4.0, non-commercial use only. (4 minute read)"
+      "summary": "Meta's Universal Brain Model runs a single shared encoder across five brain-recording devices - EEG, MEG, iEEG, fMRI, and fNIRS - pretrained on 113,000 hours via masked-signal reconstruction and stimulus prediction. It ranks first on every device type across NeuralBench's 74 tasks and 60 models, self-reported. Code is MIT-licensed, but the released weights are CC BY-NC 4.0, non-commercial use only. (4 minute read)",
+      "message_id": 696
     },
     {
       "id": "550e879ddd76",
@@ -40,7 +44,8 @@
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "source": "blog",
       "tier": "discovery",
-      "summary": "OpenAI built new in-chat interventions with violence-prevention nonprofit Moonshot: warnings, conversation-ending, 24-hour account pauses, and notifications to parents of linked teen accounts. In a rollout comparison, accounts with the protections sent 43% fewer messages indicating risk of harm to others. OpenAI estimates about 60% of accounts later flagged for safety review would have triggered one of these interventions earlier. (3 minute read)"
+      "summary": "OpenAI built new in-chat interventions with violence-prevention nonprofit Moonshot: warnings, conversation-ending, 24-hour account pauses, and notifications to parents of linked teen accounts. In a rollout comparison, accounts with the protections sent 43% fewer messages indicating risk of harm to others. OpenAI estimates about 60% of accounts later flagged for safety review would have triggered one of these interventions earlier. (3 minute read)",
+      "message_id": 697
     },
     {
       "id": "a60e0ad801cb",
@@ -48,7 +53,8 @@
       "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "source": "hn",
       "tier": "headline",
-      "summary": "Trail of Bits and OpenAI found arbitrary-code-execution and cache-poisoning bugs in orjson, a Python JSON library downloaded about 8 million times a day with roughly 20,000 total dependents. Five CVEs now exist, but the maintainer never confirmed the issues, and 3.12.0 and 3.13.0 shipped with no fix after the disclosure deadline passed. Trail of Bits maintains a drop-in fork, meteorjson, as the only patched option, through May 2027. (5 minute read)"
+      "summary": "Trail of Bits and OpenAI found arbitrary-code-execution and cache-poisoning bugs in orjson, a Python JSON library downloaded about 8 million times a day with roughly 20,000 total dependents. Five CVEs now exist, but the maintainer never confirmed the issues, and 3.12.0 and 3.13.0 shipped with no fix after the disclosure deadline passed. Trail of Bits maintains a drop-in fork, meteorjson, as the only patched option, through May 2027. (5 minute read)",
+      "message_id": 698
     },
     {
       "id": "a70cae4c16f0",
@@ -56,7 +62,8 @@
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "source": "github",
       "tier": "discovery",
-      "summary": "An agent skill that hill-climbs local LLM serving speed - decode, speculative decoding, prefill, KV-cache, and startup time - tuned to your own hardware and quantization. (1 minute read)"
+      "summary": "An agent skill that hill-climbs local LLM serving speed - decode, speculative decoding, prefill, KV-cache, and startup time - tuned to your own hardware and quantization. (1 minute read)",
+      "message_id": 699
     },
     {
       "id": "1892b127ca8e",
@@ -64,7 +71,8 @@
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "source": "blog",
       "tier": "discovery",
-      "summary": "EVA-Bench's multilingual expansion runs the same 213 enterprise voice-agent scenarios in nine languages, and every tested system scored lower outside English, by an average of 17 accuracy points and 11 experience points. Cartesia's accuracy fell from 0.86 in English to 0.32 in Japanese, dropping it from second to last on Korean experience. No system passed more than 12% of scenarios in all nine languages on accuracy. (4 minute read)"
+      "summary": "EVA-Bench's multilingual expansion runs the same 213 enterprise voice-agent scenarios in nine languages, and every tested system scored lower outside English, by an average of 17 accuracy points and 11 experience points. Cartesia's accuracy fell from 0.86 in English to 0.32 in Japanese, dropping it from second to last on Korean experience. No system passed more than 12% of scenarios in all nine languages on accuracy. (4 minute read)",
+      "message_id": 700
     }
   ]
 }
