@@ -1,76 +1,76 @@
-# Firehose — 2026-12-10
+# Firehose — 2026-12-11
 
-## [State of AI 2026: agentic tokens hit 79% of OpenRouter volume](https://openrouter.ai/state-of-ai/2026)
-
-`headline` · hn
-
-Agentic API keys sent 79% of OpenRouter's tokens in November, up from 19% a year ago, as total volume grew 25x to 3.13 quadrillion. Open-weight models took 78% of that traffic (up from 31%), while the blended price per million tokens fell 84% to $0.14 on caching and model migration, not list-price cuts. Benchmark-topping models often saw little real usage — cost and reliability drive adoption more than leaderboard rank. (4 minute read)
-
-## [AI-assisted attackers hit Apereo CAS, stole signing keys and TOTP seeds](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)
-
-`discovery` · blog
-
-CrowdStrike attributes October intrusions at a US logistics firm and two insurers to an AI-assisted attack framework, inferred from sub-second command timing and rapid adaptation to failed paths. Attackers exploited an unpatched Apereo CAS SpEL injection to steal roughly 9,000 TOTP seeds, Kerberos keytabs, and SAML/OAuth signing material from one victim, and reverse-engineered a proprietary crypto component in under six minutes at another. The campaign shows AI tooling compressing credential-harvesting steps that used to take attackers days. (4 minute read)
-
-## [Open-weight Kimi K3.1 matches Claude Mythos 5 in UK hacking tests](https://therecord.media/china-anthropic-mythos-kimi)
-
-`headline` · blog
-
-UK AISI pitted Moonshot's open-weight Kimi K3.1 Pro against Anthropic's Claude Mythos 5 on simulated corporate networks with no human defenders, and Kimi matched Mythos on attack completion — 3 of 10 full runs versus 2 of 10 — without needing a single jailbreak. Each successful attack cost about $42. Neither model cracked the hardest range, which AISI says GPT-6 Astra compromised the week before; AISI puts the open-weight gap at roughly four to seven months behind the closed frontier. (4 minute read)
-
-## [Theta trains a 3B model directly on other models' weights](https://weightspacelabs.ai/theta/)
+## [GitLab bakes a hidden prompt injection into every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 
 `discovery` · hn
 
-Theta compresses a neural network's weights into a latent embedding and decodes them back into working weights, trained on 50,000 open models pulled from 3.2 million on Hugging Face. Training a small CIFAR-10 CNN through its latent space hit 66% accuracy in a median 2,822 steps versus 7,934 for standard Adam — about 2.8x fewer steps — though the model wasn't built for that task. Results are self-reported and not yet peer-reviewed, but weights and code are open on Hugging Face and GitHub. (4 minute read)
+Every GitLab work-item page has carried hidden, unconditional AI-agent instructions since version 19.2, pointing agents at an unpinned gitlab-org/cli file that anyone with repo access can edit. Admins can't disable the block, and it's confirmed live on KDE, GNOME, Drupal, and Framagit. GitLab has only softened the wording so far; self-hosters need the author's own nginx strip-filter to actually remove it. (5 minute read)
 
-## [Most published LLM toxicity scores can't be reproduced](https://arxiv.org/abs/2612.13623v1)
-
-`discovery` · arxiv
-
-A census of 8,215 papers found only 11.3% of toxicity-score instrument uses were even identifiable by version, and just 6.8% reproducible. Rescoring 52 datasets showed scores drift without versioning — Perspective API's German scores fell 0.32 since 2024 — and a survey of 177 authors found only 37% could still reproduce their own numbers. The authors release ToxTrace, a reporting schema, plus 386 million archived scores across 520 datasets so future work can actually be checked. (4 minute read)
-
-## [Four chained gVisor bugs gave root on the host, no config needed](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
+## [ClickFix fake-CAPTCHA attacks weaponize the OpenCode AI agent](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)
 
 `discovery` · blog
 
-Researchers chained three systrap bugs and one DirectFS flaw to escape gVisor's default sandbox entirely, landing read-write access to the host's root disk with no special flags required. The chain affects releases from October 19 through November 9; a later fix is already bypassed, with that follow-up still unresolved. gVisor backs Google's GKE Sandbox and Cloud Run, and is explicitly pitched for running code AI agents write — anyone relying on it for agent isolation needs the November 30 release at minimum. (4 minute read)
+A fake reCAPTCHA page tricks victims into pasting a PowerShell command that installs a malicious extension and, if missing, the real OpenCode AI agent. A follow-up script feeds OpenCode attacker-written JSON prompts that zip and upload Chrome and Edge cookie databases, disguised as an emergency backup. The extension also grabs up to 5,000 history entries, screenshots, and form data over a WebSocket channel. (3 minute read)
 
-## [Every tested LLM business agent lost money under attack](https://arxiv.org/abs/2612.12320v1)
+## [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)
 
-`discovery` · arxiv
+`discovery` · hn
 
-EconSecBench ran 10 LLM agents through 2,880 episodes of economically consequential business tasks — purchases, refunds, contract changes — with and without an adversary. Every model lost money under adversarial pressure, with loss rates from 5.6% to 74.3%, and nine of ten models lost money even with no adversary present. No public code or dataset accompanies the paper yet. (3 minute read)
+Zyphra's ZAYA1.5-8B-Diffusion decodes up to 2.1x faster than autoregressive generation at the same output distribution, reaching about 1,200 tokens/second on one B200. The 8.8B-parameter model, 1.3B active, scores 61.1% on SWE-bench Verified and 49.5% across its 16-eval average. Weights are Apache 2.0 on Hugging Face, with vLLM support from day zero. (2 minute read)
 
-## [Microsoft's biggest Patch Tuesday ever: 1,541 flaws, 2 under attack](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)
+## [Meta's one encoder now reads EEG, MEG, iEEG, fMRI, and fNIRS](https://github.com/facebookresearch/universal-brain)
 
-`headline` · blog
+`headline` · hn
 
-December's Patch Tuesday fixed 1,541 vulnerabilities, the most in Microsoft's history, including 105 Critical bugs and four zero-days. Two are under active exploitation: an Azure API Management flaw tied to attacks on Equinor and Skagerak Energi, and an Exchange spoofing bug hitting Outlook on the web users. The batch also closes CVE-2026-142748 ("NemesIIS"), the Codex/Daybreak-discovered IIS RCE already covered yesterday — admins who haven't patched that one should prioritize this round regardless. (4 minute read)
+Meta's Universal Brain Model runs a single shared encoder across five brain-recording devices - EEG, MEG, iEEG, fMRI, and fNIRS - pretrained on 113,000 hours via masked-signal reconstruction and stimulus prediction. It ranks first on every device type across NeuralBench's 74 tasks and 60 models, self-reported. Code is MIT-licensed, but the released weights are CC BY-NC 4.0, non-commercial use only. (4 minute read)
+
+## [OpenAI's new violence-risk interventions cut flagged chats 43%](https://openai.com/index/violence-interventions-in-chatgpt)
+
+`discovery` · blog
+
+OpenAI built new in-chat interventions with violence-prevention nonprofit Moonshot: warnings, conversation-ending, 24-hour account pauses, and notifications to parents of linked teen accounts. In a rollout comparison, accounts with the protections sent 43% fewer messages indicating risk of harm to others. OpenAI estimates about 60% of accounts later flagged for safety review would have triggered one of these interventions earlier. (3 minute read)
+
+## [Orjson has 5 unpatched RCE and cache-poisoning CVEs](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
+
+`headline` · hn
+
+Trail of Bits and OpenAI found arbitrary-code-execution and cache-poisoning bugs in orjson, a Python JSON library downloaded about 8 million times a day with roughly 20,000 total dependents. Five CVEs now exist, but the maintainer never confirmed the issues, and 3.12.0 and 3.13.0 shipped with no fix after the disclosure deadline passed. Trail of Bits maintains a drop-in fork, meteorjson, as the only patched option, through May 2027. (5 minute read)
+
+## [An open skill for hill-climbing local LLM serving speed](https://github.com/sybil-solutions/inference-optimisation-skill)
+
+`discovery` · github
+
+An agent skill that hill-climbs local LLM serving speed - decode, speculative decoding, prefill, KV-cache, and startup time - tuned to your own hardware and quantization. (1 minute read)
+
+## [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
+
+`discovery` · blog
+
+EVA-Bench's multilingual expansion runs the same 213 enterprise voice-agent scenarios in nine languages, and every tested system scored lower outside English, by an average of 17 accuracy points and 11 experience points. Cartesia's accuracy fell from 0.86 in English to 0.32 in Japanese, dropping it from second to last on Korean experience. No system passed more than 12% of scenarios in all nine languages on accuracy. (4 minute read)
 
 ## Also in the pool
 
-- [Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift](https://arxiv.org/abs/2612.12308v1) — arxiv
-- [iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey](https://iis2bleed.com/) — hn
-- [Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2](https://arxiv.org/abs/2612.13614v1) — arxiv
-- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — blog
-- [Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack](https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html) — blog
-- [Australian postal service hack impacts 5 million, exposes employee salary and investment data](https://therecord.media/australia-post-hacked-employee-customer-data-breached) — blog
-- [Blaze: Portable ML Compilation From Plain Loops for Humans and Agents](https://arxiv.org/abs/2612.13627v1) — arxiv
-- [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) — hn
-- [Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator](https://arxiv.org/abs/2612.12358v1) — arxiv
-- [Coding Agents (Don't) Adhere to Process Requirements](https://arxiv.org/abs/2612.12229v1) — arxiv
-- [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/) — blog
-- [New macOS malware hides remote access behind virtual display](https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/) — blog
-- [Safe Deployment-Time Learning from Untrusted Users](https://arxiv.org/abs/2612.13633v1) — arxiv
-- [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](https://arxiv.org/abs/2612.13502v1) — arxiv
-- [Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html) — blog
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) — hn
-- [Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier](https://research.meta.ai/blog/muse-ember-1-1) — hn
-- [Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models](https://arxiv.org/abs/2612.12373v1) — arxiv
-- [StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation](https://arxiv.org/abs/2612.12344v1) — arxiv
-- [Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning](https://arxiv.org/abs/2612.12340v1) — arxiv
+- [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290) — hn
+- [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) — hn
+- [ShinyHunters' FBI hack hit 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/) — hn
+- [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) — hn
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — blog
+- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — hn
+- [zaxiu88888/issue-rag](https://github.com/zaxiu88888/issue-rag) — github
+- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) — blog
+- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) — hn
+- [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html) — blog
+- [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html) — blog
+- [HashiCorp has identified unauthorized access within the Terraform Cloud](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W) — hn
+- [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](https://arxiv.org/abs/2612.15411v1) — arxiv
+- [Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/abs/2612.15395v1) — arxiv
+- [DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.15364v1) — arxiv
+- [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/) — blog
+- [On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations](https://arxiv.org/abs/2612.15995v1) — arxiv
+- [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) — blog
+- [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/) — blog
+- [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) — blog
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-10.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-11.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
