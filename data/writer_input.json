@@ -1,112 +1,114 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "stories": [
     {
-      "id": "a11d57f90ec8",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Hidden, unconditional AI-agent instructions baked into every GitLab work-item page since 19.2, pointing agents at an unpinned external file anyone with CLI-repo access can edit; real agent/MCP attack chain with PoC mitigation, no admin opt-out yet. Confirmed on KDE, GNOME, Drupal, Framagit instances.",
-      "key_facts": [
-        "Hidden gl-hidden block added in GitLab 19.2 (Jul 2026), not gated by any flag or Duo setting, admins cannot disable it",
-        "Block links to an unpinned (ref=HEAD) file in gitlab-org/cli that changed 12 times Oct-Nov 2026",
-        "Confirmed present on KDE, GNOME, Drupal, Framagit, French Ministry of Education instances",
-        "Author's nginx sub_filter mitigation strips the instructions; GitLab opened MR !280416 to soften wording after disclosure, but gave no instance-wide opt-out"
-      ]
-    },
-    {
-      "id": "c160f028c5c1",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "ClickFix fake-captcha campaign installs the real OpenCode AI coding agent and feeds it attacker JSON prompts to exfiltrate browser cookies/history - AI agent as the attack payload, not just a target, with a full documented chain and Microsoft-sourced defenses.",
-      "key_facts": [
-        "Fake reCAPTCHA at wln[.]ink tricks victims into pasting a PowerShell command into Win+R",
-        "Installer adds a fake 'PDF Viewer' Chromium extension plus a task runner that downloads OpenCode if absent",
-        "run-ai.ps1 feeds OpenCode attacker JSON prompts; fallback prompt asks it to zip and upload Chrome/Edge cookie DBs framed as a 'critical system failure' backup",
-        "Scheduled task reruns the installer hourly; extension also collects 5,000 history entries, screenshots, form data over a WebSocket C2 channel",
-        "No victim count attributed; domain registered 2026-09-22"
-      ]
-    },
-    {
-      "id": "6355dfab6c8b",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Open-weight (Apache 2.0) diffusion LM with running vLLM support day-0, concrete SWE-bench and decoding-speed numbers - squarely in Mine's inference-infra + open-weight lane with a real benchmark result.",
-      "key_facts": [
-        "8.8B total / 1.3B active params, self-speculative diffusion decoding (one model both drafts and verifies)",
-        "61.1% SWE-bench Verified, 49.5% 16-eval average",
-        "Up to 2.1x faster decoding than autoregressive at same output distribution; ~1,200 tok/s on one B200",
-        "Apache 2.0 weights on Hugging Face, vLLM support from day 0"
-      ]
-    },
-    {
-      "id": "e48dacd50913",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "id": "e264b91ffb5b",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
       "source": "hn",
       "tier": "headline",
-      "reason": "Real, released open-weight foundation model unifying five brain-recording modalities (EEG/MEG/iEEG/fMRI/fNIRS) under one encoder, MIT-licensed code with HF weights - a genuine novel open-weight result, not a rehash, and at 330 HN points it's borderline-saturated enough to run briefly as a headline per the 'already at 1000+ points, surface briefly' rule (adjusted down since it's well under 1000).",
+      "reason": "Six national passport/visa/immigration systems (Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana) broken via basic auth-bypass bugs, millions of records exposed; detailed PoC steps; minor AI angle (chat logs hint at prior misuse, AI-accelerated-attack framing).",
       "key_facts": [
-        "Single shared encoder across EEG, MEG, iEEG, fMRI, fNIRS; pretrained on 113k hours via masked-signal reconstruction + stimulus prediction",
-        "Reports #1 on NeuralBench (74 tasks, 60 models) across every device type, self-reported",
-        "Four released checkpoints: xtiny to base, 1.6M-85M encoder params; 308M 'large' listed as coming soon",
-        "Code is MIT-licensed (pip install universal-brain); weights on HF under CC BY-NC 4.0 (non-commercial only)"
+        "Nigeria: ~830k passport apps, ~5M API records, 1,278-person watchlist exposed via client-side role checks and an unauthenticated traveler API",
+        "Ethiopia: ~1.3M e-visa apps exposed, attacker could approve/deny/revoke visas via spoofed header",
+        "Zambia/Ghana/Sri Lanka/Fiji: unauthenticated APIs leaked 1M+, 1.5M, 40k, and 24k+ records respectively, some with plaintext/MD5 passwords",
+        "Author found AI-assistant chat logs on Nigeria's BMIS suggesting a prior attempt to extract e-visa data via the AI tool",
+        "All issues reported fixed; no public PoC code released"
       ]
     },
     {
-      "id": "550e879ddd76",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "id": "e9e709dd7903",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "source": "blog",
-      "tier": "discovery",
-      "reason": "OpenAI's own post on a new violence-prevention intervention (in-chat warnings, conversation-ending, 24h account pauses, parent notifications) built with violence-prevention nonprofit Moonshot, backed by concrete rollout numbers.",
-      "key_facts": [
-        "~60% of accounts flagged for safety-expert review would have triggered a warning, ended chat, or pause beforehand (estimated)",
-        "Rollout comparison: accounts with the new protections sent 43% fewer messages indicating risk of harm to others",
-        "Teens' ended conversations route to a parent/guardian/counselor/trusted adult; linked parents get notified on serious violence-risk pauses",
-        "OpenAI plans its first Community Safety Report in early 2027"
-      ]
-    },
-    {
-      "id": "a60e0ad801cb",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "source": "hn",
       "tier": "headline",
-      "reason": "Trail of Bits + OpenAI found multiple real, demonstrated-exploitable RCE/cache-poisoning bugs in orjson, a Python JSON library with ~8M downloads/day and ~20,000 dependents, still unpatched after the maintainer went silent through the disclosure deadline. A genuine software supply-chain story at real scale.",
+      "reason": "Mozilla+OpenAI GPT-6 Cyber found 146 bugs (17 high-sev) in 3 weeks; concrete architecture (per-target VM, two-agent verify/validate loop); vendor-reported numbers unverified.",
       "key_facts": [
-        "5 CVEs assigned (3 by OpenAI's CNA, 2 by CERT.org) across arbitrary code execution on serialization and cache-poisoning on deserialization",
-        "~3,000 direct and ~17,000 indirect dependents; ~8M downloads/day; affects all current 3.13.x/3.12.x/3.11.x and back to at least 3.10.6",
-        "Maintainer replied once (Aug 26, 2026) to the PSF's Seth Larson but never confirmed the bugs or shared a threat model; 3.12.0/3.13.0 shipped with no fix",
-        "No upstream patch exists; Trail of Bits maintains a drop-in fork 'meteorjson' through May 2027 as the interim mitigation"
+        "146 bugs found in ~3 weeks, 17 high-severity",
+        "Variant scan over 198 targets found 14 more bugs, 3 high-severity",
+        "Mozilla reports ~8x more bugs found/fixed in 2026 vs 2025",
+        "Pipeline is a thin Python wrapper around the Codex SDK; two-agent find/validate loop",
+        "OpenAI's cyber team reported bugs fixed before Pwn2Own 2026"
       ]
     },
     {
-      "id": "a70cae4c16f0",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "title": "sybil-solutions/inference-optimisation-skill",
-      "source": "github",
+      "id": "f9e368c5024b",
+      "url": "https://steelmanlabs.com/blog/dexter-1-08b",
+      "title": "Dexter-1-0.8B – fastest open source computer use VLA",
+      "source": "hn",
       "tier": "discovery",
-      "reason": "3,349-star agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, TTFT) across hardware/quantization - exactly Mine's inference-infra lane, running code rather than a paper describing the idea.",
-      "key_facts": []
+      "reason": "Open-weight 0.8B computer-use VLA with published weights, a public GitHub repo (client/server, MCP interface, editor plugins), and benchmarks against a public leaderboard; exactly Mine's 'running code beats a paper' lane.",
+      "key_facts": [
+        "Dexter-1-0.8B: 0.8B param VLA on Qwen3.5 arch, initialized from Holo 3.1 0.8B, weights on HF (SteelmanLabs/Dexter-1-0.8B), code at Steelman-Labs/dexter",
+        "Paired with gpt-6.2-sol planner: 92.1% on Hardbench (vs top-20 Stagehand entries), 98.9% on ComponentBench at 9.1s",
+        "~200ms frame perception on a 4090-class GPU; authors call it preview-quality, reliable only for ~3-step tasks"
+      ]
     },
     {
-      "id": "1892b127ca8e",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "id": "51f2b3cffcab",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "source": "blog",
       "tier": "discovery",
-      "reason": "Concrete benchmark-criticism result: English-only voice-agent scores mask large, inconsistent drops and even ranking flips in other languages. Exactly Mine's 'evaluation methodology, benchmark criticism' always-surface lane, though published by the benchmark's own maker.",
+      "reason": "Rigorous multi-agent-swarm-vs-solo-agent experiment with real numbers and runnable scripts on HF; genuinely informs how to build agent systems, not a product pitch.",
       "key_facts": [
-        "EVA-Multilingual covers 213 enterprise scenarios across 9 languages; every system scored lower outside English (avg -17 EVA-A, -11 EVA-X points)",
-        "Cartesia dropped from 0.86 English accuracy to 0.32 in Japanese; fell from 2nd to last on Korean experience score",
-        "No system passed >12% of scenarios in all 9 languages on accuracy; only ElevenAgents cleared 71% on experience across all nine",
-        "Concrete failure cases: Japanese Q/9 homophone misread, French agent using wrong gender forms, Hindi name-lookup off-by-one-letter"
+        "HiddenBench: fact-forwarding swarms hit 95.9-97.2% vs 36.9% for a plain blackboard and vs 94.2% for a single agent given all facts",
+        "Laptop replication (Qwen3-4B, 60 Qs): visible message board beat independent vote 29-18 on shared evidence; hiding the board dropped the team back to 17",
+        "Avalon-M1/AIME2026: 8-agent org matched solo accuracy (96.7%) but finished in ~10 min vs ~32 min serial",
+        "Runnable scripts (exercise.py, messageboard.py, etc.) on HF, uses uv + llama.cpp, pinned model auto-downloads"
+      ]
+    },
+    {
+      "id": "5912efee0aac",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "title": "Grafana introduces open-weight models for Observability",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "Grafana ships two open-weight model families (O11y-1 Flash, Gavel-1 Flash/Nano) with cross-checkable public benchmark wins; fits Mine's open-weight + serving/observability interest directly.",
+      "key_facts": [
+        "O11y-1 Flash (fine-tuned Qwen3.8-27B, Apache 2.0, BF16/FP8 on HF) scores 52/64 (81.3%) on public o11y-bench vs 41/64 (64.1%) for the best other Qwen3.8-27B entry",
+        "Gavel-1 Flash/Nano (open weight) judge whether an agent did what was asked; Gavel-1 flagship stays closed/private-preview",
+        "Gavel-1 scores 88/100 on Grafana's internal JudgeBench vs 66 for prior model, ~1.1s verdict latency vs 4.5s, ~1/4 the cost (self-reported, unverified)"
+      ]
+    },
+    {
+      "id": "d477ee79a8a9",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "New ASR benchmark exposing a real measurement gap (WER hides critical-entity errors), fully public weights/data/scoring code, live on the Open ASR Leaderboard — solid eval-methodology pick.",
+      "key_facts": [
+        "300 clips, 1,482 annotated critical values (flags, paths, phone numbers); reports 'Critical Token Entity Match' alongside WER on HF's Open ASR Leaderboard",
+        "Whisper large-v3 and NVIDIA Parakeet TDT 0.6B v3 both ~10% WER but 87.31% vs 78.81% entity-match — an 8.5pt gap invisible to WER alone",
+        "Weights, dataset revision, and scoring code are public and rerunnable; judge is a pinned open-weight Qwen3.8-27B checkpoint"
+      ]
+    },
+    {
+      "id": "3b535143f8aa",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "Concrete open eval-reporting standard (EEE schema + converters for Inspect AI / lm-eval-harness, Evaluation Cards, public run traces) applied to a real EU AI Office benchmark set — fits Mine's eval-methodology lane with real tooling, not just a framework proposal.",
+      "key_facts": [
+        "16 of 19 benchmarks from the EU AI Office's 'Evaluating AI Models for Harmful Manipulation' report shared via the Every Eval Ever (EEE) schema",
+        "Includes converters for Inspect AI and lm-evaluation-harness, Evaluation Cards, HF Hub run traces + Inspect log viewer",
+        "Built by EvalEval Coalition / HF policy team with CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI, Princeton; explicitly not an official Commission position"
+      ]
+    },
+    {
+      "id": "9a4edaca56c9",
+      "url": "https://openface.co/",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "P2P/BitTorrent archival network for open-weight models and datasets with hash-verified, signed mirrors; genuinely novel verification/replication layer, not just a mirror list; no model-count figures given.",
+      "key_facts": [
+        "Distributes model/dataset files via BitTorrent v2 + HTTP WebSeeds, SHA-256 verified against upstream",
+        "'Witness workers' stream-hash HF repos and sign results with Ed25519 before publishing torrents",
+        "Primary node in Helsinki, mirrors in Chicago/Amsterdam/Stockholm, plus a Tor onion endpoint",
+        "MIT-licensed, volunteer-seeded, no paywall/token; tracks 'endangered' archives with <3 active copies"
       ]
     }
   ]
