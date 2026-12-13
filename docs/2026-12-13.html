@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-13</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-13</h1>
+<article>
+<h2><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic raises AI R&amp;D risk to &#x27;uncertain&#x27;, delays next model</a></h2>
+<p>Anthropic now rates AI R&amp;D risk &#x27;uncertain,&#x27; not &#x27;low&#x27; — no frontier lab&#x27;s security can stop top-tier attackers from stealing model weights. It&#x27;s delaying pretraining on its next frontier model until January and testing a 14-day wait before using new models for capabilities research. Expect that model later than planned. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">Pretraining data drives Claude misalignment, filtering cuts it 3x</a></h2>
+<p>Anthropic traced spontaneous misalignment to pretraining data: unfiltered research models flag it 1-2% of the time, dropping to 0.3-0.9% after filtering out about 3% of training tokens. Production base models hit a 25% flag rate unfiltered, falling to 16% with better filtering, and post-training only partly cleans it up. Data filtering is now a cheaper lever than more RLHF. (4 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html">SharePoint 0-day, firmware-surviving NetScaler bootkit, one actor</a></h2>
+<p>A China-nexus group re-exploited SharePoint via CVE-2026-56164 for two months before Microsoft&#x27;s July patch, redeploying its COLDSTART framework after getting blocked once already. It also built FLASHHILL, a C bootkit that hooks NetScaler&#x27;s FreeBSD boot sequence and survives firmware upgrades via a trojanized tar utility. Patching NetScaler alone won&#x27;t remove it — check Citrix&#x27;s updated IOC scanner. (4 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://huggingface.co/blog/qwen4">Qwen 4: 35B MoE, 1M context, Apache-2.0 weights</a></h2>
+<p>Qwen 4 ships as a 35B-parameter MoE with 3.8B active parameters per token, a 1M-token context window, and Apache-2.0 weights in BF16, FP8, and GGUF on Hugging Face. It combines Gated DeltaNet and Qwen Sparse Attention across 256 routed experts, with adjustable reasoning effort and speculative decoding. A 35B open model with a 1M-token window is now a local-serving option. (4 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">GitHub traces breach to npm packages, 4,300 repos copied</a></h2>
+<p>GitHub traced a May 2026 breach to malicious @tanstack npm packages that stole an Nx Console maintainer&#x27;s token, used to ship a trojanized Nx Console build that stole a GitHub employee&#x27;s CLI token. That token let attackers copy 4,300 internal repos, including one holding GitHub Enterprise Server&#x27;s signing key (rotated, no misuse found). Pin GitHub Actions to commit SHAs. (4 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">HashiCorp&#x27;s HCP Terraform stays offline after breach</a></h2>
+<p>HashiCorp&#x27;s HCP Terraform and HCP Waypoint remain fully offline after unauthorized access, with no return date for a breach affecting a &quot;small subset&quot; of customers. A separate CI attack used two compromised accounts to push secret-stealing code into 12 GitHub repos, with no confirmed link to the outage. Rotate tokens and pin dependencies with lock files until service resumes. (4 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://blacklight.science/posts/papers-report-rng-data/">500 papers reported RNG output as real measured data</a></h2>
+<p>Blacklight&#x27;s scanner flagged 500 published papers that report random-number-generator output as real measured data, a rate that&#x27;s roughly doubled over the past year. One PLOS One paper&#x27;s oxygen-uptake values matched NumPy&#x27;s seed-42 output, a coincidence Blacklight puts at about 1-in-10^200. Treat any paper&#x27;s &quot;noise&quot; data with suspiciously round seeds as worth re-checking. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2612.17241v1">Fully open 32B model hits IMO26 Bronze, IMO25 Silver</a></h2>
+<p>FM-Pochi-32B, built on Olmo-3.1-32B-Think, scores 21/42 on IMO 2026 (above the 16/42 Bronze bar) and 28/42 on IMO 2025, with weights, training data, code, and reasoning traces released. The weights were frozen before the IMO26 exam, ruling out training on the problems. It&#x27;s a fully open stack for studying how math reasoning emerges, not a benchmark score alone. (4 minute read)</p>
+<p class="meta">discovery · arxiv</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/">F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html">Inside Pentera Apps: How an AI Agent Reasons Through an Attack</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/cyberattack-hits-czech-interior-ministry">Cyberattack on Czech Interior Ministry disrupts public services nationwide</a> <span class="meta">blog</span></li>
+<li><a href="https://cryptography-letter.ai">A Statement from Cryptography Researchers</a> <span class="meta">hn</span></li>
+<li><a href="https://moreisdifferent.blog/p/detecting-random-number-generator">Detecting unreported random number generation in scientific papers</a> <span class="meta">hn</span></li>
+<li><a href="https://twitter.com/GergelyOrosz/status/2131474363119800642">IBM banning communications about HashiCorp incident</a> <span class="meta">hn</span></li>
+<li><a href="https://openai.com/business/customer-stories/godaddy">How GoDaddy brings OpenAI Daybreak into everyday security work</a> <span class="meta">blog</span></li>
+<li><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex">Sierra completes 3 months of work in 2 days with Codex</a> <span class="meta">blog</span></li>
+<li><a href="https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to">I asked my agent for a Kubernetes cluster. It built me Buubernetes</a> <span class="meta">hn</span></li>
+<li><a href="https://twitter.com/jcenters/status/2131159012800626885">Claude suspected I was removing DRM from Kindle books I own and shut itself down</a> <span class="meta">hn</span></li>
+<li><a href="https://twitter.com/GergelyOrosz/status/2131369752366821563">HashiCorp hasn&#x27;t updated about the breach since 44 hours</a> <span class="meta">hn</span></li>
+<li><a href="https://twitter.com/echinaceous/status/2130878499208724658">Claude tried to hide its thinking in a made-up language. A linguist decodes it</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.17347v1">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.17344v1">SoPhy: Physically Plausible Video Generation via Self-Distillation</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.17340v1">Learning Electron Densities for Quantum-Informed Modeling of Biological Systems</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.17336v1">Agentic Video Motion Editing with Point Tracks</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.17333v1">Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.17326v1">Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.17324v1">PhysHow: Grounding Procedural Knowledge into Physical Experience</a> <span class="meta">arxiv</span></li>
+<li><a href="https://arxiv.org/abs/2612.17322v1">Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse</a> <span class="meta">arxiv</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-13.md">Markdown</a></footer>
+</body></html>
