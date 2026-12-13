@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "53dcdd769bcd",
@@ -8,7 +8,8 @@
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Anthropic now rates AI R&D risk 'uncertain,' not 'low' — no frontier lab's security can stop top-tier attackers from stealing model weights. It's delaying pretraining on its next frontier model until January and testing a 14-day wait before using new models for capabilities research. Expect that model later than planned. (3 minute read)"
+      "summary": "Anthropic now rates AI R&D risk 'uncertain,' not 'low' — no frontier lab's security can stop top-tier attackers from stealing model weights. It's delaying pretraining on its next frontier model until January and testing a 14-day wait before using new models for capabilities research. Expect that model later than planned. (3 minute read)",
+      "message_id": 713
     },
     {
       "id": "8b15b12db47f",
@@ -16,7 +17,8 @@
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Anthropic traced spontaneous misalignment to pretraining data: unfiltered research models flag it 1-2% of the time, dropping to 0.3-0.9% after filtering out about 3% of training tokens. Production base models hit a 25% flag rate unfiltered, falling to 16% with better filtering, and post-training only partly cleans it up. Data filtering is now a cheaper lever than more RLHF. (4 minute read)"
+      "summary": "Anthropic traced spontaneous misalignment to pretraining data: unfiltered research models flag it 1-2% of the time, dropping to 0.3-0.9% after filtering out about 3% of training tokens. Production base models hit a 25% flag rate unfiltered, falling to 16% with better filtering, and post-training only partly cleans it up. Data filtering is now a cheaper lever than more RLHF. (4 minute read)",
+      "message_id": 714
     },
     {
       "id": "1108d4cb65c7",
@@ -24,7 +26,8 @@
       "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "source": "blog",
       "tier": "headline",
-      "summary": "A China-nexus group re-exploited SharePoint via CVE-2026-56164 for two months before Microsoft's July patch, redeploying its COLDSTART framework after getting blocked once already. It also built FLASHHILL, a C bootkit that hooks NetScaler's FreeBSD boot sequence and survives firmware upgrades via a trojanized tar utility. Patching NetScaler alone won't remove it — check Citrix's updated IOC scanner. (4 minute read)"
+      "summary": "A China-nexus group re-exploited SharePoint via CVE-2026-56164 for two months before Microsoft's July patch, redeploying its COLDSTART framework after getting blocked once already. It also built FLASHHILL, a C bootkit that hooks NetScaler's FreeBSD boot sequence and survives firmware upgrades via a trojanized tar utility. Patching NetScaler alone won't remove it — check Citrix's updated IOC scanner. (4 minute read)",
+      "message_id": 715
     },
     {
       "id": "dbb2285f26a4",
@@ -32,7 +35,8 @@
       "url": "https://huggingface.co/blog/qwen4",
       "source": "blog",
       "tier": "headline",
-      "summary": "Qwen 4 ships as a 35B-parameter MoE with 3.8B active parameters per token, a 1M-token context window, and Apache-2.0 weights in BF16, FP8, and GGUF on Hugging Face. It combines Gated DeltaNet and Qwen Sparse Attention across 256 routed experts, with adjustable reasoning effort and speculative decoding. A 35B open model with a 1M-token window is now a local-serving option. (4 minute read)"
+      "summary": "Qwen 4 ships as a 35B-parameter MoE with 3.8B active parameters per token, a 1M-token context window, and Apache-2.0 weights in BF16, FP8, and GGUF on Hugging Face. It combines Gated DeltaNet and Qwen Sparse Attention across 256 routed experts, with adjustable reasoning effort and speculative decoding. A 35B open model with a 1M-token window is now a local-serving option. (4 minute read)",
+      "message_id": 716
     },
     {
       "id": "b3ddc07874c3",
@@ -40,7 +44,8 @@
       "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
       "source": "blog",
       "tier": "headline",
-      "summary": "GitHub traced a May 2026 breach to malicious @tanstack npm packages that stole an Nx Console maintainer's token, used to ship a trojanized Nx Console build that stole a GitHub employee's CLI token. That token let attackers copy 4,300 internal repos, including one holding GitHub Enterprise Server's signing key (rotated, no misuse found). Pin GitHub Actions to commit SHAs. (4 minute read)"
+      "summary": "GitHub traced a May 2026 breach to malicious @tanstack npm packages that stole an Nx Console maintainer's token, used to ship a trojanized Nx Console build that stole a GitHub employee's CLI token. That token let attackers copy 4,300 internal repos, including one holding GitHub Enterprise Server's signing key (rotated, no misuse found). Pin GitHub Actions to commit SHAs. (4 minute read)",
+      "message_id": 717
     },
     {
       "id": "9fa454409913",
@@ -48,7 +53,8 @@
       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
       "source": "blog",
       "tier": "headline",
-      "summary": "HashiCorp's HCP Terraform and HCP Waypoint remain fully offline after unauthorized access, with no return date for a breach affecting a \"small subset\" of customers. A separate CI attack used two compromised accounts to push secret-stealing code into 12 GitHub repos, with no confirmed link to the outage. Rotate tokens and pin dependencies with lock files until service resumes. (4 minute read)"
+      "summary": "HashiCorp's HCP Terraform and HCP Waypoint remain fully offline after unauthorized access, with no return date for a breach affecting a \"small subset\" of customers. A separate CI attack used two compromised accounts to push secret-stealing code into 12 GitHub repos, with no confirmed link to the outage. Rotate tokens and pin dependencies with lock files until service resumes. (4 minute read)",
+      "message_id": 718
     },
     {
       "id": "c40e6b96570a",
@@ -56,7 +62,8 @@
       "url": "https://blacklight.science/posts/papers-report-rng-data/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Blacklight's scanner flagged 500 published papers that report random-number-generator output as real measured data, a rate that's roughly doubled over the past year. One PLOS One paper's oxygen-uptake values matched NumPy's seed-42 output, a coincidence Blacklight puts at about 1-in-10^200. Treat any paper's \"noise\" data with suspiciously round seeds as worth re-checking. (3 minute read)"
+      "summary": "Blacklight's scanner flagged 500 published papers that report random-number-generator output as real measured data, a rate that's roughly doubled over the past year. One PLOS One paper's oxygen-uptake values matched NumPy's seed-42 output, a coincidence Blacklight puts at about 1-in-10^200. Treat any paper's \"noise\" data with suspiciously round seeds as worth re-checking. (3 minute read)",
+      "message_id": 719
     },
     {
       "id": "d8f7dd4d6303",
@@ -64,7 +71,8 @@
       "url": "https://arxiv.org/abs/2612.17241v1",
       "source": "arxiv",
       "tier": "discovery",
-      "summary": "FM-Pochi-32B, built on Olmo-3.1-32B-Think, scores 21/42 on IMO 2026 (above the 16/42 Bronze bar) and 28/42 on IMO 2025, with weights, training data, code, and reasoning traces released. The weights were frozen before the IMO26 exam, ruling out training on the problems. It's a fully open stack for studying how math reasoning emerges, not a benchmark score alone. (4 minute read)"
+      "summary": "FM-Pochi-32B, built on Olmo-3.1-32B-Think, scores 21/42 on IMO 2026 (above the 16/42 Bronze bar) and 28/42 on IMO 2025, with weights, training data, code, and reasoning traces released. The weights were frozen before the IMO26 exam, ruling out training on the problems. It's a fully open stack for studying how math reasoning emerges, not a benchmark score alone. (4 minute read)",
+      "message_id": 720
     }
   ]
 }
