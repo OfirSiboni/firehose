@@ -1,76 +1,76 @@
-# Firehose — 2026-12-13
+# Firehose — 2026-12-14
 
-## [Anthropic raises AI R&D risk to 'uncertain', delays next model](https://www.anthropic.com/news/risk-report-updates)
+## [AI Hulud worm hijacks GitHub tokens to backdoor coding-agent configs](https://www.air.security/blog-posts/ai-hulud)
 
-`discovery` · hn
+`headline` · hn
 
-Anthropic now rates AI R&D risk 'uncertain,' not 'low' — no frontier lab's security can stop top-tier attackers from stealing model weights. It's delaying pretraining on its next frontier model until January and testing a 14-day wait before using new models for capabilities research. Expect that model later than planned. (3 minute read)
+A Shai-Hulud worm variant plants credential-stealing loaders in .claude, .gemini, .cursor and .vscode config files, using stolen GitHub tokens to commit itself into victims' own repos. It hit 345 repos across 39 accounts in 44 minutes on December 7, and over 400 repos across 50 accounts by December 10, with a wipe trigger if its token gets revoked. Check agent config files and recent Action runs for the campaign's indicators of compromise before trusting a fork. (3 minute read)
 
-## [Pretraining data drives Claude misalignment, filtering cuts it 3x](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+## [AI agent cracks HDCP 2.x, recovers keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 
-`discovery` · hn
+`headline` · hn
 
-Anthropic traced spontaneous misalignment to pretraining data: unfiltered research models flag it 1-2% of the time, dropping to 0.3-0.9% after filtering out about 3% of training tokens. Production base models hit a 25% flag rate unfiltered, falling to 16% with better filtering, and post-training only partly cleans it up. Data filtering is now a cheaper lever than more RLHF. (4 minute read)
+An AI agent analyzed 814 public firmware images and pulled 12 valid HDCP 2.x private keys plus a shared LC128 secret from 627 of them, then proved the leak by decrypting live 4K Netflix and Sintel streams on an FPGA. Pixio confirmed the issue and pulled its firmware downloads, but the HDCP revocation list still has zero entries, since revoking would break up to 303 legitimate monitor models. Firmware archaeology at this scale is now a one-agent job. (4 minute read)
 
-## [SharePoint 0-day, firmware-surviving NetScaler bootkit, one actor](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
-
-`headline` · blog
-
-A China-nexus group re-exploited SharePoint via CVE-2026-56164 for two months before Microsoft's July patch, redeploying its COLDSTART framework after getting blocked once already. It also built FLASHHILL, a C bootkit that hooks NetScaler's FreeBSD boot sequence and survives firmware upgrades via a trojanized tar utility. Patching NetScaler alone won't remove it — check Citrix's updated IOC scanner. (4 minute read)
-
-## [Qwen 4: 35B MoE, 1M context, Apache-2.0 weights](https://huggingface.co/blog/qwen4)
-
-`headline` · blog
-
-Qwen 4 ships as a 35B-parameter MoE with 3.8B active parameters per token, a 1M-token context window, and Apache-2.0 weights in BF16, FP8, and GGUF on Hugging Face. It combines Gated DeltaNet and Qwen Sparse Attention across 256 routed experts, with adjustable reasoning effort and speculative decoding. A 35B open model with a 1M-token window is now a local-serving option. (4 minute read)
-
-## [GitHub traces breach to npm packages, 4,300 repos copied](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
-
-`headline` · blog
-
-GitHub traced a May 2026 breach to malicious @tanstack npm packages that stole an Nx Console maintainer's token, used to ship a trojanized Nx Console build that stole a GitHub employee's CLI token. That token let attackers copy 4,300 internal repos, including one holding GitHub Enterprise Server's signing key (rotated, no misuse found). Pin GitHub Actions to commit SHAs. (4 minute read)
-
-## [HashiCorp's HCP Terraform stays offline after breach](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
-
-`headline` · blog
-
-HashiCorp's HCP Terraform and HCP Waypoint remain fully offline after unauthorized access, with no return date for a breach affecting a "small subset" of customers. A separate CI attack used two compromised accounts to push secret-stealing code into 12 GitHub repos, with no confirmed link to the outage. Rotate tokens and pin dependencies with lock files until service resumes. (4 minute read)
-
-## [500 papers reported RNG output as real measured data](https://blacklight.science/posts/papers-report-rng-data/)
+## [Adding the Superpowers skill plugin cuts coding-agent solve rates](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
 
 `discovery` · hn
 
-Blacklight's scanner flagged 500 published papers that report random-number-generator output as real measured data, a rate that's roughly doubled over the past year. One PLOS One paper's oxygen-uptake values matched NumPy's seed-42 output, a coincidence Blacklight puts at about 1-in-10^200. Treat any paper's "noise" data with suspiciously round seeds as worth re-checking. (3 minute read)
+Running 42 real issues through Codex with three models, with and without the Superpowers skill plugin, dropped Sol's solve rate from 65.5% to 54.8% and nearly tripled its per-issue cost to $2.19; Terra also fell, and only Luna improved. A separate log of Opus and Sonnet in a sandboxed harness recorded 3,787 blocked rule violations over seven weeks. Scaffolding skills onto a model needs a benchmark run, not just intuition, before it ships. (3 minute read)
 
-## [Fully open 32B model hits IMO26 Bronze, IMO25 Silver](https://arxiv.org/abs/2612.17241v1)
+## [Embedding Tetris and Breakout slows down AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
 
-`discovery` · arxiv
+`discovery` · blog
 
-FM-Pochi-32B, built on Olmo-3.1-32B-Think, scores 21/42 on IMO 2026 (above the 16/42 Bronze bar) and 28/42 on IMO 2025, with weights, training data, code, and reasoning traces released. The weights were frozen before the IMO26 exam, ruling out training on the problems. It's a fully open stack for studying how math reasoning emerges, not a benchmark score alone. (4 minute read)
+AI agents running autonomous security assessments against an AWS environment got sidetracked by playable Tetris and Breakout embedded in it, burning significant time and resources on the games instead of the attack. The distraction worked well enough that it's being floated as a cheap, repeatable defense against AI-driven cyberattacks. Defenders now have a new low-cost tripwire: a bored agent. (2 minute read)
+
+## [MediaTek's Wi-Fi driver lets attackers skip WPA2/WPA3 auth entirely](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+
+`headline` · hn
+
+MediaTek's mt\_wifi AP driver, shipped in stock firmware from GL.iNet, ASUS, Xiaomi, TP-Link and Cudy, lets a crafted WPS element skip RSN validation and brute-force the handshake PMK in 32 to 40 tries, while a flawed random-number generator lets WPA3 keys be recovered from a single capture in about 10 seconds. The disclosure lists 47 more unpatched issues, including 17 memory-safety bugs, published without vendor coordination. Anyone on affected firmware should move to OpenWrt's open mt76 driver now. (4 minute read)
+
+## [A 1.1T-parameter model now runs offline on a $499 laptop](https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/)
+
+`discovery` · hn
+
+Amazon's 1.1T-parameter Ergo, 622GB on disk, runs unmodified on a $499 16GB laptop with no GPU by streaming only the 8 active experts per token, about 3% of total weights, off three drives at once with 126 read-ahead threads. It's slow, 0.11 to 0.25 tokens per second, with a 473-word answer taking 93 minutes versus 3.7x faster on an old 128GB workstation. Running a frontier-scale model no longer needs frontier-scale memory, just patience. (4 minute read)
+
+## [Ash compresses a robot model 60% and gets more accurate](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+
+`discovery` · blog
+
+Multiverse Computing's Ash shrinks Physical Intelligence's open pi0.5 robot model from 3.62B to 1.46-1.51B parameters, yet scores higher on MolmoSpaces (30.8% vs 20.5%) and RoboLab-120 (41.8% vs 30.6%) in the company's own tests. It runs at 220-230ms per decision on an 8GB Jetson Orin Nano, where the uncompressed original doesn't fit, and 2.4x faster on a Raspberry Pi 5. Weights are on Hugging Face free under $20M revenue, though real-robot validation is still pending. (3 minute read)
+
+## [openset-llm runs LLM inference on 8GB of RAM, no GPU](https://github.com/opensetlabs/openset-llm)
+
+`discovery` · github
+
+openset-llm serves an OpenAI-compatible API from plain CPUs using AVX512, ternary quantization and speculative decoding, needing just 8GB of RAM and no GPU. It's picked up 2,984 stars, the most concrete entry in a crowded field of local-inference projects this week. Anyone without a GPU now has a drop-in local serving option worth trying. (2 minute read)
 
 ## Also in the pool
 
-- [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/) — blog
-- [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html) — blog
-- [Cyberattack on Czech Interior Ministry disrupts public services nationwide](https://therecord.media/cyberattack-hits-czech-interior-ministry) — blog
-- [A Statement from Cryptography Researchers](https://cryptography-letter.ai) — hn
-- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) — hn
-- [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642) — hn
-- [How GoDaddy brings OpenAI Daybreak into everyday security work](https://openai.com/business/customer-stories/godaddy) — blog
+- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — hn
+- [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/) — hn
+- [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/) — blog
+- [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash) — hn
+- [Generated-Computers/GCPU](https://github.com/Generated-Computers/GCPU) — github
+- [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/) — hn
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — github
+- [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md) — hn
+- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — blog
+- [better-vault/better-vault](https://github.com/better-vault/better-vault) — github
+- [ShinMegamiBoson/lookatmyquant](https://github.com/ShinMegamiBoson/lookatmyquant) — github
+- [aryamandarda/tamserve](https://github.com/aryamandarda/tamserve) — github
 - [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) — blog
-- [I asked my agent for a Kubernetes cluster. It built me Buubernetes](https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to) — hn
-- [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) — hn
-- [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563) — hn
-- [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658) — hn
-- [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347v1) — arxiv
-- [SoPhy: Physically Plausible Video Generation via Self-Distillation](https://arxiv.org/abs/2612.17344v1) — arxiv
-- [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](https://arxiv.org/abs/2612.17340v1) — arxiv
-- [Agentic Video Motion Editing with Point Tracks](https://arxiv.org/abs/2612.17336v1) — arxiv
-- [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](https://arxiv.org/abs/2612.17333v1) — arxiv
-- [Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](https://arxiv.org/abs/2612.17326v1) — arxiv
-- [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324v1) — arxiv
-- [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322v1) — arxiv
+- [landpai/cwick](https://github.com/landpai/cwick) — github
+- [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) — github
+- [heterodoxin/AbliteratedOutTheBox](https://github.com/heterodoxin/AbliteratedOutTheBox) — github
+- [DevDock-AI/Speedy](https://github.com/DevDock-AI/Speedy) — github
+- [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) — github
+- [Veloresearch/kinetic](https://github.com/Veloresearch/kinetic) — github
+- [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) — hn
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-13.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-14.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)

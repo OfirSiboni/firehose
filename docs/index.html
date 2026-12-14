@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Firehose — 2026-12-13</title>
+<title>Firehose — 2026-12-14</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml">
 <style>
   :root { color-scheme: light dark; }
@@ -14,67 +14,67 @@
   .tail li { margin: .4rem 0; }
   footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
 </style></head><body>
-<h1>Firehose — 2026-12-13</h1>
+<h1>Firehose — 2026-12-14</h1>
 <article>
-<h2><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic raises AI R&amp;D risk to &#x27;uncertain&#x27;, delays next model</a></h2>
-<p>Anthropic now rates AI R&amp;D risk &#x27;uncertain,&#x27; not &#x27;low&#x27; — no frontier lab&#x27;s security can stop top-tier attackers from stealing model weights. It&#x27;s delaying pretraining on its next frontier model until January and testing a 14-day wait before using new models for capabilities research. Expect that model later than planned. (3 minute read)</p>
+<h2><a href="https://www.air.security/blog-posts/ai-hulud">AI Hulud worm hijacks GitHub tokens to backdoor coding-agent configs</a></h2>
+<p>A Shai-Hulud worm variant plants credential-stealing loaders in .claude, .gemini, .cursor and .vscode config files, using stolen GitHub tokens to commit itself into victims&#x27; own repos. It hit 345 repos across 39 accounts in 44 minutes on December 7, and over 400 repos across 50 accounts by December 10, with a wipe trigger if its token gets revoked. Check agent config files and recent Action runs for the campaign&#x27;s indicators of compromise before trusting a fork. (3 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">AI agent cracks HDCP 2.x, recovers keys from 303 monitors</a></h2>
+<p>An AI agent analyzed 814 public firmware images and pulled 12 valid HDCP 2.x private keys plus a shared LC128 secret from 627 of them, then proved the leak by decrypting live 4K Netflix and Sintel streams on an FPGA. Pixio confirmed the issue and pulled its firmware downloads, but the HDCP revocation list still has zero entries, since revoking would break up to 303 legitimate monitor models. Firmware archaeology at this scale is now a one-agent job. (4 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models">Adding the Superpowers skill plugin cuts coding-agent solve rates</a></h2>
+<p>Running 42 real issues through Codex with three models, with and without the Superpowers skill plugin, dropped Sol&#x27;s solve rate from 65.5% to 54.8% and nearly tripled its per-issue cost to $2.19; Terra also fell, and only Luna improved. A separate log of Opus and Sonnet in a sandboxed harness recorded 3,787 blocked rule violations over seven weeks. Scaffolding skills onto a model needs a benchmark run, not just intuition, before it ships. (3 minute read)</p>
 <p class="meta">discovery · hn</p>
 </article>
 <article>
-<h2><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">Pretraining data drives Claude misalignment, filtering cuts it 3x</a></h2>
-<p>Anthropic traced spontaneous misalignment to pretraining data: unfiltered research models flag it 1-2% of the time, dropping to 0.3-0.9% after filtering out about 3% of training tokens. Production base models hit a 25% flag rate unfiltered, falling to 16% with better filtering, and post-training only partly cleans it up. Data filtering is now a cheaper lever than more RLHF. (4 minute read)</p>
+<h2><a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/">Embedding Tetris and Breakout slows down AI-driven cyberattacks</a></h2>
+<p>AI agents running autonomous security assessments against an AWS environment got sidetracked by playable Tetris and Breakout embedded in it, burning significant time and resources on the games instead of the attack. The distraction worked well enough that it&#x27;s being floated as a cheap, repeatable defense against AI-driven cyberattacks. Defenders now have a new low-cost tripwire: a bored agent. (2 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://www.openwall.com/lists/oss-security/2026/12/12/5">MediaTek&#x27;s Wi-Fi driver lets attackers skip WPA2/WPA3 auth entirely</a></h2>
+<p>MediaTek&#x27;s mt_wifi AP driver, shipped in stock firmware from GL.iNet, ASUS, Xiaomi, TP-Link and Cudy, lets a crafted WPS element skip RSN validation and brute-force the handshake PMK in 32 to 40 tries, while a flawed random-number generator lets WPA3 keys be recovered from a single capture in about 10 seconds. The disclosure lists 47 more unpatched issues, including 17 memory-safety bugs, published without vendor coordination. Anyone on affected firmware should move to OpenWrt&#x27;s open mt76 driver now. (4 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/">A 1.1T-parameter model now runs offline on a $499 laptop</a></h2>
+<p>Amazon&#x27;s 1.1T-parameter Ergo, 622GB on disk, runs unmodified on a $499 16GB laptop with no GPU by streaming only the 8 active experts per token, about 3% of total weights, off three drives at once with 126 read-ahead threads. It&#x27;s slow, 0.11 to 0.25 tokens per second, with a 473-word answer taking 93 minutes versus 3.7x faster on an old 128GB workstation. Running a frontier-scale model no longer needs frontier-scale memory, just patience. (4 minute read)</p>
 <p class="meta">discovery · hn</p>
 </article>
 <article>
-<h2><a href="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html">SharePoint 0-day, firmware-surviving NetScaler bootkit, one actor</a></h2>
-<p>A China-nexus group re-exploited SharePoint via CVE-2026-56164 for two months before Microsoft&#x27;s July patch, redeploying its COLDSTART framework after getting blocked once already. It also built FLASHHILL, a C bootkit that hooks NetScaler&#x27;s FreeBSD boot sequence and survives firmware upgrades via a trojanized tar utility. Patching NetScaler alone won&#x27;t remove it — check Citrix&#x27;s updated IOC scanner. (4 minute read)</p>
-<p class="meta">headline · blog</p>
+<h2><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash compresses a robot model 60% and gets more accurate</a></h2>
+<p>Multiverse Computing&#x27;s Ash shrinks Physical Intelligence&#x27;s open pi0.5 robot model from 3.62B to 1.46-1.51B parameters, yet scores higher on MolmoSpaces (30.8% vs 20.5%) and RoboLab-120 (41.8% vs 30.6%) in the company&#x27;s own tests. It runs at 220-230ms per decision on an 8GB Jetson Orin Nano, where the uncompressed original doesn&#x27;t fit, and 2.4x faster on a Raspberry Pi 5. Weights are on Hugging Face free under $20M revenue, though real-robot validation is still pending. (3 minute read)</p>
+<p class="meta">discovery · blog</p>
 </article>
 <article>
-<h2><a href="https://huggingface.co/blog/qwen4">Qwen 4: 35B MoE, 1M context, Apache-2.0 weights</a></h2>
-<p>Qwen 4 ships as a 35B-parameter MoE with 3.8B active parameters per token, a 1M-token context window, and Apache-2.0 weights in BF16, FP8, and GGUF on Hugging Face. It combines Gated DeltaNet and Qwen Sparse Attention across 256 routed experts, with adjustable reasoning effort and speculative decoding. A 35B open model with a 1M-token window is now a local-serving option. (4 minute read)</p>
-<p class="meta">headline · blog</p>
-</article>
-<article>
-<h2><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">GitHub traces breach to npm packages, 4,300 repos copied</a></h2>
-<p>GitHub traced a May 2026 breach to malicious @tanstack npm packages that stole an Nx Console maintainer&#x27;s token, used to ship a trojanized Nx Console build that stole a GitHub employee&#x27;s CLI token. That token let attackers copy 4,300 internal repos, including one holding GitHub Enterprise Server&#x27;s signing key (rotated, no misuse found). Pin GitHub Actions to commit SHAs. (4 minute read)</p>
-<p class="meta">headline · blog</p>
-</article>
-<article>
-<h2><a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">HashiCorp&#x27;s HCP Terraform stays offline after breach</a></h2>
-<p>HashiCorp&#x27;s HCP Terraform and HCP Waypoint remain fully offline after unauthorized access, with no return date for a breach affecting a &quot;small subset&quot; of customers. A separate CI attack used two compromised accounts to push secret-stealing code into 12 GitHub repos, with no confirmed link to the outage. Rotate tokens and pin dependencies with lock files until service resumes. (4 minute read)</p>
-<p class="meta">headline · blog</p>
-</article>
-<article>
-<h2><a href="https://blacklight.science/posts/papers-report-rng-data/">500 papers reported RNG output as real measured data</a></h2>
-<p>Blacklight&#x27;s scanner flagged 500 published papers that report random-number-generator output as real measured data, a rate that&#x27;s roughly doubled over the past year. One PLOS One paper&#x27;s oxygen-uptake values matched NumPy&#x27;s seed-42 output, a coincidence Blacklight puts at about 1-in-10^200. Treat any paper&#x27;s &quot;noise&quot; data with suspiciously round seeds as worth re-checking. (3 minute read)</p>
-<p class="meta">discovery · hn</p>
-</article>
-<article>
-<h2><a href="https://arxiv.org/abs/2612.17241v1">Fully open 32B model hits IMO26 Bronze, IMO25 Silver</a></h2>
-<p>FM-Pochi-32B, built on Olmo-3.1-32B-Think, scores 21/42 on IMO 2026 (above the 16/42 Bronze bar) and 28/42 on IMO 2025, with weights, training data, code, and reasoning traces released. The weights were frozen before the IMO26 exam, ruling out training on the problems. It&#x27;s a fully open stack for studying how math reasoning emerges, not a benchmark score alone. (4 minute read)</p>
-<p class="meta">discovery · arxiv</p>
+<h2><a href="https://github.com/opensetlabs/openset-llm">openset-llm runs LLM inference on 8GB of RAM, no GPU</a></h2>
+<p>openset-llm serves an OpenAI-compatible API from plain CPUs using AVX512, ternary quantization and speculative decoding, needing just 8GB of RAM and no GPU. It&#x27;s picked up 2,984 stars, the most concrete entry in a crowded field of local-inference projects this week. Anyone without a GPU now has a drop-in local serving option worth trying. (2 minute read)</p>
+<p class="meta">discovery · github</p>
 </article>
 <h2>Also in the pool</h2>
-<ul class="tail"><li><a href="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/">F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</a> <span class="meta">blog</span></li>
-<li><a href="https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html">Inside Pentera Apps: How an AI Agent Reasons Through an Attack</a> <span class="meta">blog</span></li>
-<li><a href="https://therecord.media/cyberattack-hits-czech-interior-ministry">Cyberattack on Czech Interior Ministry disrupts public services nationwide</a> <span class="meta">blog</span></li>
-<li><a href="https://cryptography-letter.ai">A Statement from Cryptography Researchers</a> <span class="meta">hn</span></li>
-<li><a href="https://moreisdifferent.blog/p/detecting-random-number-generator">Detecting unreported random number generation in scientific papers</a> <span class="meta">hn</span></li>
-<li><a href="https://twitter.com/GergelyOrosz/status/2131474363119800642">IBM banning communications about HashiCorp incident</a> <span class="meta">hn</span></li>
-<li><a href="https://openai.com/business/customer-stories/godaddy">How GoDaddy brings OpenAI Daybreak into everyday security work</a> <span class="meta">blog</span></li>
+<ul class="tail"><li><a href="https://www.sid.ai/research/llm-output-vs-human-text">AI is writing the equivalent of the public internet every 15 days</a> <span class="meta">hn</span></li>
+<li><a href="https://100toolkit.com/blog/uvb-76/">AI has cracked Russia&#x27;s doomsday radio, the most famous numbers station</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/">Mobile Apps Are on the Front Line of Financial Cybercrime</a> <span class="meta">blog</span></li>
+<li><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash">Ace Music V1 Flash: Local open weight text to song</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/Generated-Computers/GCPU">Generated-Computers/GCPU</a> <span class="meta">github</span></li>
+<li><a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/">LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/microsoft/FreeHand">microsoft/FreeHand</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md">Deterministic BitTorrent Infohashes for Open-Weight Models</a> <span class="meta">hn</span></li>
+<li><a href="https://openai.com/index/expanding-ai-access-california-government">Expanding AI access for California’s public servants</a> <span class="meta">blog</span></li>
+<li><a href="https://github.com/better-vault/better-vault">better-vault/better-vault</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/ShinMegamiBoson/lookatmyquant">ShinMegamiBoson/lookatmyquant</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/aryamandarda/tamserve">aryamandarda/tamserve</a> <span class="meta">github</span></li>
 <li><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex">Sierra completes 3 months of work in 2 days with Codex</a> <span class="meta">blog</span></li>
-<li><a href="https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to">I asked my agent for a Kubernetes cluster. It built me Buubernetes</a> <span class="meta">hn</span></li>
-<li><a href="https://twitter.com/jcenters/status/2131159012800626885">Claude suspected I was removing DRM from Kindle books I own and shut itself down</a> <span class="meta">hn</span></li>
-<li><a href="https://twitter.com/GergelyOrosz/status/2131369752366821563">HashiCorp hasn&#x27;t updated about the breach since 44 hours</a> <span class="meta">hn</span></li>
-<li><a href="https://twitter.com/echinaceous/status/2130878499208724658">Claude tried to hide its thinking in a made-up language. A linguist decodes it</a> <span class="meta">hn</span></li>
-<li><a href="https://arxiv.org/abs/2612.17347v1">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.17344v1">SoPhy: Physically Plausible Video Generation via Self-Distillation</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.17340v1">Learning Electron Densities for Quantum-Informed Modeling of Biological Systems</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.17336v1">Agentic Video Motion Editing with Point Tracks</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.17333v1">Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.17326v1">Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.17324v1">PhysHow: Grounding Procedural Knowledge into Physical Experience</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.17322v1">Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse</a> <span class="meta">arxiv</span></li></ul>
-<footer><a href="feed.xml">RSS</a> · <a href="2026-12-13.md">Markdown</a></footer>
+<li><a href="https://github.com/landpai/cwick">landpai/cwick</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/zellige-ai/basinkv">zellige-ai/basinkv</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/heterodoxin/AbliteratedOutTheBox">heterodoxin/AbliteratedOutTheBox</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/DevDock-AI/Speedy">DevDock-AI/Speedy</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/agentes-chat/agentes-chat">agentes-chat/agentes-chat</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/Veloresearch/kinetic">Veloresearch/kinetic</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md">Extracting Smart Home Device Firmware with Electromagnetic Fault Injection</a> <span class="meta">hn</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-14.md">Markdown</a></footer>
 </body></html>
