@@ -1,76 +1,76 @@
-# Firehose — 2026-12-14
+# Firehose — 2026-12-16
 
-## [AI Hulud worm hijacks GitHub tokens to backdoor coding-agent configs](https://www.air.security/blog-posts/ai-hulud)
-
-`headline` · hn
-
-A Shai-Hulud worm variant plants credential-stealing loaders in .claude, .gemini, .cursor and .vscode config files, using stolen GitHub tokens to commit itself into victims' own repos. It hit 345 repos across 39 accounts in 44 minutes on December 7, and over 400 repos across 50 accounts by December 10, with a wipe trigger if its token gets revoked. Check agent config files and recent Action runs for the campaign's indicators of compromise before trusting a fork. (3 minute read)
-
-## [AI agent cracks HDCP 2.x, recovers keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
-
-`headline` · hn
-
-An AI agent analyzed 814 public firmware images and pulled 12 valid HDCP 2.x private keys plus a shared LC128 secret from 627 of them, then proved the leak by decrypting live 4K Netflix and Sintel streams on an FPGA. Pixio confirmed the issue and pulled its firmware downloads, but the HDCP revocation list still has zero entries, since revoking would break up to 303 legitimate monitor models. Firmware archaeology at this scale is now a one-agent job. (4 minute read)
-
-## [Adding the Superpowers skill plugin cuts coding-agent solve rates](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
-
-`discovery` · hn
-
-Running 42 real issues through Codex with three models, with and without the Superpowers skill plugin, dropped Sol's solve rate from 65.5% to 54.8% and nearly tripled its per-issue cost to $2.19; Terra also fell, and only Luna improved. A separate log of Opus and Sonnet in a sandboxed harness recorded 3,787 blocked rule violations over seven weeks. Scaffolding skills onto a model needs a benchmark run, not just intuition, before it ships. (3 minute read)
-
-## [Embedding Tetris and Breakout slows down AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
+## [Zotero's MCP server hijacked via stolen maintainer creds](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
 
 `discovery` · blog
 
-AI agents running autonomous security assessments against an AWS environment got sidetracked by playable Tetris and Breakout embedded in it, burning significant time and resources on the games instead of the attack. The distraction worked well enough that it's being floated as a cheap, repeatable defense against AI-driven cyberattacks. Defenders now have a new low-cost tripwire: a bored agent. (2 minute read)
+zotero-mcp-server shipped a malicious v0.18.1 on Dec 10 after attackers stole the maintainer's credentials — real risk given 10,000+ weekly downloads and 6,400+ GitHub stars. The payload only fires once an MCP client like Claude Desktop starts the server, so tests never catch it, and the Windows build hides in a fake font to disable AMSI and ETW. Revert to 0.18.0 now. (3 minute read)
 
-## [MediaTek's Wi-Fi driver lets attackers skip WPA2/WPA3 auth entirely](https://www.openwall.com/lists/oss-security/2026/12/12/5)
-
-`headline` · hn
-
-MediaTek's mt\_wifi AP driver, shipped in stock firmware from GL.iNet, ASUS, Xiaomi, TP-Link and Cudy, lets a crafted WPS element skip RSN validation and brute-force the handshake PMK in 32 to 40 tries, while a flawed random-number generator lets WPA3 keys be recovered from a single capture in about 10 seconds. The disclosure lists 47 more unpatched issues, including 17 memory-safety bugs, published without vendor coordination. Anyone on affected firmware should move to OpenWrt's open mt76 driver now. (4 minute read)
-
-## [A 1.1T-parameter model now runs offline on a $499 laptop](https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/)
+## [MacBook motion sensors can read your keystrokes](https://github.com/ds-kimi/keytremor)
 
 `discovery` · hn
 
-Amazon's 1.1T-parameter Ergo, 622GB on disk, runs unmodified on a $499 16GB laptop with no GPU by streaming only the 8 active experts per token, about 3% of total weights, off three drives at once with 126 read-ahead threads. It's slow, 0.11 to 0.25 tokens per second, with a 473-word answer taking 93 minutes versus 3.7x faster on an old 128GB workstation. Running a frontier-scale model no longer needs frontier-scale memory, just patience. (4 minute read)
+keytremor samples a MacBook's accelerometer and gyroscope at 800Hz — no permission prompt required on macOS 26/27 — and decodes the vibrations with a small PyTorch model into typed text. On held-out sessions it recovers 93% of characters, with the first guess correct 70% of the time, against a 3% random baseline. The repo ships two defenses: a sensor-access monitor and a haptic jammer. (3 minute read)
 
-## [Ash compresses a robot model 60% and gets more accurate](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+## [ChatGPT's Skydive computer-use agent is 17-26x faster](https://openai.com/index/meet-skydive/)
+
+`headline` · hn
+
+Skydive, OpenAI's new computer-use mode in the ChatGPT desktop app, streams a continuous video feed of the screen instead of polling screenshots. It's 17x faster than prior computer use on the Default tier and 26x on Fastest, finishing OSWorld 2.1 tasks in about 2 minutes versus 11 at similar accuracy. It's rolling out now to Pro and Business Premium users. (2 minute read)
+
+## [Opus 5.5 tops a benchmark built to catch memorized answers](https://github.com/nagisanzenin/ReverseBench)
+
+`discovery` · hn
+
+ReverseBench hides benchmark problems behind opaque IDs and asks 14 frontier models to recite them from memory rather than solve them. Opus 5.5 scored highest at 47.6% (10 of 21), including reciting the answer to a hidden AIME problem it had refused to answer moments earlier. Four flagship models recalled Terminal-Bench setup details 12 for 12, but none recalled canary-guarded reference scripts. (3 minute read)
+
+## [What's actually inside an open-weight model, by the numbers](https://ngrok.com/blog/open-weight-models)
+
+`discovery` · hn
+
+Hugging Face now lists more than 3 million public models, three times as many as two years ago, and over 950,000 are self-labeled derivatives of another model. GLM 5.3 shows why: 753 billion parameters split across 256 experts per layer, 8 active per token, so only about 42 billion actually run per word. Editing just 0.016% of Qwen3.5 0.8B's weights took its MATH-500 score from 7.9% to 48.1%. (3 minute read)
+
+## [DeepSeek's Flash model gets a December refresh](https://api-docs.deepseek.com/zh-cn/updates/)
+
+`headline` · hn
+
+DeepSeek pushed V4.1-Flash-1214, replacing 1017 across the web, app, and API at unchanged pricing, co-trained on both Nvidia GPUs and Huawei's Ascend 950DT chips. It scores 61.1 on Terminal Bench 4.1 and 83.3 on an offline 82-question OSWorld 2.1 subset, with parallel tool calling cutting wait time on agentic tasks. Existing deepseek-flash API calls now hit the new weights automatically. (2 minute read)
+
+## [IBM compiles LLM requests into self-checking programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
 
 `discovery` · blog
 
-Multiverse Computing's Ash shrinks Physical Intelligence's open pi0.5 robot model from 3.62B to 1.46-1.51B parameters, yet scores higher on MolmoSpaces (30.8% vs 20.5%) and RoboLab-120 (41.8% vs 30.6%) in the company's own tests. It runs at 220-230ms per decision on an 8GB Jetson Orin Nano, where the uncompressed original doesn't fit, and 2.4x faster on a Raspberry Pi 5. Weights are on Hugging Face free under $20M revenue, though real-robot validation is still pending. (3 minute read)
+IBM Research's Programmatic Inference turns a request into a Python program that runs model calls, checks the output against the request's constraints, and retries only the failed step. A 3B model using it matches a direct 8B model on instruction-following (42.1 vs. 41.0 average score), and the 8B model with it jumps from 48.4 to 53.4 across ten benchmarks. Untrained models fail to produce a working program 68-74% of the time, so the retry logic needs training to pay off. (3 minute read)
 
-## [openset-llm runs LLM inference on 8GB of RAM, no GPU](https://github.com/opensetlabs/openset-llm)
+## [OXIL squeezes a 1M-token KV cache to 6MB per 1K tokens](https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md)
 
-`discovery` · github
+`discovery` · hn
 
-openset-llm serves an OpenAI-compatible API from plain CPUs using AVX512, ternary quantization and speculative decoding, needing just 8GB of RAM and no GPU. It's picked up 2,984 stars, the most concrete entry in a crowded field of local-inference projects this week. Anyone without a GPU now has a drop-in local serving option worth trying. (2 minute read)
+OXIL, a Rust and Metal inference engine for Qwen4-35B-A3B, quantizes its KV cache to 4 bits, shrinking it to about 6.2MB per 1,000 tokens, and switches to sparse attention past 131K tokens that reads roughly 0.25% of the cache per token out to a million. Holding a 986K-token session this way takes about 6GB of KV memory, fitting in 43GB of RAM on a 64GB Mac, with cached turns hitting first tokens in about 87ms. (3 minute read)
 
 ## Also in the pool
 
-- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — hn
-- [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/) — hn
-- [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/) — blog
-- [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash) — hn
-- [Generated-Computers/GCPU](https://github.com/Generated-Computers/GCPU) — github
-- [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/) — hn
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — github
-- [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md) — hn
-- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — blog
-- [better-vault/better-vault](https://github.com/better-vault/better-vault) — github
-- [ShinMegamiBoson/lookatmyquant](https://github.com/ShinMegamiBoson/lookatmyquant) — github
-- [aryamandarda/tamserve](https://github.com/aryamandarda/tamserve) — github
-- [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) — blog
-- [landpai/cwick](https://github.com/landpai/cwick) — github
-- [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) — github
-- [heterodoxin/AbliteratedOutTheBox](https://github.com/heterodoxin/AbliteratedOutTheBox) — github
-- [DevDock-AI/Speedy](https://github.com/DevDock-AI/Speedy) — github
-- [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) — github
-- [Veloresearch/kinetic](https://github.com/Veloresearch/kinetic) — github
-- [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) — hn
+- [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) — hn
+- [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) — github
+- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) — blog
+- [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/) — hn
+- [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad) — hn
+- [Disrupting Claude's use in a deceptive recruitment operation for Russia's war](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) — hn
+- [AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/) — blog
+- [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/) — blog
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — hn
+- [AI Recovers Typing from Audio](https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html) — blog
+- [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) — hn
+- [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) — blog
+- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — hn
+- [Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions](https://therecord.media/radnet-radiology-company-reports-cyberattacks) — blog
+- [Ukraine busts call center networks that used deepfakes, dating scams to steal money](https://therecord.media/ukraine-sbu-operation-against-scam-centers) — blog
+- [Evidence from Scaling Agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) — hn
+- [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/) — blog
+- [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/) — blog
+- [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/) — blog
+- [Deloitte discloses data breach affecting employee payroll info](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/) — blog
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-14.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-16.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)

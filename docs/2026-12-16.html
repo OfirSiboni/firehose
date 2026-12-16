@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-16</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-16</h1>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html">Zotero&#x27;s MCP server hijacked via stolen maintainer creds</a></h2>
+<p>zotero-mcp-server shipped a malicious v0.18.1 on Dec 10 after attackers stole the maintainer&#x27;s credentials — real risk given 10,000+ weekly downloads and 6,400+ GitHub stars. The payload only fires once an MCP client like Claude Desktop starts the server, so tests never catch it, and the Windows build hides in a fake font to disable AMSI and ETW. Revert to 0.18.0 now. (3 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://github.com/ds-kimi/keytremor">MacBook motion sensors can read your keystrokes</a></h2>
+<p>keytremor samples a MacBook&#x27;s accelerometer and gyroscope at 800Hz — no permission prompt required on macOS 26/27 — and decodes the vibrations with a small PyTorch model into typed text. On held-out sessions it recovers 93% of characters, with the first guess correct 70% of the time, against a 3% random baseline. The repo ships two defenses: a sensor-access monitor and a haptic jammer. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://openai.com/index/meet-skydive/">ChatGPT&#x27;s Skydive computer-use agent is 17-26x faster</a></h2>
+<p>Skydive, OpenAI&#x27;s new computer-use mode in the ChatGPT desktop app, streams a continuous video feed of the screen instead of polling screenshots. It&#x27;s 17x faster than prior computer use on the Default tier and 26x on Fastest, finishing OSWorld 2.1 tasks in about 2 minutes versus 11 at similar accuracy. It&#x27;s rolling out now to Pro and Business Premium users. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/nagisanzenin/ReverseBench">Opus 5.5 tops a benchmark built to catch memorized answers</a></h2>
+<p>ReverseBench hides benchmark problems behind opaque IDs and asks 14 frontier models to recite them from memory rather than solve them. Opus 5.5 scored highest at 47.6% (10 of 21), including reciting the answer to a hidden AIME problem it had refused to answer moments earlier. Four flagship models recalled Terminal-Bench setup details 12 for 12, but none recalled canary-guarded reference scripts. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://ngrok.com/blog/open-weight-models">What&#x27;s actually inside an open-weight model, by the numbers</a></h2>
+<p>Hugging Face now lists more than 3 million public models, three times as many as two years ago, and over 950,000 are self-labeled derivatives of another model. GLM 5.3 shows why: 753 billion parameters split across 256 experts per layer, 8 active per token, so only about 42 billion actually run per word. Editing just 0.016% of Qwen3.5 0.8B&#x27;s weights took its MATH-500 score from 7.9% to 48.1%. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek&#x27;s Flash model gets a December refresh</a></h2>
+<p>DeepSeek pushed V4.1-Flash-1214, replacing 1017 across the web, app, and API at unchanged pricing, co-trained on both Nvidia GPUs and Huawei&#x27;s Ascend 950DT chips. It scores 61.1 on Terminal Bench 4.1 and 83.3 on an offline 82-question OSWorld 2.1 subset, with parallel tool calling cutting wait time on agentic tasks. Existing deepseek-flash API calls now hit the new weights automatically. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://huggingface.co/blog/ibm-research/programmatic-inference">IBM compiles LLM requests into self-checking programs</a></h2>
+<p>IBM Research&#x27;s Programmatic Inference turns a request into a Python program that runs model calls, checks the output against the request&#x27;s constraints, and retries only the failed step. A 3B model using it matches a direct 8B model on instruction-following (42.1 vs. 41.0 average score), and the 8B model with it jumps from 48.4 to 53.4 across ten benchmarks. Untrained models fail to produce a working program 68-74% of the time, so the retry logic needs training to pay off. (3 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md">OXIL squeezes a 1M-token KV cache to 6MB per 1K tokens</a></h2>
+<p>OXIL, a Rust and Metal inference engine for Qwen4-35B-A3B, quantizes its KV cache to 4 bits, shrinking it to about 6.2MB per 1,000 tokens, and switches to sparse attention past 131K tokens that reads roughly 0.25% of the cache per token out to a million. Holding a 986K-token session this way takes about 6GB of KV memory, fitting in 43GB of RAM on a 64GB Mac, with cached turns hitting first tokens in about 87ms. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://github.com/google-antigravity/antigravity-cli/issues/1641">Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/Minglink/dsh-jailbreak-workflow">Minglink/dsh-jailbreak-workflow</a> <span class="meta">github</span></li>
+<li><a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</a> <span class="meta">blog</span></li>
+<li><a href="https://www.lighthousereports.com/investigation/hidden-exploits/">US cybersecurity firm Kryptos Logic provided code which powered Predator spyware</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/gradiated/grad">Show HN: Grad – open-source post-training stack for developers</a> <span class="meta">hn</span></li>
+<li><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Disrupting Claude&#x27;s use in a deceptive recruitment operation for Russia&#x27;s war</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/">Akira ransomware disrupted in global takedown of 300 servers, domains</a> <span class="meta">blog</span></li>
+<li><a href="https://github.com/lostfnm/hotd0g">Researcher releases iOS zero-day after no response from Apple</a> <span class="meta">hn</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html">AI Recovers Typing from Audio</a> <span class="meta">blog</span></li>
+<li><a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/">Unauthorized access to the information system of France&#x27;s Ministry of Finance</a> <span class="meta">hn</span></li>
+<li><a href="https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html">⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</a> <span class="meta">blog</span></li>
+<li><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI attack tools are making margin calls on tech debt</a> <span class="meta">hn</span></li>
+<li><a href="https://therecord.media/radnet-radiology-company-reports-cyberattacks">Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/ukraine-sbu-operation-against-scam-centers">Ukraine busts call center networks that used deepfakes, dating scams to steal money</a> <span class="meta">blog</span></li>
+<li><a href="https://www.anthropic.com/institute/scaling-agents">Evidence from Scaling Agents at Anthropic</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/">Barnes &amp; Noble discloses data breach exposing customer info</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/">Hackers poison Popup Maker plugin feed to backdoor WordPress websites</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/">Official Windows Mailbird installer compromised to push malware</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/">Deloitte discloses data breach affecting employee payroll info</a> <span class="meta">blog</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-16.md">Markdown</a></footer>
+</body></html>
