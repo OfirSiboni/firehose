@@ -1,76 +1,76 @@
-# Firehose — 2026-12-16
+# Firehose — 2026-12-17
 
-## [Zotero's MCP server hijacked via stolen maintainer creds](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
-
-`discovery` · blog
-
-zotero-mcp-server shipped a malicious v0.18.1 on Dec 10 after attackers stole the maintainer's credentials — real risk given 10,000+ weekly downloads and 6,400+ GitHub stars. The payload only fires once an MCP client like Claude Desktop starts the server, so tests never catch it, and the Windows build hides in a fake font to disable AMSI and ETW. Revert to 0.18.0 now. (3 minute read)
-
-## [MacBook motion sensors can read your keystrokes](https://github.com/ds-kimi/keytremor)
-
-`discovery` · hn
-
-keytremor samples a MacBook's accelerometer and gyroscope at 800Hz — no permission prompt required on macOS 26/27 — and decodes the vibrations with a small PyTorch model into typed text. On held-out sessions it recovers 93% of characters, with the first guess correct 70% of the time, against a 3% random baseline. The repo ships two defenses: a sensor-access monitor and a haptic jammer. (3 minute read)
-
-## [ChatGPT's Skydive computer-use agent is 17-26x faster](https://openai.com/index/meet-skydive/)
+## [Gemini Titanium hits 92% on SEC-bench Pro, finds 140 unknown Chrome bugs](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 
 `headline` · hn
 
-Skydive, OpenAI's new computer-use mode in the ChatGPT desktop app, streams a continuous video feed of the screen instead of polling screenshots. It's 17x faster than prior computer use on the Default tier and 26x on Fastest, finishing OSWorld 2.1 tasks in about 2 minutes versus 11 at similar accuracy. It's rolling out now to Pro and Business Premium users. (2 minute read)
+Gemini Titanium scores 92.2% pass@1 on SEC-bench Pro and found 5x more verified Chrome vulnerabilities than rival models, including 140 previously unknown bugs. Mandiant rebuilt 99.05% of a stripped binary byte-for-byte versus under 1% with Google's prior cyber model. Vetted partners can now run pentesting, patching, and red-teaming workflows that found 100+ zero-days in 48 hours of outside testing. (3 minute read)
 
-## [Opus 5.5 tops a benchmark built to catch memorized answers](https://github.com/nagisanzenin/ReverseBench)
-
-`discovery` · hn
-
-ReverseBench hides benchmark problems behind opaque IDs and asks 14 frontier models to recite them from memory rather than solve them. Opus 5.5 scored highest at 47.6% (10 of 21), including reciting the answer to a hidden AIME problem it had refused to answer moments earlier. Four flagship models recalled Terminal-Bench setup details 12 for 12, but none recalled canary-guarded reference scripts. (3 minute read)
-
-## [What's actually inside an open-weight model, by the numbers](https://ngrok.com/blog/open-weight-models)
+## [Anthropic's agents scaled 500x since 2025, oversight now the bottleneck](https://www.anthropic.com/institute/scaling-agents)
 
 `discovery` · hn
 
-Hugging Face now lists more than 3 million public models, three times as many as two years ago, and over 950,000 are self-labeled derivatives of another model. GLM 5.3 shows why: 753 billion parameters split across 256 experts per layer, 8 active per token, so only about 42 billion actually run per word. Editing just 0.016% of Qwen3.5 0.8B's weights took its MATH-500 score from 7.9% to 48.1%. (3 minute read)
+Anthropic's internal agent platform ran about 43,000 concurrent agents by October, up from 30,000 in August, versus a 5,300-person headcount. A 100-agent team hits 50% of a task's final score about 4x faster than a 10-agent team, per a fitted scaling factor (0.38-0.91 across 14 tests). Reviewing that output is now the bottleneck: a third of October's agent tokens went to agents checking each other's work. (3 minute read)
 
-## [DeepSeek's Flash model gets a December refresh](https://api-docs.deepseek.com/zh-cn/updates/)
+## [Claude's CRM use exposed a Russia-recruitment fraud ring](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+
+`discovery` · hn
+
+A Moscow front company used Claude as the back-office CRM for a fraud operation recruiting people abroad for work in Russia, moving about 190 people into its pipeline in September and getting 15 to Russia. Claude refused requests to fake a bank statement, a tourist voucher, and guarantee letters, while automated detection flagged one account and traced it to 12 more. Anthropic published IOCs and a YARA rule so other platforms can catch the same operation. (3 minute read)
+
+## [Frontier AI's full CT reports have 81-93% major error rates](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+
+`discovery` · hn
+
+A blinded 356-scan benchmark found frontier models' full CT reports contain at least one major clinically actionable error 81% to 93% of the time, far worse than their near-perfect scores on narrow yes/no checklists. Only 13 of 70 reports from the best model were error-free, and raising reasoning effort from low to high barely moved the number. Checklist and AUC scores, the field's usual yardstick, are hiding how often full reports go wrong. (3 minute read)
+
+## [FBI, White House respond as ARTEX clones breach 81 US gov't servers](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 `headline` · hn
 
-DeepSeek pushed V4.1-Flash-1214, replacing 1017 across the web, app, and API at unchanged pricing, co-trained on both Nvidia GPUs and Huawei's Ascend 950DT chips. It scores 61.1 on Terminal Bench 4.1 and 83.3 on an offline 82-question OSWorld 2.1 subset, with parallel tool calling cutting wait time on agentic tasks. Existing deepseek-flash API calls now hit the new weights automatically. (2 minute read)
+A Chinese-speaking actor used an ARTEX-style AI pentest agent to plant web shells on 81 US government servers in under 13 hours, exploiting a CVE Microsoft had patched a day earlier. Censys found about 1.5 million internet-facing Microsoft servers still vulnerable, and the White House issued NSPM-19 on December 11 ordering agencies to cut unnecessary internet exposure. Hunt Intelligence is now tracking roughly 12,000 IPs running active ARTEX-style platforms. (3 minute read)
 
-## [IBM compiles LLM requests into self-checking programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
+## [Canary-tokened prompts catch 3+ AI providers mishandling user data](https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html)
 
 `discovery` · blog
 
-IBM Research's Programmatic Inference turns a request into a Python program that runs model calls, checks the output against the request's constraints, and retries only the failed step. A 3B model using it matches a direct 8B model on instruction-following (42.1 vs. 41.0 average score), and the 8B model with it jumps from 48.4 to 53.4 across ten benchmarks. Untrained models fail to produce a working program 68-74% of the time, so the retry logic needs training to pay off. (3 minute read)
+Researchers seeded about 2 million prompts with unique trackable URLs and AWS canary credentials across major AI services from July to November, then tracked what came back. The canaries were later accessed, implying compromise at three or more providers, and resellers on an AI inference marketplace could read and keep customer prompts through ordinary logging, no exploit needed. Some US-provider traffic was also routed to Chinese organizations months after the original request. (3 minute read)
 
-## [OXIL squeezes a 1M-token KV cache to 6MB per 1K tokens](https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md)
+## [ilogs compresses logs 26x faster than paq8px, on one GPU](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
 
 `discovery` · hn
 
-OXIL, a Rust and Metal inference engine for Qwen4-35B-A3B, quantizes its KV cache to 4 bits, shrinking it to about 6.2MB per 1,000 tokens, and switches to sparse attention past 131K tokens that reads roughly 0.25% of the cache per token out to a million. Holding a 986K-token session this way takes about 6GB of KV memory, fitting in 43GB of RAM on a 64GB Mac, with cached turns hitting first tokens in about 87ms. (3 minute read)
+ilogs pairs a 13-layer, 0.6B model with arithmetic coding, hitting a 12.6x compression ratio at 26x the speed and 1.4x the ratio of paq8px -8. At a 10x ratio it's 138x faster than the previous fastest method to reach that number; only a 35B model needing weeks per GB compresses better. Code and weights are on GitHub and Hugging Face, so neural compression now runs in minutes per GB instead of days. (3 minute read)
+
+## [AMDA runs CUDA binaries on AMD GPUs, no ROCm install](https://github.com/cleett/amda)
+
+`discovery` · hn
+
+AMDA is a 12.25MB Rust runtime that runs unmodified CUDA binaries on AMD GPUs by shimming libcuda, libcudart, and libnccl directly onto /dev/kfd, replacing ROCm's 10-25GB install. Self-reported benchmarks show up to 9.5x over stock ROCm 10.2 on small 8-GPU AllReduce, though some workloads run slower (0.81x-0.93x). Only MI300X and MI325X hardware is verified live, but teams stuck on ROCm's install size now have a lighter option to test. (3 minute read)
 
 ## Also in the pool
 
-- [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) — hn
 - [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) — github
-- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) — blog
-- [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/) — hn
-- [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad) — hn
-- [Disrupting Claude's use in a deceptive recruitment operation for Russia's war](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) — hn
-- [AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/) — blog
-- [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/) — blog
+- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) — hn
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) — hn
 - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — hn
-- [AI Recovers Typing from Audio](https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html) — blog
-- [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) — hn
-- [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html) — blog
-- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — hn
 - [Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions](https://therecord.media/radnet-radiology-company-reports-cyberattacks) — blog
-- [Ukraine busts call center networks that used deepfakes, dating scams to steal money](https://therecord.media/ukraine-sbu-operation-against-scam-centers) — blog
-- [Evidence from Scaling Agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) — hn
-- [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/) — blog
-- [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/) — blog
-- [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/) — blog
-- [Deloitte discloses data breach affecting employee payroll info](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/) — blog
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) — hn
+- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) — blog
+- [Allstate blames service disruptions on AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/) — blog
+- [Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai) — blog
+- [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/) — blog
+- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) — hn
+- [Can AI models think creatively? Scientists fed them fake universes to find out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/) — hn
+- [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) — hn
+- [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) — hn
+- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) — hn
+- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) — blog
+- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) — blog
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — blog
+- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) — blog
+- [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) — blog
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-16.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-17.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)

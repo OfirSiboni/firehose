@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-17</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-17</h1>
+<article>
+<h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Gemini Titanium hits 92% on SEC-bench Pro, finds 140 unknown Chrome bugs</a></h2>
+<p>Gemini Titanium scores 92.2% pass@1 on SEC-bench Pro and found 5x more verified Chrome vulnerabilities than rival models, including 140 previously unknown bugs. Mandiant rebuilt 99.05% of a stripped binary byte-for-byte versus under 1% with Google&#x27;s prior cyber model. Vetted partners can now run pentesting, patching, and red-teaming workflows that found 100+ zero-days in 48 hours of outside testing. (3 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://www.anthropic.com/institute/scaling-agents">Anthropic&#x27;s agents scaled 500x since 2025, oversight now the bottleneck</a></h2>
+<p>Anthropic&#x27;s internal agent platform ran about 43,000 concurrent agents by October, up from 30,000 in August, versus a 5,300-person headcount. A 100-agent team hits 50% of a task&#x27;s final score about 4x faster than a 10-agent team, per a fitted scaling factor (0.38-0.91 across 14 tests). Reviewing that output is now the bottleneck: a third of October&#x27;s agent tokens went to agents checking each other&#x27;s work. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Claude&#x27;s CRM use exposed a Russia-recruitment fraud ring</a></h2>
+<p>A Moscow front company used Claude as the back-office CRM for a fraud operation recruiting people abroad for work in Russia, moving about 190 people into its pipeline in September and getting 15 to Russia. Claude refused requests to fake a bank statement, a tourist voucher, and guarantee letters, while automated detection flagged one account and traced it to 12 more. Anthropic published IOCs and a YARA rule so other platforms can catch the same operation. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">Frontier AI&#x27;s full CT reports have 81-93% major error rates</a></h2>
+<p>A blinded 356-scan benchmark found frontier models&#x27; full CT reports contain at least one major clinically actionable error 81% to 93% of the time, far worse than their near-perfect scores on narrow yes/no checklists. Only 13 of 70 reports from the best model were error-free, and raising reasoning effort from low to high barely moved the number. Checklist and AUC scores, the field&#x27;s usual yardstick, are hiding how often full reports go wrong. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">FBI, White House respond as ARTEX clones breach 81 US gov&#x27;t servers</a></h2>
+<p>A Chinese-speaking actor used an ARTEX-style AI pentest agent to plant web shells on 81 US government servers in under 13 hours, exploiting a CVE Microsoft had patched a day earlier. Censys found about 1.5 million internet-facing Microsoft servers still vulnerable, and the White House issued NSPM-19 on December 11 ordering agencies to cut unnecessary internet exposure. Hunt Intelligence is now tracking roughly 12,000 IPs running active ARTEX-style platforms. (3 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html">Canary-tokened prompts catch 3+ AI providers mishandling user data</a></h2>
+<p>Researchers seeded about 2 million prompts with unique trackable URLs and AWS canary credentials across major AI services from July to November, then tracked what came back. The canaries were later accessed, implying compromise at three or more providers, and resellers on an AI inference marketplace could read and keep customer prompts through ordinary logging, no exploit needed. Some US-provider traffic was also routed to Chinese organizations months after the original request. (3 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/">ilogs compresses logs 26x faster than paq8px, on one GPU</a></h2>
+<p>ilogs pairs a 13-layer, 0.6B model with arithmetic coding, hitting a 12.6x compression ratio at 26x the speed and 1.4x the ratio of paq8px -8. At a 10x ratio it&#x27;s 138x faster than the previous fastest method to reach that number; only a 35B model needing weeks per GB compresses better. Code and weights are on GitHub and Hugging Face, so neural compression now runs in minutes per GB instead of days. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/cleett/amda">AMDA runs CUDA binaries on AMD GPUs, no ROCm install</a></h2>
+<p>AMDA is a 12.25MB Rust runtime that runs unmodified CUDA binaries on AMD GPUs by shimming libcuda, libcudart, and libnccl directly onto /dev/kfd, replacing ROCm&#x27;s 10-25GB install. Self-reported benchmarks show up to 9.5x over stock ROCm 10.2 on small 8-GPU AllReduce, though some workloads run slower (0.81x-0.93x). Only MI300X and MI325X hardware is verified live, but teams stuck on ROCm&#x27;s install size now have a lighter option to test. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://github.com/Minglink/dsh-jailbreak-workflow">Minglink/dsh-jailbreak-workflow</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/saadkamal/opensky">Opensky – Open-source alternative to OpenAI Skydive</a> <span class="meta">hn</span></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Gemini Decision 2</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/lostfnm/hotd0g">Researcher releases iOS zero-day after no response from Apple</a> <span class="meta">hn</span></li>
+<li><a href="https://therecord.media/radnet-radiology-company-reports-cyberattacks">Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions</a> <span class="meta">blog</span></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Gemini Live 1 and Gemini Live Duplex 1</a> <span class="meta">hn</span></li>
+<li><a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/">Allstate blames service disruptions on AI-driven cyberattacks</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai">Australia grapples with dozens of cyberattacks as PM blames AI</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/">US Justice Department confirms cyberattack amid AI hacking wave</a> <span class="meta">blog</span></li>
+<li><a href="https://www.fast.ai/posts/2026-12-09-problem-finding/">AI undermines decades of research on effective problem solving</a> <span class="meta">hn</span></li>
+<li><a href="https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/">Can AI models think creatively? Scientists fed them fake universes to find out</a> <span class="meta">hn</span></li>
+<li><a href="https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/">AI was cheap until we couldn&#x27;t work without it</a> <span class="meta">hn</span></li>
+<li><a href="https://jo3-l.dev/posts/chonky-sdk/">The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</a> <span class="meta">hn</span></li>
+<li><a href="https://go.dev/blog/llm-era">Go Contributions in the LLM Era</a> <span class="meta">hn</span></li>
+<li><a href="https://openai.com/index/enterprise-ai-in-2027">AI use is accelerating. So is the gap between companies.</a> <span class="meta">blog</span></li>
+<li><a href="https://openai.com/business/customer-stories/meesho-code-review-codex">How Meesho lets AI clear low-risk pull requests</a> <span class="meta">blog</span></li>
+<li><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</a> <span class="meta">blog</span></li>
+<li><a href="https://huggingface.co/blog/ibm-research/rad-tfm">Building Robust and Domain-Adapted Tabular Foundation Models</a> <span class="meta">blog</span></li>
+<li><a href="https://huggingface.co/blog/phonon-small">Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</a> <span class="meta">blog</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-17.md">Markdown</a></footer>
+</body></html>

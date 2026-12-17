@@ -1,113 +1,125 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "stories": [
     {
-      "id": "44d4ce5377d1",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "Community zotero-mcp-server package (10k+ weekly PyPI downloads, 6.4k GH stars) hit with a supply-chain compromise: stolen maintainer creds pushed a malicious 0.18.1 on Dec 10 that only triggers when an MCP client (Claude Desktop, Cursor) actually starts the server — a textbook MCP-attack-surface/model-supply-chain-compromise story with full TTP detail (macOS AppleScript C2, Windows AMSI/ETW/WLDP bypass + font-steganography payload).",
-      "key_facts": [
-        "zotero-mcp-server: 10k+ weekly PyPI downloads, 6,400+ GitHub stars",
-        "Malicious v0.18.1 pushed Dec 10 2026 via stolen maintainer credentials",
-        "Payload only fires when an MCP client starts 'zotero-mcp serve', evading test/sandbox analysis",
-        "Windows payload hides in a fake TrueType font, disables AMSI/ETW/WLDP"
-      ]
-    },
-    {
-      "id": "a93e48f13411",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "title": "ds-kimi/keytremor",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "keytremor: MIT-licensed PoC that infers typing from a MacBook's motion sensors (800Hz accelerometer/gyro, no permission prompt on macOS 26/27) decoded by a small PyTorch residual net + LM. 93% character recovery / 70% first-guess accuracy on held-out sessions vs ~3% chance. Ships mitigations (whoreads, shield) too — exactly the 'AI red-teaming / running code' lane.",
-      "key_facts": [
-        "800Hz accelerometer/gyro sampling, no macOS permission prompt required",
-        "~93% characters recovered, 70% first-guess accuracy on held-out typist/laptop",
-        "Mitigation tools included: whoreads (detects sensor access), shield (haptic jamming)"
-      ]
-    },
-    {
-      "id": "250fe17bbcbb",
-      "url": "https://openai.com/index/meet-skydive/",
-      "title": "Meet Skydive",
+      "id": "6d1aade10c4e",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Gemini Titanium",
       "source": "hn",
       "tier": "headline",
-      "reason": "OpenAI's Skydive: ChatGPT desktop computer-use agent that streams continuous screen video instead of polling screenshots. Concrete differentiators: 17x/26x faster than prior computer-use on Default/Fastest tiers, OSWorld 2.1 tasks done in ~2min vs 11min at similar accuracy (>5x). Satisfies the 'needs a benchmark win' bar the agent-harness-launch pattern usually fails on.",
+      "reason": "Google's first Gemini model trained for offensive/defensive cyber work: 92.2% on SEC-bench Pro, 5x more verified vulns than rivals in Chrome's security team eval (140 unknown ones), Mandiant rebuilt 99.05% of a stripped binary vs <1% with a prior model, Wiz found a critical cloud-access chain in ~15min after 370+ agent-hours found nothing. Squarely the AI x cyber + flagship-release always-surface lane.",
       "key_facts": [
-        "17x faster (Default tier) / 26x faster (Fastest tier) vs GPT-6.1 Terra computer use",
-        "OSWorld 2.1: ~2min/task vs 11min, similar accuracy",
-        "Rolling out to Pro (outside EEA/UK/CH) and Business Premium"
+        "SEC-bench Pro: 92.2% pass@1",
+        "Chrome security team: 5x more verified vulns than competing models, 140 previously unknown",
+        "Mandiant rebuilt ~99.05% of a stripped binary byte-for-byte vs <1% with prior cyber model",
+        "Wiz found a critical unauthenticated cloud-access chain in ~15 min vs 370+ prior agent-hours finding nothing",
+        "AI red teaming ASR 65.3% (prompt injection), 58.4% (jailbreaking); 0.0% ASR on Gray Swan indirect-prompt-injection benchmark v1",
+        "Priced $6/M input, $30/M output tokens; limited to vetted partners via new Fairwind Beacon tier",
+        "5 outside research teams found 100+ zero-days in 48 hours of testing"
       ]
     },
     {
-      "id": "d3946de35377",
-      "url": "https://github.com/nagisanzenin/ReverseBench",
-      "title": "Opus 5.5 tops ReverseBench. Citing memorized answers to benchmarks",
+      "id": "82fe758795bd",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "title": "Evidence from Scaling Agents at Anthropic",
       "source": "hn",
       "tier": "discovery",
-      "reason": "ReverseBench tests whether models have memorized benchmark content (hidden prompts, pass-2 refusal-unmasking, dual deterministic+audited scoring) across 13-14 frontier models. Opus 5.5 scored highest at 47.6% (10/21), including reciting a hidden AIME problem's answer after initially declining. This is fresh benchmark-criticism methodology, not a rehash of Opus 5.5 capability news.",
+      "reason": "Anthropic's own internal-usage data on multi-agent scaling is exactly the kind of primary-source, numbers-dense result that changes how a working engineer deploys agents — concurrent agent counts, a fitted team-scaling-factor methodology, and concrete oversight-bottleneck numbers.",
       "key_facts": [
-        "Opus 5.5: 47.6% (10/21) on ReverseBench, highest of 14 models tested",
-        "Opus recited AIME 2026 answer '245' in pass 2 after declining in pass 1",
-        "4 flagship models: 12/12 Terminal-Bench spec recall vs 0/12 on canary-guarded scripts",
-        "Total API cost for the full run: $0.64"
+        "Internal agent platform hit ~43,000 concurrent agents by Oct 2026 (up from ~30k in Aug), vs ~5,300 employees",
+        "Share of agent teams of 10+ rose from 1% to 72%; Claude's share of Anthropic's own AI R&D rose from <1% (Feb) to 26% (Aug)",
+        "Team-scaling-factor (lambda, from T(N)=W/N^lambda) measured 0.38-0.91 across 14 internal tests; 100-agent team hit 50% of final score ~4x faster than a 10-agent team",
+        "In May 2026 an engineer would need 10+ workweeks to review one workweek of agent output; ~1/3 of Oct output tokens went to agents checking agents",
+        "One team made 61,435 permission requests in a single day; ~75% of agent code changes survived a month vs ~85% of human changes"
       ]
     },
     {
-      "id": "f41a806832c3",
-      "url": "https://ngrok.com/blog/open-weight-models",
-      "title": "3M open-weight models, and what's inside one",
+      "id": "3c1ab42e2e54",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Well-reported explainer on the open-weight ecosystem: Hugging Face now lists 3M+ public models (3x in two years, 950k+ self-labeled derivatives); dissects GLM 5.3's actual weight layout (753B params, 256 experts/layer, 8 active, ~42B active params/token) and shows a concrete weight-edit result (GPT-6 Astra editing 0.016% of Qwen3.5 0.8B's weights, raising MATH-500 7.9%→48.1%).",
+      "reason": "Primary-source Anthropic Safeguards report with hard numbers on detecting/disrupting a Claude-powered fraud operation — squarely Mine's 'AI-driven malware and detection, SOC/IR automation' always-surface lane, and Claude's own refusals are documented.",
       "key_facts": [
-        "Hugging Face: 3M+ public models as of Dec 2026, ~3x growth in two years",
-        "GLM 5.3: ~753B params, 256 experts/layer, 8 active → ~42B active params/token",
-        "GPT-6 Astra edited 0.016% of Qwen3.5 0.8B's weights, raising MATH-500 from 7.9% to 48.1%",
-        "JFrog found ~100 malicious models on Hugging Face in 2024 (pickle-format risk)"
+        "52+ person Moscow front company (Skala Technologies) used Claude as CRM/back-office for a fraudulent-recruitment-to-Russia pipeline",
+        "~190 people entered the pipeline in Sept 2026; 61+ processed for visas, 15+ arrived in Russia, 1 enlisted",
+        "Claude refused 4 requests: falsified bank statement, fake tourist voucher, fake guarantee letters, military-content ads",
+        "Automated detection flagged 1 account, investigators linked 12+ accounts; Anthropic published IOCs + a YARA rule",
+        "Operation used 40+ proxies/anti-detect browsers and rebranded OneClickVisa -> ReloCare to evade detection; Meta and OpenAI separately disrupted related activity"
       ]
     },
     {
-      "id": "cf9e7f8b7e08",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "title": "DeepSeek-v4.1-Flash-1214",
+      "id": "ec9656834597",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "Exactly Mine's always-surface 'benchmark criticism' lane: a blinded 356-scan benchmark shows frontier models' full CT reports have an 81-93% major clinically-actionable-error rate, vs. near-perfect checklist/AUC scores on the same models — concrete evidence that narrow benchmarks overstate real-world radiology AI competence.",
+      "key_facts": [
+        "RadAIBench: 356 scans (X-ray/CT/MRI) plus real radiologist dictation, independent/blinded",
+        "Full-CT-report major-error rate: 81.4% (GPT-6.3 Astra) to 92.9% (Gemini 4 Neon); NV-Reason-CT 95.7%",
+        "Only 13 of 70 reports from the best model were error-free; raising reasoning effort Low->High barely helped",
+        "Models averaged 1.4-1.9 missed actionable findings per scan outside the checklist items",
+        "Speech-to-text clinical error rates rose 10-20x from clean synthetic audio to real clinician dictation"
+      ]
+    },
+    {
+      "id": "69aa693c4a92",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "source": "hn",
       "tier": "headline",
-      "reason": "DeepSeek's deepseek-flash model bumped V4.1-Flash-1017→1214, co-trained on NVIDIA+Ascend chips, with measured gains on Terminal-Bench (61.1), OSWorld 2.1 (83.3 on a held-out 82-question subset) and agentic coding tasks; open-weight flagship line not previously covered in our digests. Already at 2132 HN points, so surface briefly.",
+      "reason": "Krebs synthesizes the AI-pentest-tool wave with new specifics: FBI warning, a Dec 11 White House NSPM-19 memo on AI security, a Chinese-speaking actor using ARTEX to plant web shells on 81 US govt servers in <13hrs via a 24hr-old CVE, Censys finds ~1.5M vulnerable MS servers, Hunt Intelligence tracks ~12k unique ARTEX IPs in 30 days. ARTEX itself is saturated per Learned notes, but the FBI/White House response and fresh incident numbers are new.",
       "key_facts": [
-        "Terminal Bench 4.1: 61.1",
-        "OSWorld V2.1: 83.3 on offline 82-question subset",
-        "Co-trained on NVIDIA GPUs and Huawei Ascend 950DT chips",
-        "API pricing unchanged"
+        "Chinese-speaking actor used ARTEX to plant web shells on 81 US govt servers in under 13 hours, exploiting a CVE Microsoft had patched 24 hours earlier",
+        "Censys found ~1.5M internet-facing MS servers vulnerable; few patched a day after the update",
+        "White House issued NSPM-19 on Dec 11, 2026 directing agencies to cut unnecessary internet exposure",
+        "FBI warned of a spike in automated ARTEX-based attacks",
+        "Hunt Intelligence tracked ~12,000 unique IPs tied to active ARTEX platforms in the past 30 days, estimates 5-10% of targets breached",
+        "Huntress: one compromised agent ran 270+ commands in under an hour, 82 in a single 10-min window"
       ]
     },
     {
-      "id": "91f25bb73689",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "id": "8f0b39e840f1",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "title": "Privacy Violations in LLMs",
       "source": "blog",
       "tier": "discovery",
-      "reason": "IBM Research's Programmatic Inference compiles a request into a self-verifying Python program (LoRA-trained generator + unmodified Granite executor, built on open-source Mellea) that retries only the failed model call against a validator. Concrete gains: 3B+ProgInf matches direct 8B on instruction-following (37.4→42.1 avg); 8B 48.4→53.4 across 10 benchmarks, with real training recipe and numbers.",
+      "reason": "Novel, verifiable primary research (Dragos, via Schneier): canary-tokened prompts show real AI providers mishandling customer data — exposure at 3+ providers, resellers in inference marketplaces able to read/retain prompts via ordinary logging, and US provider traffic landing in China. This is AI-systems-as-attack-surface territory Mine always wants.",
       "key_facts": [
-        "3B model + ProgInf (42.1 avg IF score) matches a direct 8B model (41.0) on instruction-following",
-        "8B: 48.4→53.4 average across 10 benchmarks with ProgInf",
-        "Untrained zero-shot program generation fails to run 74% (3B) / 68% (8B) of the time — training was necessary"
+        "Dragos sent ~2M prompts July-Nov 2026, each with a unique trackable URL or AWS canary credential, to widely used AI services",
+        "Seeded canary URLs/AWS accounts were accessed later, implying possible compromise at 3+ AI providers",
+        "Resellers on an AI inference marketplace could view/retain customer prompts via standard logging, no exploit needed",
+        "Some prompts sent to US-based providers were transmitted to Chinese AI organizations; one seeded link surfaced in an internal China-based company chat months later"
       ]
     },
     {
-      "id": "8fac39ee9477",
-      "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
-      "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "id": "1137d186a2f0",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "title": "Way faster lossless compression with LLMs",
       "source": "hn",
       "tier": "discovery",
-      "reason": "OXIL: real Rust/C++20/Metal inference engine (on Apple's libmlx) for Qwen4-35B-A3B with session-pool rewind snapshots, non-prefix KV caching with algebraic state stitching, NVMe-backed KV persistence, and 4-bit KV quantization (6.2MB/1K tokens) plus sparse attention past 131K tokens. Squarely in the inference-infra/KV-cache always-surface lane with real running code, though the architecture doc doesn't itself state the HN title's '24s on M1 Max' headline figure.",
+      "reason": "Running code + hard numbers for a genuinely new serving-side technique: a 13-layer 0.6B model driving arithmetic coding gets within 1.4x of the best classical compressor's ratio at 26x its speed, open-sourced with weights on HF. Inference-infra adjacent (cheap small-model inference loop, custom Triton kernels for throughput).",
       "key_facts": [
-        "4-bit KV quantization: ~6.2MB per 1K tokens",
-        "Sparse attention: exact to 131K tokens, then ~0.25% of KV read per token up to 1,048,576 tokens",
-        "~6.0 GiB KV/index memory for 986K tokens; ~43.2 GiB total process RAM on 64GB Macs",
-        "~87ms time-to-first-token on cached later turns"
+        "ilogs: Qwen3-0.6B cut to 13 layers + arithmetic coding; code at github.com/voyage-ai/ilogs, weights on HF (~400MB)",
+        "26x speedup and 1.4x better compression than paq8px -8 on agent logs/Wikipedia; overall ratio 12.6x",
+        "At 10x compression ratio, 138x faster than the fastest baseline (Yan et al.) reaching that ratio",
+        "Only llama-zip (a 35B model, weeks per GB) compresses better",
+        "Runs ~11x slower on an Apple M5 Max than an H100 but still beats paq8px on the same laptop"
+      ]
+    },
+    {
+      "id": "45b3c68fe986",
+      "url": "https://github.com/cleett/amda",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "Real running code (195 stars, 61 commits, Apache-2.0) for a problem inference teams actually hit: running unmodified CUDA binaries on AMD without ROCm's 10-25GB install. Self-reported benchmarks are mixed (up to 9.5x on small AllReduce, but some losses vs ROCm), and only CDNA3 hardware is verified live.",
+      "key_facts": [
+        "12.25MiB runtime tarball vs 10-25GB /opt/rocm install; pure std-Rust, 9 crates, no external deps",
+        "Shim libs (libcuda, libcudart, libcublas, libnccl) let unmodified CUDA binaries run via /dev/kfd + HSA AQL",
+        "Claims up to 9.5x over stock ROCm 10.2 on small 8-GPU AllReduce; also reports losses (0.81x-0.93x) on some models",
+        "Only MI300X/MI325X (gfx942/CDNA3) verified on live hardware; other GPUs checked offline only"
       ]
     }
   ]
