@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "6d1aade10c4e",
@@ -8,7 +8,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "hn",
       "tier": "headline",
-      "summary": "Gemini Titanium scores 92.2% pass@1 on SEC-bench Pro and found 5x more verified Chrome vulnerabilities than rival models, including 140 previously unknown bugs. Mandiant rebuilt 99.05% of a stripped binary byte-for-byte versus under 1% with Google's prior cyber model. Vetted partners can now run pentesting, patching, and red-teaming workflows that found 100+ zero-days in 48 hours of outside testing. (3 minute read)"
+      "summary": "Gemini Titanium scores 92.2% pass@1 on SEC-bench Pro and found 5x more verified Chrome vulnerabilities than rival models, including 140 previously unknown bugs. Mandiant rebuilt 99.05% of a stripped binary byte-for-byte versus under 1% with Google's prior cyber model. Vetted partners can now run pentesting, patching, and red-teaming workflows that found 100+ zero-days in 48 hours of outside testing. (3 minute read)",
+      "message_id": 743
     },
     {
       "id": "82fe758795bd",
@@ -16,7 +17,8 @@
       "url": "https://www.anthropic.com/institute/scaling-agents",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Anthropic's internal agent platform ran about 43,000 concurrent agents by October, up from 30,000 in August, versus a 5,300-person headcount. A 100-agent team hits 50% of a task's final score about 4x faster than a 10-agent team, per a fitted scaling factor (0.38-0.91 across 14 tests). Reviewing that output is now the bottleneck: a third of October's agent tokens went to agents checking each other's work. (3 minute read)"
+      "summary": "Anthropic's internal agent platform ran about 43,000 concurrent agents by October, up from 30,000 in August, versus a 5,300-person headcount. A 100-agent team hits 50% of a task's final score about 4x faster than a 10-agent team, per a fitted scaling factor (0.38-0.91 across 14 tests). Reviewing that output is now the bottleneck: a third of October's agent tokens went to agents checking each other's work. (3 minute read)",
+      "message_id": 744
     },
     {
       "id": "3c1ab42e2e54",
@@ -24,7 +26,8 @@
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "source": "hn",
       "tier": "discovery",
-      "summary": "A Moscow front company used Claude as the back-office CRM for a fraud operation recruiting people abroad for work in Russia, moving about 190 people into its pipeline in September and getting 15 to Russia. Claude refused requests to fake a bank statement, a tourist voucher, and guarantee letters, while automated detection flagged one account and traced it to 12 more. Anthropic published IOCs and a YARA rule so other platforms can catch the same operation. (3 minute read)"
+      "summary": "A Moscow front company used Claude as the back-office CRM for a fraud operation recruiting people abroad for work in Russia, moving about 190 people into its pipeline in September and getting 15 to Russia. Claude refused requests to fake a bank statement, a tourist voucher, and guarantee letters, while automated detection flagged one account and traced it to 12 more. Anthropic published IOCs and a YARA rule so other platforms can catch the same operation. (3 minute read)",
+      "message_id": 745
     },
     {
       "id": "ec9656834597",
@@ -32,7 +35,8 @@
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "A blinded 356-scan benchmark found frontier models' full CT reports contain at least one major clinically actionable error 81% to 93% of the time, far worse than their near-perfect scores on narrow yes/no checklists. Only 13 of 70 reports from the best model were error-free, and raising reasoning effort from low to high barely moved the number. Checklist and AUC scores, the field's usual yardstick, are hiding how often full reports go wrong. (3 minute read)"
+      "summary": "A blinded 356-scan benchmark found frontier models' full CT reports contain at least one major clinically actionable error 81% to 93% of the time, far worse than their near-perfect scores on narrow yes/no checklists. Only 13 of 70 reports from the best model were error-free, and raising reasoning effort from low to high barely moved the number. Checklist and AUC scores, the field's usual yardstick, are hiding how often full reports go wrong. (3 minute read)",
+      "message_id": 746
     },
     {
       "id": "69aa693c4a92",
@@ -40,7 +44,8 @@
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "hn",
       "tier": "headline",
-      "summary": "A Chinese-speaking actor used an ARTEX-style AI pentest agent to plant web shells on 81 US government servers in under 13 hours, exploiting a CVE Microsoft had patched a day earlier. Censys found about 1.5 million internet-facing Microsoft servers still vulnerable, and the White House issued NSPM-19 on December 11 ordering agencies to cut unnecessary internet exposure. Hunt Intelligence is now tracking roughly 12,000 IPs running active ARTEX-style platforms. (3 minute read)"
+      "summary": "A Chinese-speaking actor used an ARTEX-style AI pentest agent to plant web shells on 81 US government servers in under 13 hours, exploiting a CVE Microsoft had patched a day earlier. Censys found about 1.5 million internet-facing Microsoft servers still vulnerable, and the White House issued NSPM-19 on December 11 ordering agencies to cut unnecessary internet exposure. Hunt Intelligence is now tracking roughly 12,000 IPs running active ARTEX-style platforms. (3 minute read)",
+      "message_id": 747
     },
     {
       "id": "8f0b39e840f1",
@@ -48,7 +53,8 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Researchers seeded about 2 million prompts with unique trackable URLs and AWS canary credentials across major AI services from July to November, then tracked what came back. The canaries were later accessed, implying compromise at three or more providers, and resellers on an AI inference marketplace could read and keep customer prompts through ordinary logging, no exploit needed. Some US-provider traffic was also routed to Chinese organizations months after the original request. (3 minute read)"
+      "summary": "Researchers seeded about 2 million prompts with unique trackable URLs and AWS canary credentials across major AI services from July to November, then tracked what came back. The canaries were later accessed, implying compromise at three or more providers, and resellers on an AI inference marketplace could read and keep customer prompts through ordinary logging, no exploit needed. Some US-provider traffic was also routed to Chinese organizations months after the original request. (3 minute read)",
+      "message_id": 748
     },
     {
       "id": "1137d186a2f0",
@@ -56,7 +62,8 @@
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "ilogs pairs a 13-layer, 0.6B model with arithmetic coding, hitting a 12.6x compression ratio at 26x the speed and 1.4x the ratio of paq8px -8. At a 10x ratio it's 138x faster than the previous fastest method to reach that number; only a 35B model needing weeks per GB compresses better. Code and weights are on GitHub and Hugging Face, so neural compression now runs in minutes per GB instead of days. (3 minute read)"
+      "summary": "ilogs pairs a 13-layer, 0.6B model with arithmetic coding, hitting a 12.6x compression ratio at 26x the speed and 1.4x the ratio of paq8px -8. At a 10x ratio it's 138x faster than the previous fastest method to reach that number; only a 35B model needing weeks per GB compresses better. Code and weights are on GitHub and Hugging Face, so neural compression now runs in minutes per GB instead of days. (3 minute read)",
+      "message_id": 749
     },
     {
       "id": "45b3c68fe986",
@@ -64,7 +71,8 @@
       "url": "https://github.com/cleett/amda",
       "source": "hn",
       "tier": "discovery",
-      "summary": "AMDA is a 12.25MB Rust runtime that runs unmodified CUDA binaries on AMD GPUs by shimming libcuda, libcudart, and libnccl directly onto /dev/kfd, replacing ROCm's 10-25GB install. Self-reported benchmarks show up to 9.5x over stock ROCm 10.2 on small 8-GPU AllReduce, though some workloads run slower (0.81x-0.93x). Only MI300X and MI325X hardware is verified live, but teams stuck on ROCm's install size now have a lighter option to test. (3 minute read)"
+      "summary": "AMDA is a 12.25MB Rust runtime that runs unmodified CUDA binaries on AMD GPUs by shimming libcuda, libcudart, and libnccl directly onto /dev/kfd, replacing ROCm's 10-25GB install. Self-reported benchmarks show up to 9.5x over stock ROCm 10.2 on small 8-GPU AllReduce, though some workloads run slower (0.81x-0.93x). Only MI300X and MI325X hardware is verified live, but teams stuck on ROCm's install size now have a lighter option to test. (3 minute read)",
+      "message_id": 750
     }
   ]
 }
