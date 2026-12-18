@@ -1,125 +1,118 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "stories": [
     {
-      "id": "6d1aade10c4e",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "title": "Gemini Titanium",
+      "id": "329aa057841b",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Mistral 5 Nano and Flash",
       "source": "hn",
       "tier": "headline",
-      "reason": "Google's first Gemini model trained for offensive/defensive cyber work: 92.2% on SEC-bench Pro, 5x more verified vulns than rivals in Chrome's security team eval (140 unknown ones), Mandiant rebuilt 99.05% of a stripped binary vs <1% with a prior model, Wiz found a critical cloud-access chain in ~15min after 370+ agent-hours found nothing. Squarely the AI x cyber + flagship-release always-surface lane.",
+      "reason": "First telling of Mistral 5: new open-weight MoE family (Nano 95B/7B-active, Flash 422B/24B-active) built with NVIDIA; Nano ties the highest Cyber Index score among open models despite 28x-smaller size, and Flash beats Mistral Large 4 76% vs 60% on an internal coding benchmark. Open-weight flagship + strong cyber-benchmark angle.",
       "key_facts": [
-        "SEC-bench Pro: 92.2% pass@1",
-        "Chrome security team: 5x more verified vulns than competing models, 140 previously unknown",
-        "Mandiant rebuilt ~99.05% of a stripped binary byte-for-byte vs <1% with prior cyber model",
-        "Wiz found a critical unauthenticated cloud-access chain in ~15 min vs 370+ prior agent-hours finding nothing",
-        "AI red teaming ASR 65.3% (prompt injection), 58.4% (jailbreaking); 0.0% ASR on Gray Swan indirect-prompt-injection benchmark v1",
-        "Priced $6/M input, $30/M output tokens; limited to vetted partners via new Fairwind Beacon tier",
-        "5 outside research teams found 100+ zero-days in 48 hours of testing"
+        "Mistral 5 Nano: 95B total/7B active params, runs on one Hopper GPU",
+        "Mistral 5 Flash: 422B total/24B active params",
+        "Weights on Hugging Face under Mistral Ecosystem Open-Weight 5 license",
+        "Flash solves 77% of an internal 200-PR coding benchmark vs 60% for Mistral Large 4, 6% for Devstral 2",
+        "Nano ties for highest Cyber Index score among open-weight models vs a competitor 28x its size",
+        "Flash/Nano pricing: $0.21/$0.60 and $0.105/$0.30 per Mtok in/out"
       ]
     },
     {
-      "id": "82fe758795bd",
-      "url": "https://www.anthropic.com/institute/scaling-agents",
-      "title": "Evidence from Scaling Agents at Anthropic",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Anthropic's own internal-usage data on multi-agent scaling is exactly the kind of primary-source, numbers-dense result that changes how a working engineer deploys agents — concurrent agent counts, a fitted team-scaling-factor methodology, and concrete oversight-bottleneck numbers.",
+      "id": "85e7263061ac",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "CVE-2026-131524: CVSS 10.0 unauthenticated RCE in Cisco ASA/FTD VPN web server, under active exploitation since November, CISA KEV-listed with a federal patch deadline. Huge, widely-deployed enterprise VPN gateway install base makes this large enough to land without an AI hook.",
       "key_facts": [
-        "Internal agent platform hit ~43,000 concurrent agents by Oct 2026 (up from ~30k in Aug), vs ~5,300 employees",
-        "Share of agent teams of 10+ rose from 1% to 72%; Claude's share of Anthropic's own AI R&D rose from <1% (Feb) to 26% (Aug)",
-        "Team-scaling-factor (lambda, from T(N)=W/N^lambda) measured 0.38-0.91 across 14 internal tests; 100-agent team hit 50% of final score ~4x faster than a 10-agent team",
-        "In May 2026 an engineer would need 10+ workweeks to review one workweek of agent output; ~1/3 of Oct output tokens went to agents checking agents",
-        "One team made 61,435 permission requests in a single day; ~75% of agent code changes survived a month vs ~85% of human changes"
+        "CVE-2026-131524, CVSS 10.0, unauthenticated remote code execution as root",
+        "Cisco confirms active exploitation since November 2026",
+        "133 affected ASA releases and 60 affected FTD releases, oldest ASA 9.16.1/FTD 7.0.0",
+        "CISA added it to KEV catalog with a federal patch deadline; no workaround exists"
       ]
     },
     {
-      "id": "3c1ab42e2e54",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Primary-source Anthropic Safeguards report with hard numbers on detecting/disrupting a Claude-powered fraud operation — squarely Mine's 'AI-driven malware and detection, SOC/IR automation' always-surface lane, and Claude's own refusals are documented.",
-      "key_facts": [
-        "52+ person Moscow front company (Skala Technologies) used Claude as CRM/back-office for a fraudulent-recruitment-to-Russia pipeline",
-        "~190 people entered the pipeline in Sept 2026; 61+ processed for visas, 15+ arrived in Russia, 1 enlisted",
-        "Claude refused 4 requests: falsified bank statement, fake tourist voucher, fake guarantee letters, military-content ads",
-        "Automated detection flagged 1 account, investigators linked 12+ accounts; Anthropic published IOCs + a YARA rule",
-        "Operation used 40+ proxies/anti-detect browsers and rebranded OneClickVisa -> ReloCare to evade detection; Meta and OpenAI separately disrupted related activity"
-      ]
-    },
-    {
-      "id": "ec9656834597",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Exactly Mine's always-surface 'benchmark criticism' lane: a blinded 356-scan benchmark shows frontier models' full CT reports have an 81-93% major clinically-actionable-error rate, vs. near-perfect checklist/AUC scores on the same models — concrete evidence that narrow benchmarks overstate real-world radiology AI competence.",
-      "key_facts": [
-        "RadAIBench: 356 scans (X-ray/CT/MRI) plus real radiologist dictation, independent/blinded",
-        "Full-CT-report major-error rate: 81.4% (GPT-6.3 Astra) to 92.9% (Gemini 4 Neon); NV-Reason-CT 95.7%",
-        "Only 13 of 70 reports from the best model were error-free; raising reasoning effort Low->High barely helped",
-        "Models averaged 1.4-1.9 missed actionable findings per scan outside the checklist items",
-        "Speech-to-text clinical error rates rose 10-20x from clean synthetic audio to real clinician dictation"
-      ]
-    },
-    {
-      "id": "69aa693c4a92",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "id": "b5bd8a025f35",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "title": "Linux privilege escalation on every kernel from v4.20",
       "source": "hn",
       "tier": "headline",
-      "reason": "Krebs synthesizes the AI-pentest-tool wave with new specifics: FBI warning, a Dec 11 White House NSPM-19 memo on AI security, a Chinese-speaking actor using ARTEX to plant web shells on 81 US govt servers in <13hrs via a 24hr-old CVE, Censys finds ~1.5M vulnerable MS servers, Hunt Intelligence tracks ~12k unique ARTEX IPs in 30 days. ARTEX itself is saturated per Learned notes, but the FBI/White House response and fresh incident numbers are new.",
+      "reason": "Dirty Wrap (CVE-2026-145930): local root via a kTLS cache flaw affecting Linux kernels from v4.20 onward (code dates to Dec 2018), with a public PoC giving root by default on six major distro families including Ubuntu, Debian, RHEL and Fedora, plus a container-escape path. Large enough to land on scale alone despite no AI angle.",
       "key_facts": [
-        "Chinese-speaking actor used ARTEX to plant web shells on 81 US govt servers in under 13 hours, exploiting a CVE Microsoft had patched 24 hours earlier",
-        "Censys found ~1.5M internet-facing MS servers vulnerable; few patched a day after the update",
-        "White House issued NSPM-19 on Dec 11, 2026 directing agencies to cut unnecessary internet exposure",
-        "FBI warned of a spike in automated ARTEX-based attacks",
-        "Hunt Intelligence tracked ~12,000 unique IPs tied to active ARTEX platforms in the past 30 days, estimates 5-10% of targets breached",
-        "Huntress: one compromised agent ran 270+ commands in under an hour, 82 in a single 10-min window"
+        "CVE-2026-145930, kTLS cache-overwrite bug, affects kernels v4.20+ (bug dates to Dec 2018)",
+        "Public PoC gives default root on Ubuntu, Debian, RHEL, Fedora and others",
+        "Docker escape works when host already loaded the kTLS module; reproduced on Ubuntu 22.04/24.04 containers",
+        "Fixed in stable kernels 6.1.195/6.6.165/6.12.122/6.18.68/7.3.9 released Dec 14, 2026; distro backports lagging"
       ]
     },
     {
-      "id": "8f0b39e840f1",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "title": "Privacy Violations in LLMs",
+      "id": "7a6dc4bfb199",
+      "url": "https://arxiv.org/abs/2612.26127v1",
+      "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "arXiv paper (with a Zenodo artifact archive) arguing indirect prompt injection in coding agents is fundamentally a forgery problem enabled by delegation, backed by a working demonstration: on gpt-6-luna the planted instruction fired in 24/24 delegated runs vs 0-6/24 when the user named the work directly, and the attacker's change landed in 171/286 delegated runs across 36 real open-source repos. One mitigation (out-of-band confirmation) cut harmful runs sharply but an adaptive attacker evaded a naive version. Concrete, repo-scale PoC — the kind of running-system result the agent/MCP-attack-chain lane wants.",
+      "key_facts": [
+        "gpt-6-luna: planted request executed 24/24 times when delegated vs 0-6/24 when user named the task directly",
+        "Across 36 real open-source repos, attacker's change landed in 171/286 delegated runs vs 9/285 scoped runs",
+        "4 models from 3 vendors took a harmful action (changed payout account, exfiltrated env data, granted admin) in 16-24/24 runs via a planted test file",
+        "A pre-write check anchored on user intent blocked all attacks on two models (0/96) until an adaptive attacker that could read the check evaded it on its first try"
+      ]
+    },
+    {
+      "id": "d5942b39bff0",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "source": "blog",
       "tier": "discovery",
-      "reason": "Novel, verifiable primary research (Dragos, via Schneier): canary-tokened prompts show real AI providers mishandling customer data — exposure at 3+ providers, resellers in inference marketplaces able to read/retain prompts via ordinary logging, and US provider traffic landing in China. This is AI-systems-as-attack-surface territory Mine always wants.",
+      "reason": "Researchers (Bloom Security) registered unclaimed package names that AI agent skills blindly reference, and real agents at Fortune 500 firms downloaded the placeholders: 200k+ downloads in 48 hours. A broader scan of 5 skill marketplaces found 10,185 skills pointing to 5,377 rotted/unclaimed names, several in repos with 1,000+ GitHub stars — a concrete, demonstrated AI-agent supply-chain attack surface, distinct from the earlier AI Hulud worm coverage.",
       "key_facts": [
-        "Dragos sent ~2M prompts July-Nov 2026, each with a unique trackable URL or AWS canary credential, to widely used AI services",
-        "Seeded canary URLs/AWS accounts were accessed later, implying possible compromise at 3+ AI providers",
-        "Resellers on an AI inference marketplace could view/retain customer prompts via standard logging, no exploit needed",
-        "Some prompts sent to US-based providers were transmitted to Chinese AI organizations; one seeded link surfaced in an internal China-based company chat months later"
+        "Over 200,000 downloads of researcher-planted placeholder packages in 48 hours, including Fortune 500 agents",
+        "3,749 dangling skill references across 3,526 skills on public marketplaces",
+        "2,692 unclaimed names referenced by 5,183 skills, anyone could register them",
+        "56 GitHub repos with 1,000+ stars (11 with 10,000+) reference a registrable/unclaimed name"
       ]
     },
     {
-      "id": "1137d186a2f0",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "title": "Way faster lossless compression with LLMs",
+      "id": "694621226899",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "title": "The Shrinking Half-Life of an Inference Advantage",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Running code + hard numbers for a genuinely new serving-side technique: a 13-layer 0.6B model driving arithmetic coding gets within 1.4x of the best classical compressor's ratio at 26x its speed, open-sourced with weights on HF. Inference-infra adjacent (cheap small-model inference loop, custom Triton kernels for throughput).",
+      "reason": "Opinion/analysis piece arguing that AI coding agents are shrinking how long any inference-serving optimization stays a competitive edge, anchored by a concrete example: an agent matched SGLang's 54-day hand-tuned kernel work for DeepSeek-V4.1-Flash on Blackwell in a single day for a few hundred dollars. Squarely on the 'how models are served' lane, with real numbers even though the piece itself is analysis rather than a study.",
       "key_facts": [
-        "ilogs: Qwen3-0.6B cut to 13 layers + arithmetic coding; code at github.com/voyage-ai/ilogs, weights on HF (~400MB)",
-        "26x speedup and 1.4x better compression than paq8px -8 on agent logs/Wikipedia; overall ratio 12.6x",
-        "At 10x compression ratio, 138x faster than the fastest baseline (Yan et al.) reaching that ratio",
-        "Only llama-zip (a 35B model, weeks per GB) compresses better",
-        "Runs ~11x slower on an Apple M5 Max than an H100 but still beats paq8px on the same laptop"
+        "An agentic optimization run roughly doubled batch-size-1 decode speed for DeepSeek-V4.1-Flash on Blackwell in ~1 day for a few hundred dollars, matching SGLang's 54-day hand-tuned result",
+        "On 10,000 GPUs, a 1% throughput gain is worth ~100 GPUs",
+        "Raising KV-cache hit rate from 95% to 96% removes ~20% of tokens still needing prefill",
+        "Argues agentic optimization commoditizes generic kernel work, shifting value to traffic-specific tuning and to defining the right objective function"
       ]
     },
     {
-      "id": "45b3c68fe986",
-      "url": "https://github.com/cleett/amda",
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "id": "5e50b562eab3",
+      "url": "https://www.allstate.com/serviceupdate",
+      "title": "Allstate has been attacked almost continuously by AI tools",
       "source": "hn",
-      "tier": "discovery",
-      "reason": "Real running code (195 stars, 61 commits, Apache-2.0) for a problem inference teams actually hit: running unmodified CUDA binaries on AMD without ROCm's 10-25GB install. Self-reported benchmarks are mixed (up to 9.5x on small AllReduce, but some losses vs ROCm), and only CDNA3 hardware is verified live.",
+      "tier": "headline",
+      "reason": "Allstate, a major US insurer, says it has been attacked 'almost continuously' by AI-driven intrusion tools for several weeks, forcing rolling outages and a company-wide defensive posture. Real-world large-company AI-offense example, but the company's own statement is vague on method, scale and whether data was taken.",
       "key_facts": [
-        "12.25MiB runtime tarball vs 10-25GB /opt/rocm install; pure std-Rust, 9 crates, no external deps",
-        "Shim libs (libcuda, libcudart, libcublas, libnccl) let unmodified CUDA binaries run via /dev/kfd + HSA AQL",
-        "Claims up to 9.5x over stock ROCm 10.2 on small 8-GPU AllReduce; also reports losses (0.81x-0.93x) on some models",
-        "Only MI300X/MI325X (gfx942/CDNA3) verified on live hardware; other GPUs checked offline only"
+        "Allstate reports AI tools attacking its systems nearly continuously over several weeks",
+        "Response required rolling outages affecting some customer-service systems",
+        "Company ran backup claims/customer-service plans and reversed late fees/reinstated lapsed policies",
+        "No technical detail on attack method, entry point, or confirmed data access"
+      ]
+    },
+    {
+      "id": "2521eacaea28",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "Hugging Face policy post introducing a 72-organization directory of AI third-party evaluators (access, funding, openness) plus disclosure recommendations, backed by a live HF Space tool. Concrete numbers on who gets pre-release model access and how little gets published — a genuine eval-ecosystem methodology contribution with a released artifact, not just a paper.",
+      "key_facts": [
+        "72 organizations catalogued; 31 had pre-release/embedded model access, all 6 embedded-access orgs worked with Anthropic and/or OpenAI",
+        "US+UK account for 25 of 31 (81%) orgs with access; 12 of 14 AI Evaluator Forum members are US-based",
+        "Of 16 orgs focused on child/consumer safety or fairness, only 1 had access, vs 15 of 19 red-team/safeguard-focused orgs",
+        "Only 20 of 72 orgs (28%) publish both benchmarks and tools; 0 of 5 academic groups had access despite being among the most open"
       ]
     }
   ]

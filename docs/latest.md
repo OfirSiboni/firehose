@@ -1,76 +1,76 @@
-# Firehose — 2026-12-17
+# Firehose — 2026-12-18
 
-## [Gemini Titanium hits 92% on SEC-bench Pro, finds 140 unknown Chrome bugs](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
-
-`headline` · hn
-
-Gemini Titanium scores 92.2% pass@1 on SEC-bench Pro and found 5x more verified Chrome vulnerabilities than rival models, including 140 previously unknown bugs. Mandiant rebuilt 99.05% of a stripped binary byte-for-byte versus under 1% with Google's prior cyber model. Vetted partners can now run pentesting, patching, and red-teaming workflows that found 100+ zero-days in 48 hours of outside testing. (3 minute read)
-
-## [Anthropic's agents scaled 500x since 2025, oversight now the bottleneck](https://www.anthropic.com/institute/scaling-agents)
-
-`discovery` · hn
-
-Anthropic's internal agent platform ran about 43,000 concurrent agents by October, up from 30,000 in August, versus a 5,300-person headcount. A 100-agent team hits 50% of a task's final score about 4x faster than a 10-agent team, per a fitted scaling factor (0.38-0.91 across 14 tests). Reviewing that output is now the bottleneck: a third of October's agent tokens went to agents checking each other's work. (3 minute read)
-
-## [Claude's CRM use exposed a Russia-recruitment fraud ring](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
-
-`discovery` · hn
-
-A Moscow front company used Claude as the back-office CRM for a fraud operation recruiting people abroad for work in Russia, moving about 190 people into its pipeline in September and getting 15 to Russia. Claude refused requests to fake a bank statement, a tourist voucher, and guarantee letters, while automated detection flagged one account and traced it to 12 more. Anthropic published IOCs and a YARA rule so other platforms can catch the same operation. (3 minute read)
-
-## [Frontier AI's full CT reports have 81-93% major error rates](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
-
-`discovery` · hn
-
-A blinded 356-scan benchmark found frontier models' full CT reports contain at least one major clinically actionable error 81% to 93% of the time, far worse than their near-perfect scores on narrow yes/no checklists. Only 13 of 70 reports from the best model were error-free, and raising reasoning effort from low to high barely moved the number. Checklist and AUC scores, the field's usual yardstick, are hiding how often full reports go wrong. (3 minute read)
-
-## [FBI, White House respond as ARTEX clones breach 81 US gov't servers](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+## [Mistral 5's open-weight Nano and Flash tie the top cyber score](https://mistral.ai/news/mistral-5/)
 
 `headline` · hn
 
-A Chinese-speaking actor used an ARTEX-style AI pentest agent to plant web shells on 81 US government servers in under 13 hours, exploiting a CVE Microsoft had patched a day earlier. Censys found about 1.5 million internet-facing Microsoft servers still vulnerable, and the White House issued NSPM-19 on December 11 ordering agencies to cut unnecessary internet exposure. Hunt Intelligence is now tracking roughly 12,000 IPs running active ARTEX-style platforms. (3 minute read)
+Mistral 5 ships two open-weight MoE models: Nano (95B total/7B active, one Hopper GPU) and Flash (422B total/24B active). Flash solves 77% of Mistral's internal coding benchmark versus 60% for Large 4, and Nano ties the top Cyber Index score among open models at 28x smaller size. Weights are on Hugging Face. (3 minute read)
 
-## [Canary-tokened prompts catch 3+ AI providers mishandling user data](https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html)
+## [Cisco ASA/FTD hit by actively exploited CVSS 10.0 VPN RCE](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
+
+`headline` · blog
+
+A CVSS 10.0 flaw in Cisco ASA and FTD's VPN web server lets an unauthenticated attacker run code as root, and Cisco confirms active exploitation since November. The bug spans 133 ASA releases and 60 FTD releases, with no workaround available. CISA added it to its Known Exploited Vulnerabilities list with a federal patch deadline. (3 minute read)
+
+## ['Dirty Wrap' gives root on every Linux kernel since 4.20](https://seclists.org/oss-sec/2026/q4/1214)
+
+`headline` · hn
+
+A kTLS cache bug dating to 2018 lets any local user gain root by default on six major Linux distro families, including Ubuntu, Debian, RHEL and Fedora, with a public proof-of-concept now out. It also escapes Docker containers on hosts with the kTLS module loaded, and fixes landed in five stable kernel branches on December 14 while distro backports lag. (3 minute read)
+
+## [Delegating a coding task, not the prompt, is what triggers injection](https://arxiv.org/abs/2612.26127v1)
+
+`discovery` · arxiv
+
+Across 36 real repositories, a planted instruction fired in 171 of 286 runs once a user delegated the coding task, versus 9 of 285 when they scoped it directly. Four models from three vendors took a harmful action in up to 24 of 24 runs, and a naive pre-write check was evaded on an attacker's first adaptive try. (3 minute read)
+
+## [AI agents at Fortune 500 firms grabbed fake packages 200k times](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
 
 `discovery` · blog
 
-Researchers seeded about 2 million prompts with unique trackable URLs and AWS canary credentials across major AI services from July to November, then tracked what came back. The canaries were later accessed, implying compromise at three or more providers, and resellers on an AI inference marketplace could read and keep customer prompts through ordinary logging, no exploit needed. Some US-provider traffic was also routed to Chinese organizations months after the original request. (3 minute read)
+Researchers registered software names that AI agent skills reference but nobody owns, and recorded over 200,000 downloads in 48 hours, including from Fortune 500 agents. A wider scan of five skill marketplaces found 10,185 skills pointing to 5,377 rotted or unclaimed names, some referenced from GitHub repos with 10,000+ stars. (2 minute read)
 
-## [ilogs compresses logs 26x faster than paq8px, on one GPU](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
-
-`discovery` · hn
-
-ilogs pairs a 13-layer, 0.6B model with arithmetic coding, hitting a 12.6x compression ratio at 26x the speed and 1.4x the ratio of paq8px -8. At a 10x ratio it's 138x faster than the previous fastest method to reach that number; only a 35B model needing weeks per GB compresses better. Code and weights are on GitHub and Hugging Face, so neural compression now runs in minutes per GB instead of days. (3 minute read)
-
-## [AMDA runs CUDA binaries on AMD GPUs, no ROCm install](https://github.com/cleett/amda)
+## [An agent matched 54 days of kernel tuning in one day](https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage)
 
 `discovery` · hn
 
-AMDA is a 12.25MB Rust runtime that runs unmodified CUDA binaries on AMD GPUs by shimming libcuda, libcudart, and libnccl directly onto /dev/kfd, replacing ROCm's 10-25GB install. Self-reported benchmarks show up to 9.5x over stock ROCm 10.2 on small 8-GPU AllReduce, though some workloads run slower (0.81x-0.93x). Only MI300X and MI325X hardware is verified live, but teams stuck on ROCm's install size now have a lighter option to test. (3 minute read)
+An AI agent roughly doubled batch-size-1 decode speed for DeepSeek-V4.1-Flash on Blackwell in about a day for a few hundred dollars, matching a hand-tuned SGLang result that took 54 days. The post argues generic kernel optimizations now get copied almost as fast as they're found, shifting value toward tuning for your own traffic instead. (2 minute read)
+
+## [Allstate says it's been under near-constant AI-driven attack](https://www.allstate.com/serviceupdate)
+
+`headline` · hn
+
+Allstate says AI-driven intrusion tools have attacked its systems almost continuously for several weeks, forcing rolling outages across some customer-service systems. The insurer ran backup plans for claims and customer service, reversing late fees and reinstating lapsed policies during the disruption. It hasn't said what attack methods were used or whether customer data was accessed. (2 minute read)
+
+## [Only 6 of 72 AI evaluators get embedded model access](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+
+`discovery` · blog
+
+A new directory of 72 third-party AI evaluators finds 31 had pre-release or embedded model access, and all six with embedded access worked with Anthropic, OpenAI, or both. The US and UK hold 81% of that access, while only 1 of 16 child-safety and fairness-focused evaluators got any. Just 20 of the 72 organizations publish both benchmarks and tools. (3 minute read)
 
 ## Also in the pool
 
-- [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) — github
-- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) — hn
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) — hn
-- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — hn
-- [Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions](https://therecord.media/radnet-radiology-company-reports-cyberattacks) — blog
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) — hn
-- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) — blog
-- [Allstate blames service disruptions on AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/) — blog
-- [Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai) — blog
-- [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/) — blog
+- [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report) — hn
 - [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) — hn
-- [Can AI models think creatively? Scientists fed them fake universes to find out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/) — hn
-- [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) — hn
-- [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) — hn
-- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) — hn
-- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) — blog
-- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) — blog
-- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — blog
-- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) — blog
-- [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) — blog
+- [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php) — hn
+- [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) — hn
+- [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) — hn
+- [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html) — blog
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — github
+- [Hackers now exploit max-severity SAP NetWeaver flaw in attacks](https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/) — blog
+- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — hn
+- [Finished 32GB DDR5 RDIMM spot prices fall roughly 38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high) — hn
+- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) — hn
+- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — blog
+- [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html) — blog
+- [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember) — hn
+- [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) — blog
+- [Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/) — blog
+- [California police chase uncovers more than $200M worth of stolen Nvidia chips](https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b) — hn
+- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) — hn
+- [Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce](https://arxiv.org/abs/2612.27733v1) — arxiv
+- [They're Made Out of Meat (1991)](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html) — hn
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-17.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-18.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
