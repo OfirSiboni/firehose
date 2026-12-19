@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "1ac17e5a29e6",
@@ -8,7 +8,8 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "hn",
       "tier": "headline",
-      "summary": "Running LiveMCPBench 23 times with the same model and judge swung scores from 58% to 77%; changing only the harness moved Claude Sonnet 4.5's SWE-bench Verified Mini score from 34% to 68%. OpenAI dropped SWE-bench Verified after finding 59.4%+ of audited failed-task tests reject valid fixes. Check a benchmark's failing traces before trusting its number. (4 minute read)"
+      "summary": "Running LiveMCPBench 23 times with the same model and judge swung scores from 58% to 77%; changing only the harness moved Claude Sonnet 4.5's SWE-bench Verified Mini score from 34% to 68%. OpenAI dropped SWE-bench Verified after finding 59.4%+ of audited failed-task tests reject valid fixes. Check a benchmark's failing traces before trusting its number. (4 minute read)",
+      "message_id": 761
     },
     {
       "id": "5a77f8cdd42c",
@@ -16,7 +17,8 @@
       "url": "https://github.com/anthropics/rattle",
       "source": "hn",
       "tier": "headline",
-      "summary": "Anthropic released Rattle, a dependently-typed language that proves contracts in a companion assistant, AnTT, which holds a checked translation of ~230,000 Lean Mathlib theorems. Its verified zlib decompresses ~1.5x faster than libdeflate, and its x86/Linux model boots to a shell running GCC, Python, nginx and Doom. The repo is unaudited and not meant for deployment. (4 minute read)"
+      "summary": "Anthropic released Rattle, a dependently-typed language that proves contracts in a companion assistant, AnTT, which holds a checked translation of ~230,000 Lean Mathlib theorems. Its verified zlib decompresses ~1.5x faster than libdeflate, and its x86/Linux model boots to a shell running GCC, Python, nginx and Doom. The repo is unaudited and not meant for deployment. (4 minute read)",
+      "message_id": 762
     },
     {
       "id": "e9aa80ce53e9",
@@ -24,7 +26,8 @@
       "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Airwars logged 64 alleged U.S. strikes in Somalia in the two years before Project Maven's computer vision went live, versus 153 after. Civilian deaths rose from at least 25 to at least 79, and the harm rate climbed from about 1-in-7 strikes to over 1-in-5. Early Maven models reportedly scored under 30% detection accuracy in new terrain. (3 minute read)"
+      "summary": "Airwars logged 64 alleged U.S. strikes in Somalia in the two years before Project Maven's computer vision went live, versus 153 after. Civilian deaths rose from at least 25 to at least 79, and the harm rate climbed from about 1-in-7 strikes to over 1-in-5. Early Maven models reportedly scored under 30% detection accuracy in new terrain. (3 minute read)",
+      "message_id": 763
     },
     {
       "id": "4dd9438ca941",
@@ -32,7 +35,8 @@
       "url": "https://github.com/V3sr/chonk.cpp",
       "source": "hn",
       "tier": "discovery",
-      "summary": "chonk.cpp patches llama.cpp to run a 95B-parameter MoE (Mistral 5 Nano) on one RTX 3090 at 107.9 tok/s, 2.45x over stock llama.cpp on the same hardware. It layers GPU expert caching, async PCIe prefetch and speculative decoding, at a quantization cost of +0.17% perplexity versus BF16. A 95B model now runs at usable speed on a single consumer GPU. (3 minute read)"
+      "summary": "chonk.cpp patches llama.cpp to run a 95B-parameter MoE (Mistral 5 Nano) on one RTX 3090 at 107.9 tok/s, 2.45x over stock llama.cpp on the same hardware. It layers GPU expert caching, async PCIe prefetch and speculative decoding, at a quantization cost of +0.17% perplexity versus BF16. A 95B model now runs at usable speed on a single consumer GPU. (3 minute read)",
+      "message_id": 764
     },
     {
       "id": "8500004188df",
@@ -40,7 +44,8 @@
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "source": "hn",
       "tier": "headline",
-      "summary": "A timing side-channel let any webpage measure 1Password's autofill-menu height to binary-search saved entries character by character, recovering 3 cards' first/last 4 digits in about 15 seconds. The card-digit leak was fixed Dec 1 and the name leak Dec 15; the email leak is still on by default. Turn off autofill suggestions for emails and usernames manually. (3 minute read)"
+      "summary": "A timing side-channel let any webpage measure 1Password's autofill-menu height to binary-search saved entries character by character, recovering 3 cards' first/last 4 digits in about 15 seconds. The card-digit leak was fixed Dec 1 and the name leak Dec 15; the email leak is still on by default. Turn off autofill suggestions for emails and usernames manually. (3 minute read)",
+      "message_id": 765
     },
     {
       "id": "1224b6dd420e",
@@ -48,7 +53,8 @@
       "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Pangram offered $2,500 for a pre-2021 human text over 750 words scored 75%+ AI; the winner found one via a 2020 Google Drive folder of early-2000s hypnosis transcripts, after scanning 214 million words of fiction and 34.6 million Common Crawl pages the usual way first. Pangram's false-positive rate above 50 words stays near 1 in 10,000. (2 minute read)"
+      "summary": "Pangram offered $2,500 for a pre-2021 human text over 750 words scored 75%+ AI; the winner found one via a 2020 Google Drive folder of early-2000s hypnosis transcripts, after scanning 214 million words of fiction and 34.6 million Common Crawl pages the usual way first. Pangram's false-positive rate above 50 words stays near 1 in 10,000. (2 minute read)",
+      "message_id": 766
     },
     {
       "id": "fb9ba942e81c",
@@ -56,7 +62,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "hn",
       "tier": "headline",
-      "summary": "Gemini Helium matches predecessor Hydrogen's top intelligence score while using 40%+ fewer output tokens, and cuts successful indirect-prompt-injection attacks to 1.3% from 3.7% on Gray Swan's benchmark. It also saw about 3x fewer successful biological red-team attacks. Pricing is $1.50/M input and $7.50/M output tokens with a 1M-token context window. (2 minute read)"
+      "summary": "Gemini Helium matches predecessor Hydrogen's top intelligence score while using 40%+ fewer output tokens, and cuts successful indirect-prompt-injection attacks to 1.3% from 3.7% on Gray Swan's benchmark. It also saw about 3x fewer successful biological red-team attacks. Pricing is $1.50/M input and $7.50/M output tokens with a 1M-token context window. (2 minute read)",
+      "message_id": 767
     },
     {
       "id": "3aeade938fba",
@@ -64,7 +71,8 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "hn",
       "tier": "headline",
-      "summary": "GPT-Live-1.2 adds full-duplex video to ChatGPT's voice mode, processing camera or shared-screen frames while listening and speaking in real time. It beat or tied every other model on 4 of 5 video benchmarks and 4 of 5 voice benchmarks, and adds a speech_eagerness API parameter to tune latency. ChatGPT now has 41 voices across 11 languages. (2 minute read)"
+      "summary": "GPT-Live-1.2 adds full-duplex video to ChatGPT's voice mode, processing camera or shared-screen frames while listening and speaking in real time. It beat or tied every other model on 4 of 5 video benchmarks and 4 of 5 voice benchmarks, and adds a speech_eagerness API parameter to tune latency. ChatGPT now has 41 voices across 11 languages. (2 minute read)",
+      "message_id": 768
     }
   ]
 }
