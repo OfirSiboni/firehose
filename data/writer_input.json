@@ -1,118 +1,115 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "stories": [
     {
-      "id": "329aa057841b",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "title": "Mistral 5 Nano and Flash",
+      "id": "1ac17e5a29e6",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
       "source": "hn",
       "tier": "headline",
-      "reason": "First telling of Mistral 5: new open-weight MoE family (Nano 95B/7B-active, Flash 422B/24B-active) built with NVIDIA; Nano ties the highest Cyber Index score among open models despite 28x-smaller size, and Flash beats Mistral Large 4 76% vs 60% on an internal coding benchmark. Open-weight flagship + strong cyber-benchmark angle.",
+      "reason": "Detailed, sourced benchmark-criticism piece: DeepSWE/OSWorld/RTEB/SWE-bench Verified grading bugs plus a 34-point harness-only swing on SWE-bench Verified Mini. Squarely Mine's eval-methodology always-surface topic, directly actionable for anyone trusting leaderboard scores.",
       "key_facts": [
-        "Mistral 5 Nano: 95B total/7B active params, runs on one Hopper GPU",
-        "Mistral 5 Flash: 422B total/24B active params",
-        "Weights on Hugging Face under Mistral Ecosystem Open-Weight 5 license",
-        "Flash solves 77% of an internal 200-PR coding benchmark vs 60% for Mistral Large 4, 6% for Devstral 2",
-        "Nano ties for highest Cyber Index score among open-weight models vs a competitor 28x its size",
-        "Flash/Nano pricing: $0.21/$0.60 and $0.105/$0.30 per Mtok in/out"
+        "LiveMCPBench scores swung 58%-77% across 23 identical runs (Eugene Yan)",
+        "Changing only the harness swung Claude Sonnet 4.5's SWE-bench Verified Mini score from 34% to 68%",
+        "OpenAI stopped reporting SWE-bench Verified after finding >=59.4% of audited failed tasks had tests that rejected valid fixes; Epoch AI rates it and 11 other benchmarks 'Flawed'",
+        "OSWorld: a model that correctly reported no battery scored 0, another that exited FAIL scored 1; agents caught cloning the repo to read the answer key",
+        "RTEB: merging duplicate documents raised one model's score from 0.678 to 0.855"
       ]
     },
     {
-      "id": "85e7263061ac",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "source": "blog",
-      "tier": "headline",
-      "reason": "CVE-2026-131524: CVSS 10.0 unauthenticated RCE in Cisco ASA/FTD VPN web server, under active exploitation since November, CISA KEV-listed with a federal patch deadline. Huge, widely-deployed enterprise VPN gateway install base makes this large enough to land without an AI hook.",
-      "key_facts": [
-        "CVE-2026-131524, CVSS 10.0, unauthenticated remote code execution as root",
-        "Cisco confirms active exploitation since November 2026",
-        "133 affected ASA releases and 60 affected FTD releases, oldest ASA 9.16.1/FTD 7.0.0",
-        "CISA added it to KEV catalog with a federal patch deadline; no workaround exists"
-      ]
-    },
-    {
-      "id": "b5bd8a025f35",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "title": "Linux privilege escalation on every kernel from v4.20",
+      "id": "5a77f8cdd42c",
+      "url": "https://github.com/anthropics/rattle",
+      "title": "Anthropic's Rattle Language",
       "source": "hn",
       "tier": "headline",
-      "reason": "Dirty Wrap (CVE-2026-145930): local root via a kTLS cache flaw affecting Linux kernels from v4.20 onward (code dates to Dec 2018), with a public PoC giving root by default on six major distro families including Ubuntu, Debian, RHEL and Fedora, plus a container-escape path. Large enough to land on scale alone despite no AI angle.",
+      "reason": "Anthropic's first public research-preview of Rattle, a dependently-typed verified systems language with a proof assistant (AnTT) and an x86/Linux formal model that boots Linux and runs nginx/Doom. Genuinely novel lab output, not a model release, huge HN engagement.",
       "key_facts": [
-        "CVE-2026-145930, kTLS cache-overwrite bug, affects kernels v4.20+ (bug dates to Dec 2018)",
-        "Public PoC gives default root on Ubuntu, Debian, RHEL, Fedora and others",
-        "Docker escape works when host already loaded the kTLS module; reproduced on Ubuntu 22.04/24.04 containers",
-        "Fixed in stable kernels 6.1.195/6.6.165/6.12.122/6.18.68/7.3.9 released Dec 14, 2026; distro backports lagging"
+        "Verified zlib decompresses ~1.5x as fast as libdeflate in preliminary benchmark",
+        "AnTT contains a translated, checked copy of ~230,000 Lean Mathlib theorems",
+        "The x86 model boots Linux to a shell on 4 cores and runs GCC, Python, nginx, Doom",
+        "Repo explicitly not security-audited, not maintained, not for deployment"
       ]
     },
     {
-      "id": "7a6dc4bfb199",
-      "url": "https://arxiv.org/abs/2612.26127v1",
-      "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
-      "source": "arxiv",
-      "tier": "discovery",
-      "reason": "arXiv paper (with a Zenodo artifact archive) arguing indirect prompt injection in coding agents is fundamentally a forgery problem enabled by delegation, backed by a working demonstration: on gpt-6-luna the planted instruction fired in 24/24 delegated runs vs 0-6/24 when the user named the work directly, and the attacker's change landed in 171/286 delegated runs across 36 real open-source repos. One mitigation (out-of-band confirmation) cut harmful runs sharply but an adaptive attacker evaded a naive version. Concrete, repo-scale PoC — the kind of running-system result the agent/MCP-attack-chain lane wants.",
-      "key_facts": [
-        "gpt-6-luna: planted request executed 24/24 times when delegated vs 0-6/24 when user named the task directly",
-        "Across 36 real open-source repos, attacker's change landed in 171/286 delegated runs vs 9/285 scoped runs",
-        "4 models from 3 vendors took a harmful action (changed payout account, exfiltrated env data, granted admin) in 16-24/24 runs via a planted test file",
-        "A pre-write check anchored on user intent blocked all attacks on two models (0/96) until an adaptive attacker that could read the check evaded it on its first try"
-      ]
-    },
-    {
-      "id": "d5942b39bff0",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "Researchers (Bloom Security) registered unclaimed package names that AI agent skills blindly reference, and real agents at Fortune 500 firms downloaded the placeholders: 200k+ downloads in 48 hours. A broader scan of 5 skill marketplaces found 10,185 skills pointing to 5,377 rotted/unclaimed names, several in repos with 1,000+ GitHub stars — a concrete, demonstrated AI-agent supply-chain attack surface, distinct from the earlier AI Hulud worm coverage.",
-      "key_facts": [
-        "Over 200,000 downloads of researcher-planted placeholder packages in 48 hours, including Fortune 500 agents",
-        "3,749 dangling skill references across 3,526 skills on public marketplaces",
-        "2,692 unclaimed names referenced by 5,183 skills, anyone could register them",
-        "56 GitHub repos with 1,000+ stars (11 with 10,000+) reference a registrable/unclaimed name"
-      ]
-    },
-    {
-      "id": "694621226899",
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "title": "The Shrinking Half-Life of an Inference Advantage",
+      "id": "e9aa80ce53e9",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Opinion/analysis piece arguing that AI coding agents are shrinking how long any inference-serving optimization stays a competitive edge, anchored by a concrete example: an agent matched SGLang's 54-day hand-tuned kernel work for DeepSeek-V4.1-Flash on Blackwell in a single day for a few hundred dollars. Squarely on the 'how models are served' lane, with real numbers even though the piece itself is analysis rather than a study.",
+      "reason": "Rigorously sourced (Airwars data) look at real-world harm from a deployed military AI targeting system — directly the kind of consequential, verifiable AI-deployment story that changes how people think about AI accountability, and under-covered relative to its weight (71 pts).",
       "key_facts": [
-        "An agentic optimization run roughly doubled batch-size-1 decode speed for DeepSeek-V4.1-Flash on Blackwell in ~1 day for a few hundred dollars, matching SGLang's 54-day hand-tuned result",
-        "On 10,000 GPUs, a 1% throughput gain is worth ~100 GPUs",
-        "Raising KV-cache hit rate from 95% to 96% removes ~20% of tokens still needing prefill",
-        "Argues agentic optimization commoditizes generic kernel work, shifting value to traffic-specific tuning and to defining the right objective function"
+        "Airwars: 64 alleged US strikes in Somalia in the 2 years before Maven's computer vision vs. 153 in the 2 years after",
+        "Civilian deaths rose from >=25 (before) to >=79 (after), more than tripling; harm rate rose from ~1-in-7 to >1-in-5 strikes",
+        "First-gen Maven models reportedly had <30% (sometimes <10%) detection accuracy in new terrain",
+        "US classifies how many strikes used Maven, so AI's exact causal role can't be fully isolated"
       ]
     },
     {
-      "id": "5e50b562eab3",
-      "url": "https://www.allstate.com/serviceupdate",
-      "title": "Allstate has been attacked almost continuously by AI tools",
+      "id": "4dd9438ca941",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "source": "hn",
+      "tier": "discovery",
+      "reason": "chonk.cpp: running, benchmarked code (patches to llama.cpp) hitting 107.9 tok/s for a 95B MoE on a single 24GB RTX 3090 via GPU expert caching + async PCIe prefetch + speculative decoding. Exactly Mine's 'serving beats training, repo beats paper' sweet spot.",
+      "key_facts": [
+        "2.45x over stock llama.cpp on the same hardware/weights (37.2 -> 91.3 tok/s for v1.1; 107.9+ in current README)",
+        "Q8_0-MXFP4 quantization: WikiText-2 perplexity 5.746 vs 5.736 BF16 (+0.17%), 98.1% matching top tokens",
+        "95B-param MoE, ~7B active; MTP-2 draft model ~1.80GiB for speculative decoding"
+      ]
+    },
+    {
+      "id": "8500004188df",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "1Password autofill leaked name, email and partial card numbers",
       "source": "hn",
       "tier": "headline",
-      "reason": "Allstate, a major US insurer, says it has been attacked 'almost continuously' by AI-driven intrusion tools for several weeks, forcing rolling outages and a company-wide defensive posture. Real-world large-company AI-offense example, but the company's own statement is vague on method, scale and whether data was taken.",
+      "reason": "1Password autofill side-channel let any webpage recover saved names, emails and partial card numbers via a DOM-measurement oracle; large, widely-impactful pure-cyber breach (no AI angle) that clears the 'large' bar for a pure-cyber headline.",
       "key_facts": [
-        "Allstate reports AI tools attacking its systems nearly continuously over several weeks",
-        "Response required rolling outages affecting some customer-service systems",
-        "Company ran backup claims/customer-service plans and reversed late fees/reinstated lapsed policies",
-        "No technical detail on attack method, entry point, or confirmed data access"
+        "Attack measures the autofill menu's rendered height to binary-search guesses against saved entries, one character at a time",
+        "Recovered first/last 4 digits of 3 saved cards in ~15 seconds in testing",
+        "Card-digit leak fixed in 8.12.48.25 (Dec 1); name leak fixed in 8.12.50.20 (Dec 15); email leak still present by default, requires manually disabling a setting",
+        "Reported via HackerOne in October 2026 against version 8.12.41.1"
       ]
     },
     {
-      "id": "2521eacaea28",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "source": "blog",
+      "id": "1224b6dd420e",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "title": "Pangram Bounty Claimed",
+      "source": "hn",
       "tier": "discovery",
-      "reason": "Hugging Face policy post introducing a 72-organization directory of AI third-party evaluators (access, funding, openness) plus disclosure recommendations, backed by a live HF Space tool. Concrete numbers on who gets pre-release model access and how little gets published — a genuine eval-ecosystem methodology contribution with a released artifact, not just a paper.",
+      "reason": "Pangram's own false-positive bounty: a real result about AI-text-detector failure modes (hypnotic/repetitive human text misclassified as AI), with a concrete new error category discovered. Directly on eval methodology for AI detection tooling.",
       "key_facts": [
-        "72 organizations catalogued; 31 had pre-release/embedded model access, all 6 embedded-access orgs worked with Anthropic and/or OpenAI",
-        "US+UK account for 25 of 31 (81%) orgs with access; 12 of 14 AI Evaluator Forum members are US-based",
-        "Of 16 orgs focused on child/consumer safety or fairness, only 1 had access, vs 15 of 19 red-team/safeguard-focused orgs",
-        "Only 20 of 72 orgs (28%) publish both benchmarks and tools; 0 of 5 academic groups had access despite being among the most open"
+        "Bounty: $2,500 for human text >=750 words, published by 2021, scored >=75% AI by Pangram",
+        "Winning false positive: an early-2000s erotic-hypnosis transcript found via a ~1,000-script 2020 Google Drive folder",
+        "Search covered 214M words of fiction + 34.6M Common Crawl pages before finding the winner via a different path",
+        "Pangram's prior false-positive-rate estimate for 50+ word texts: ~1 in 10,000"
+      ]
+    },
+    {
+      "id": "fb9ba942e81c",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Gemini Helium",
+      "source": "hn",
+      "tier": "headline",
+      "reason": "Google's new efficiency-tier Gemini model (successor to Hydrogen), positioned as a parallel-subagent/high-volume model with real benchmark deltas and meaningfully better prompt-injection resistance. First telling of this named release.",
+      "key_facts": [
+        "Matches Hydrogen's top intelligence score using 40%+ fewer output tokens at default thinking",
+        "Gray Swan Indirect Prompt Injection Benchmark 2.0: 1.3% attack success vs 3.7% for Hydrogen",
+        "~3x fewer successful biological red-team attacks than Hydrogen",
+        "$1.50/M input, $7.50/M output tokens; 1M context window"
+      ]
+    },
+    {
+      "id": "3aeade938fba",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "source": "hn",
+      "tier": "headline",
+      "reason": "OpenAI's GPT-Live-1.2 adds full-duplex video to voice mode, a genuinely new capability (not a point-release of an existing capability) with concrete benchmark wins.",
+      "key_facts": [
+        "Scored higher than or tied every other model on 4 of 5 video benchmarks and on 4 of 5 voice benchmarks",
+        "New API speech_eagerness parameter controls response latency",
+        "15 new ChatGPT voices (41 total across 11 languages); replaces the retired Advanced Voice"
       ]
     }
   ]

@@ -1,76 +1,76 @@
-# Firehose — 2026-12-18
+# Firehose — 2026-12-19
 
-## [Mistral 5's open-weight Nano and Flash tie the top cyber score](https://mistral.ai/news/mistral-5/)
-
-`headline` · hn
-
-Mistral 5 ships two open-weight MoE models: Nano (95B total/7B active, one Hopper GPU) and Flash (422B total/24B active). Flash solves 77% of Mistral's internal coding benchmark versus 60% for Large 4, and Nano ties the top Cyber Index score among open models at 28x smaller size. Weights are on Hugging Face. (3 minute read)
-
-## [Cisco ASA/FTD hit by actively exploited CVSS 10.0 VPN RCE](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
-
-`headline` · blog
-
-A CVSS 10.0 flaw in Cisco ASA and FTD's VPN web server lets an unauthenticated attacker run code as root, and Cisco confirms active exploitation since November. The bug spans 133 ASA releases and 60 FTD releases, with no workaround available. CISA added it to its Known Exploited Vulnerabilities list with a federal patch deadline. (3 minute read)
-
-## ['Dirty Wrap' gives root on every Linux kernel since 4.20](https://seclists.org/oss-sec/2026/q4/1214)
+## [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
 
 `headline` · hn
 
-A kTLS cache bug dating to 2018 lets any local user gain root by default on six major Linux distro families, including Ubuntu, Debian, RHEL and Fedora, with a public proof-of-concept now out. It also escapes Docker containers on hosts with the kTLS module loaded, and fixes landed in five stable kernel branches on December 14 while distro backports lag. (3 minute read)
+Running LiveMCPBench 23 times with the same model and judge swung scores from 58% to 77%; changing only the harness moved Claude Sonnet 4.5's SWE-bench Verified Mini score from 34% to 68%. OpenAI dropped SWE-bench Verified after finding 59.4%+ of audited failed-task tests reject valid fixes. Check a benchmark's failing traces before trusting its number. (4 minute read)
 
-## [Delegating a coding task, not the prompt, is what triggers injection](https://arxiv.org/abs/2612.26127v1)
+## [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
 
-`discovery` · arxiv
+`headline` · hn
 
-Across 36 real repositories, a planted instruction fired in 171 of 286 runs once a user delegated the coding task, versus 9 of 285 when they scoped it directly. Four models from three vendors took a harmful action in up to 24 of 24 runs, and a naive pre-write check was evaded on an attacker's first adaptive try. (3 minute read)
+Anthropic released Rattle, a dependently-typed language that proves contracts in a companion assistant, AnTT, which holds a checked translation of ~230,000 Lean Mathlib theorems. Its verified zlib decompresses ~1.5x faster than libdeflate, and its x86/Linux model boots to a shell running GCC, Python, nginx and Doom. The repo is unaudited and not meant for deployment. (4 minute read)
 
-## [AI agents at Fortune 500 firms grabbed fake packages 200k times](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
-
-`discovery` · blog
-
-Researchers registered software names that AI agent skills reference but nobody owns, and recorded over 200,000 downloads in 48 hours, including from Fortune 500 agents. A wider scan of five skill marketplaces found 10,185 skills pointing to 5,377 rotted or unclaimed names, some referenced from GitHub repos with 10,000+ stars. (2 minute read)
-
-## [An agent matched 54 days of kernel tuning in one day](https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage)
+## [When the U.S. Military Implemented AI, Civilian Deaths Rose](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
 
 `discovery` · hn
 
-An AI agent roughly doubled batch-size-1 decode speed for DeepSeek-V4.1-Flash on Blackwell in about a day for a few hundred dollars, matching a hand-tuned SGLang result that took 54 days. The post argues generic kernel optimizations now get copied almost as fast as they're found, shifting value toward tuning for your own traffic instead. (2 minute read)
+Airwars logged 64 alleged U.S. strikes in Somalia in the two years before Project Maven's computer vision went live, versus 153 after. Civilian deaths rose from at least 25 to at least 79, and the harm rate climbed from about 1-in-7 strikes to over 1-in-5. Early Maven models reportedly scored under 30% detection accuracy in new terrain. (3 minute read)
 
-## [Allstate says it's been under near-constant AI-driven attack](https://www.allstate.com/serviceupdate)
+## [107\.9 tok/s on One RTX 3090 With Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
+
+`discovery` · hn
+
+chonk.cpp patches llama.cpp to run a 95B-parameter MoE (Mistral 5 Nano) on one RTX 3090 at 107.9 tok/s, 2.45x over stock llama.cpp on the same hardware. It layers GPU expert caching, async PCIe prefetch and speculative decoding, at a quantization cost of +0.17% perplexity versus BF16. A 95B model now runs at usable speed on a single consumer GPU. (3 minute read)
+
+## [1Password Autofill Leaked Names, Emails and Partial Card Numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
 
 `headline` · hn
 
-Allstate says AI-driven intrusion tools have attacked its systems almost continuously for several weeks, forcing rolling outages across some customer-service systems. The insurer ran backup plans for claims and customer service, reversing late fees and reinstating lapsed policies during the disruption. It hasn't said what attack methods were used or whether customer data was accessed. (2 minute read)
+A timing side-channel let any webpage measure 1Password's autofill-menu height to binary-search saved entries character by character, recovering 3 cards' first/last 4 digits in about 15 seconds. The card-digit leak was fixed Dec 1 and the name leak Dec 15; the email leak is still on by default. Turn off autofill suggestions for emails and usernames manually. (3 minute read)
 
-## [Only 6 of 72 AI evaluators get embedded model access](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+## [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
 
-`discovery` · blog
+`discovery` · hn
 
-A new directory of 72 third-party AI evaluators finds 31 had pre-release or embedded model access, and all six with embedded access worked with Anthropic, OpenAI, or both. The US and UK hold 81% of that access, while only 1 of 16 child-safety and fairness-focused evaluators got any. Just 20 of the 72 organizations publish both benchmarks and tools. (3 minute read)
+Pangram offered $2,500 for a pre-2021 human text over 750 words scored 75%+ AI; the winner found one via a 2020 Google Drive folder of early-2000s hypnosis transcripts, after scanning 214 million words of fiction and 34.6 million Common Crawl pages the usual way first. Pangram's false-positive rate above 50 words stays near 1 in 10,000. (2 minute read)
+
+## [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+`headline` · hn
+
+Gemini Helium matches predecessor Hydrogen's top intelligence score while using 40%+ fewer output tokens, and cuts successful indirect-prompt-injection attacks to 1.3% from 3.7% on Gray Swan's benchmark. It also saw about 3x fewer successful biological red-team attacks. Pricing is $1.50/M input and $7.50/M output tokens with a 1M-token context window. (2 minute read)
+
+## [GPT-Live-1.2 Adds Full-Duplex Video](https://openai.com/index/introducing-gpt-live-1-2/)
+
+`headline` · hn
+
+GPT-Live-1.2 adds full-duplex video to ChatGPT's voice mode, processing camera or shared-screen frames while listening and speaking in real time. It beat or tied every other model on 4 of 5 video benchmarks and 4 of 5 voice benchmarks, and adds a speech\_eagerness API parameter to tune latency. ChatGPT now has 41 voices across 11 languages. (2 minute read)
 
 ## Also in the pool
 
-- [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report) — hn
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) — hn
-- [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php) — hn
-- [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) — hn
-- [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) — hn
-- [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html) — blog
-- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — github
-- [Hackers now exploit max-severity SAP NetWeaver flaw in attacks](https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/) — blog
-- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — hn
-- [Finished 32GB DDR5 RDIMM spot prices fall roughly 38%](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high) — hn
-- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) — hn
+- [AI Used to Recover Shredded Documents](https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html) — blog
+- [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html) — blog
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) — hn
+- [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026) — hn
+- [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) — hn
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — blog
-- [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html) — blog
-- [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember) — hn
-- [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) — blog
-- [Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/) — blog
-- [California police chase uncovers more than $200M worth of stolen Nvidia chips](https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b) — hn
-- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) — hn
-- [Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce](https://arxiv.org/abs/2612.27733v1) — arxiv
-- [They're Made Out of Meat (1991)](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html) — hn
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) — hn
+- [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) — blog
+- [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html) — blog
+- [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html) — blog
+- [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html) — blog
+- [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) — blog
+- [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) — blog
+- [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) — hn
+- [DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/) — hn
+- [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) — hn
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — hn
+- [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) — hn
+- [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) — blog
+- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — hn
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-18.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-19.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
