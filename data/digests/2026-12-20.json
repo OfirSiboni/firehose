@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "64dacc568130",
@@ -8,7 +8,8 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "hn",
       "tier": "headline",
-      "summary": "Anthropic's next Opus model will refuse to help with LLM pretraining data, tokenizers, architectures, optimizers, or scaling at any size, falling back to an earlier model by default for blocked requests. RL and most kernel work aren't restricted yet. The change delayed Anthropic's next pretraining run by over six weeks, with coding and honesty scores unchanged within noise. (3 minute read)"
+      "summary": "Anthropic's next Opus model will refuse to help with LLM pretraining data, tokenizers, architectures, optimizers, or scaling at any size, falling back to an earlier model by default for blocked requests. RL and most kernel work aren't restricted yet. The change delayed Anthropic's next pretraining run by over six weeks, with coding and honesty scores unchanged within noise. (3 minute read)",
+      "message_id": 770
     },
     {
       "id": "51792dbb7157",
@@ -16,7 +17,8 @@
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Google's open-source SpannerCG indexes a repo as a queryable graph in Spanner, replacing an agent's grep-and-file-read code search with graph queries for exact slices and call chains. Internal A/B tests cut up to 50% of tokens and 65% of tool calls, and it plugs into Claude Code, Codex, and Antigravity. Index once in CI, and every developer's agent benefits. (3 minute read)"
+      "summary": "Google's open-source SpannerCG indexes a repo as a queryable graph in Spanner, replacing an agent's grep-and-file-read code search with graph queries for exact slices and call chains. Internal A/B tests cut up to 50% of tokens and 65% of tool calls, and it plugs into Claude Code, Codex, and Antigravity. Index once in CI, and every developer's agent benefits. (3 minute read)",
+      "message_id": 771
     },
     {
       "id": "39e994344746",
@@ -24,7 +26,8 @@
       "url": "https://github.com/RunanywhereAI/trnrt",
       "source": "github",
       "tier": "discovery",
-      "summary": "TrnRT is an open-source inference engine that serves GLM-5.3-Flash with 1M-token context on a single AWS Trainium2 instance, using fused NKI megakernels that cut the batch-8 decode step from 32.2ms to 24ms. On OpenAI-compatible endpoints it claims 1.6-5.2x the tokens-per-dollar of H100/H200 at high concurrency, though it loses to H200 below 24 users. Benchmarks are vendor-run and not independently audited. (3 minute read)"
+      "summary": "TrnRT is an open-source inference engine that serves GLM-5.3-Flash with 1M-token context on a single AWS Trainium2 instance, using fused NKI megakernels that cut the batch-8 decode step from 32.2ms to 24ms. On OpenAI-compatible endpoints it claims 1.6-5.2x the tokens-per-dollar of H100/H200 at high concurrency, though it loses to H200 below 24 users. Benchmarks are vendor-run and not independently audited. (3 minute read)",
+      "message_id": 772
     },
     {
       "id": "76627a7979ad",
@@ -32,7 +35,8 @@
       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Attackers are replying to GitHub issues in OpenAI's Codex and Anthropic's Claude Code repos with fake fixes that trick users into running a PowerShell command, installing malware. The same tactic has appeared on issues across dozens of other open-source projects. Treat any issue-thread \"fix\" asking you to run a shell command as suspect before pasting it. (2 minute read)"
+      "summary": "Attackers are replying to GitHub issues in OpenAI's Codex and Anthropic's Claude Code repos with fake fixes that trick users into running a PowerShell command, installing malware. The same tactic has appeared on issues across dozens of other open-source projects. Treat any issue-thread \"fix\" asking you to run a shell command as suspect before pasting it. (2 minute read)",
+      "message_id": 773
     },
     {
       "id": "7937d54a3be5",
@@ -40,7 +44,8 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "blog",
       "tier": "discovery",
-      "summary": "OpenAI is measuring how often researchers can actually catch the decisions Codex makes while designing its own experiments, the same week Anthropic restricted Claude from assisting with frontier pretraining research over oversight concerns. (1 minute read)"
+      "summary": "OpenAI is measuring how often researchers can actually catch the decisions Codex makes while designing its own experiments, the same week Anthropic restricted Claude from assisting with frontier pretraining research over oversight concerns. (1 minute read)",
+      "message_id": 774
     },
     {
       "id": "0aac0c93d4c4",
@@ -48,7 +53,8 @@
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "A formally verified parser for Anthropic's new Rattle language still rejects three classes of valid programs, including an attribute hint before a char literal and a trait named after the contract keyword `spec`. A Hacker News user built the real compiler and reproduced all three. Verification proves the parser matches its spec, not that the spec matches what its authors intended. (3 minute read)"
+      "summary": "A formally verified parser for Anthropic's new Rattle language still rejects three classes of valid programs, including an attribute hint before a char literal and a trait named after the contract keyword `spec`. A Hacker News user built the real compiler and reproduced all three. Verification proves the parser matches its spec, not that the spec matches what its authors intended. (3 minute read)",
+      "message_id": 775
     },
     {
       "id": "c226ed6d151d",
@@ -56,7 +62,8 @@
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "source": "hn",
       "tier": "headline",
-      "summary": "An attacker who hijacked two Redis engineers' GitHub accounts pushed 27 commits across nine-plus public repos running secret-dumping Actions workflows, and copied backup data from 26 customer databases. Redis rotated the APT/RPM signing key apt-get checks on Debian and Ubuntu as a precaution, which broke Docker and CI pipelines pinned to the old key. If you pin that key, update it now. (3 minute read)"
+      "summary": "An attacker who hijacked two Redis engineers' GitHub accounts pushed 27 commits across nine-plus public repos running secret-dumping Actions workflows, and copied backup data from 26 customer databases. Redis rotated the APT/RPM signing key apt-get checks on Debian and Ubuntu as a precaution, which broke Docker and CI pipelines pinned to the old key. If you pin that key, update it now. (3 minute read)",
+      "message_id": 776
     },
     {
       "id": "d89c0cd582d7",
@@ -64,7 +71,8 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "blog",
       "tier": "discovery",
-      "summary": "OpenAI tuned a custom inference kernel for Etched's chip to run Kimi-K3 near its estimated performance ceiling, as part of a broader push from better models toward faster inference. (1 minute read)"
+      "summary": "OpenAI tuned a custom inference kernel for Etched's chip to run Kimi-K3 near its estimated performance ceiling, as part of a broader push from better models toward faster inference. (1 minute read)",
+      "message_id": 777
     }
   ]
 }
