@@ -32,15 +32,15 @@ Weighting notes:
 
 ## Learned (regenerated weekly from labels — edit freely, it will be overwritten)
 
-- Arxiv is 0-for-34 across every sub-topic seen (serving/KV-cache,
+- Arxiv is 0-for-36 across every sub-topic seen (serving/KV-cache,
   agent-safety research, benchmark critique, local-vs-frontier economics,
-  robotics scaling laws, cyber evals), including both explicit downvotes
-  (KV-cache sink-suppression, prefill/decode quantization splitting) — and
-  those two land squarely on the inference-serving sub-topic Mine marks as
-  always-surface. This overrides the Mine always-surface topics (inference
-  infra, eval methodology) when the item is a bare arxiv listing — only
-  surface arxiv work if it comes with a repo/running system, not the paper
-  alone.
+  robotics scaling laws, cyber evals, prompt-injection triggers), including
+  both explicit downvotes (KV-cache sink-suppression, prefill/decode
+  quantization splitting) — and those two land squarely on the
+  inference-serving sub-topic Mine marks as always-surface. This overrides
+  the Mine always-surface topics (inference infra, eval methodology) when
+  the item is a bare arxiv listing — only surface arxiv work if it comes
+  with a repo/running system, not the paper alone.
 - A category's first "breakout" story is accepted, but any entrant that
   follows into an already-covered category is dead: the "Jev" decision-model
   wave is 8-for-8 rejected follow-ons (Jevals, the JEV-vs-rubric-judges
@@ -75,19 +75,40 @@ Weighting notes:
   AMD-kernel-porting demo, and Mythos 5.2 reaching GovCloud) — unlike
   Opus/Sonnet/Haiku, Fable/Mythos doesn't break through even on first
   telling, so skip the line entirely unless a specific post carries a hard
-  benchmark or security result on its own.
+  benchmark or security result on its own. The same first-telling pass has
+  never actually worked for Google or Mistral: every Gemini-branded story
+  (3.8 TTS, 4 Argon x2, 4 Carbon, 4 Neon, Titanium, Helium, the "+chem
+  tools" demo, agents breaking containment) is 0-for-9, and every
+  Mistral-branded story (Large 4 told three ways, Voxtral 3, Mistral 5's
+  cyber-score tie, a Mistral 5 Nano tok/s post) is 0-for-6 — including
+  tellings that carry a hard cyber-benchmark or safety number that would
+  otherwise qualify under Mine's AI x cyber line. Treat Gemini/Mistral
+  coverage as needing a materially stronger, standalone result than
+  Opus/GPT-6/Xiaomi coverage does, not just a fresh angle on the same
+  release.
 - A recurring named cyber incident/tool saga goes stale fast and stays dead
   even when new coverage adds hard numbers: the ARTEX AI-pentest-tool story
-  is 0-for-8 ignored over eight weeks (Oct 13 - Dec 6, with no new entrant
-  in the week since), spanning both blog and HN, from the first Korean-bank
-  breach report through an FBI warning, a CISA naming, a researcher RCE, a
-  honeypot writeup, and a "takedown backfired" follow-up — none of it landed
-  despite sitting squarely in Mine's AI x cyber always-surface lane. The
-  Judge's own stored reason on the ARTEX GitHub repo calls it "extremely
-  saturated after four straight days of coverage"; treat any new ARTEX (or
-  similarly-named recurring tool/actor) story past its first one or two
-  tellings as saturated noise, not a fresh always-surface item, even when it
-  leads with a new victim count or agency statement.
+  is 0-for-9 ignored over nine-plus weeks (Oct 12 - Dec 17), spanning both
+  blog and HN, from the first Korean-bank breach report through an FBI
+  warning, a CISA naming, a researcher RCE, a honeypot writeup, a "takedown
+  backfired" follow-up, and a later "clones breach 81 US gov't servers"
+  story — none of it landed despite sitting squarely in Mine's AI x cyber
+  always-surface lane. The Judge's own stored reason on the ARTEX GitHub
+  repo calls it "extremely saturated after four straight days of coverage";
+  treat any new ARTEX (or similarly-named recurring tool/actor) story past
+  its first one or two tellings as saturated noise, not a fresh
+  always-surface item, even when it leads with a new victim count or agency
+  statement. The same saturation shows up by story-shape rather than name:
+  "the MCP ecosystem/a specific MCP server is insecure" stories are 0-for-10
+  (a 15,465-server ecosystem scan, OpenCode/hosting-provider/Zotero server
+  compromises, a 23% tool-poisoning rate, an OAuth redirect flaw, Notion's
+  MCP hiding upsell prompts, a coding agent's anti-MCP stance, a
+  wrong-source-citation fix) even though Mine explicitly calls for
+  "agent/MCP attack chains with a working PoC." What does land is the
+  opposite framing — an MCP server that hands an agent a genuinely new
+  capability — which is 2-for-2 (reverse-engineering almost anything, full
+  x64dbg control). The differentiator is capability-unlock vs.
+  vulnerability-report, not whether MCP/agents are nominally involved.
 - Company-as-subject stories — legal/regulatory process (lawsuits, court
   rulings, arrests, agency orders, political appointments, export-control
   moves) and corporate-finance news (funding rounds, M&A talk, IPO filings,
