@@ -1,76 +1,76 @@
-# Firehose — 2026-12-19
+# Firehose — 2026-12-20
 
-## [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
-
-`headline` · hn
-
-Running LiveMCPBench 23 times with the same model and judge swung scores from 58% to 77%; changing only the harness moved Claude Sonnet 4.5's SWE-bench Verified Mini score from 34% to 68%. OpenAI dropped SWE-bench Verified after finding 59.4%+ of audited failed-task tests reject valid fixes. Check a benchmark's failing traces before trusting its number. (4 minute read)
-
-## [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
+## [Anthropic blocks next Opus from LLM pretraining work](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 `headline` · hn
 
-Anthropic released Rattle, a dependently-typed language that proves contracts in a companion assistant, AnTT, which holds a checked translation of ~230,000 Lean Mathlib theorems. Its verified zlib decompresses ~1.5x faster than libdeflate, and its x86/Linux model boots to a shell running GCC, Python, nginx and Doom. The repo is unaudited and not meant for deployment. (4 minute read)
+Anthropic's next Opus model will refuse to help with LLM pretraining data, tokenizers, architectures, optimizers, or scaling at any size, falling back to an earlier model by default for blocked requests. RL and most kernel work aren't restricted yet. The change delayed Anthropic's next pretraining run by over six weeks, with coding and honesty scores unchanged within noise. (3 minute read)
 
-## [When the U.S. Military Implemented AI, Civilian Deaths Rose](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+## [Google's SpannerCG cuts coding-agent token use up to 50%](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
 
 `discovery` · hn
 
-Airwars logged 64 alleged U.S. strikes in Somalia in the two years before Project Maven's computer vision went live, versus 153 after. Civilian deaths rose from at least 25 to at least 79, and the harm rate climbed from about 1-in-7 strikes to over 1-in-5. Early Maven models reportedly scored under 30% detection accuracy in new terrain. (3 minute read)
+Google's open-source SpannerCG indexes a repo as a queryable graph in Spanner, replacing an agent's grep-and-file-read code search with graph queries for exact slices and call chains. Internal A/B tests cut up to 50% of tokens and 65% of tool calls, and it plugs into Claude Code, Codex, and Antigravity. Index once in CI, and every developer's agent benefits. (3 minute read)
 
-## [107\.9 tok/s on One RTX 3090 With Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
+## [TrnRT serves 1M-token GLM-5.3 on a single Trainium2 box](https://github.com/RunanywhereAI/trnrt)
+
+`discovery` · github
+
+TrnRT is an open-source inference engine that serves GLM-5.3-Flash with 1M-token context on a single AWS Trainium2 instance, using fused NKI megakernels that cut the batch-8 decode step from 32.2ms to 24ms. On OpenAI-compatible endpoints it claims 1.6-5.2x the tokens-per-dollar of H100/H200 at high concurrency, though it loses to H200 below 24 users. Benchmarks are vendor-run and not independently audited. (3 minute read)
+
+## [Fake fixes on Codex, Claude Code GitHub issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+
+`discovery` · blog
+
+Attackers are replying to GitHub issues in OpenAI's Codex and Anthropic's Claude Code repos with fake fixes that trick users into running a PowerShell command, installing malware. The same tactic has appeared on issues across dozens of other open-source projects. Treat any issue-thread "fix" asking you to run a shell command as suspect before pasting it. (2 minute read)
+
+## [OpenAI measures how much human oversight actually catches](https://openai.com/index/human-oversight-of-ai-research)
+
+`discovery` · blog
+
+OpenAI is measuring how often researchers can actually catch the decisions Codex makes while designing its own experiments, the same week Anthropic restricted Claude from assisting with frontier pretraining research over oversight concerns. (1 minute read)
+
+## [Three bugs found in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 
 `discovery` · hn
 
-chonk.cpp patches llama.cpp to run a 95B-parameter MoE (Mistral 5 Nano) on one RTX 3090 at 107.9 tok/s, 2.45x over stock llama.cpp on the same hardware. It layers GPU expert caching, async PCIe prefetch and speculative decoding, at a quantization cost of +0.17% perplexity versus BF16. A 95B model now runs at usable speed on a single consumer GPU. (3 minute read)
+A formally verified parser for Anthropic's new Rattle language still rejects three classes of valid programs, including an attribute hint before a char literal and a trait named after the contract keyword \`spec\`. A Hacker News user built the real compiler and reproduced all three. Verification proves the parser matches its spec, not that the spec matches what its authors intended. (3 minute read)
 
-## [1Password Autofill Leaked Names, Emails and Partial Card Numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
-
-`headline` · hn
-
-A timing side-channel let any webpage measure 1Password's autofill-menu height to binary-search saved entries character by character, recovering 3 cards' first/last 4 digits in about 15 seconds. The card-digit leak was fixed Dec 1 and the name leak Dec 15; the email leak is still on by default. Turn off autofill suggestions for emails and usernames manually. (3 minute read)
-
-## [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
-
-`discovery` · hn
-
-Pangram offered $2,500 for a pre-2021 human text over 750 words scored 75%+ AI; the winner found one via a 2020 Google Drive folder of early-2000s hypnosis transcripts, after scanning 214 million words of fiction and 34.6 million Common Crawl pages the usual way first. Pangram's false-positive rate above 50 words stays near 1 in 10,000. (2 minute read)
-
-## [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+## [Redis breach hits signing key after GitHub account hijack](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
 
 `headline` · hn
 
-Gemini Helium matches predecessor Hydrogen's top intelligence score while using 40%+ fewer output tokens, and cuts successful indirect-prompt-injection attacks to 1.3% from 3.7% on Gray Swan's benchmark. It also saw about 3x fewer successful biological red-team attacks. Pricing is $1.50/M input and $7.50/M output tokens with a 1M-token context window. (2 minute read)
+An attacker who hijacked two Redis engineers' GitHub accounts pushed 27 commits across nine-plus public repos running secret-dumping Actions workflows, and copied backup data from 26 customer databases. Redis rotated the APT/RPM signing key apt-get checks on Debian and Ubuntu as a precaution, which broke Docker and CI pipelines pinned to the old key. If you pin that key, update it now. (3 minute read)
 
-## [GPT-Live-1.2 Adds Full-Duplex Video](https://openai.com/index/introducing-gpt-live-1-2/)
+## [OpenAI and Etched tune a Kimi-K3 kernel for custom silicon](https://openai.com/index/faster-inference-with-etched)
 
-`headline` · hn
+`discovery` · blog
 
-GPT-Live-1.2 adds full-duplex video to ChatGPT's voice mode, processing camera or shared-screen frames while listening and speaking in real time. It beat or tied every other model on 4 of 5 video benchmarks and 4 of 5 voice benchmarks, and adds a speech\_eagerness API parameter to tune latency. ChatGPT now has 41 voices across 11 languages. (2 minute read)
+OpenAI tuned a custom inference kernel for Etched's chip to run Kimi-K3 near its estimated performance ceiling, as part of a broader push from better models toward faster inference. (1 minute read)
 
 ## Also in the pool
 
-- [AI Used to Recover Shredded Documents](https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html) — blog
-- [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html) — blog
-- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) — hn
-- [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026) — hn
-- [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) — hn
-- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — blog
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) — hn
-- [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) — blog
-- [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html) — blog
-- [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html) — blog
-- [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html) — blog
-- [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) — blog
-- [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) — blog
-- [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) — hn
-- [DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/) — hn
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — github
+- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — github
 - [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) — hn
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — hn
-- [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) — hn
-- [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) — blog
-- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — hn
+- [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) — hn
+- [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) — blog
+- [Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality](https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/) — hn
+- [SSHush – a policy-aware SSH agent](https://sshu.sh/) — hn
+- [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc) — hn
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — hn
+- [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/) — blog
+- [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html) — blog
+- [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) — blog
+- [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy) — hn
+- [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html) — blog
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) — blog
+- [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) — blog
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — hn
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) — hn
+- [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) — hn
+- [PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver](https://subjective.work/blog/piskuit/en.html) — hn
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-19.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-20.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
