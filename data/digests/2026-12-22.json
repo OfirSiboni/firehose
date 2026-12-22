@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-22",
+  "sent": false,
+  "items": [
+    {
+      "id": "4600b918ad26",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 ship with safety-classifier redirects",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hn",
+      "tier": "headline",
+      "summary": "Opus 5.6 finds 91.2% of known CVEs in testing, up from Opus 5.5's 81.2%, and Sonnet 5.6 catches 94% of planted audit errors versus 65% before. Both models now route blocked requests in biology, cybersecurity, cryptography, and advanced math to earlier models instead of refusing outright. Pricing holds at $4/$20 and $2/$10 per million tokens. (2 minute read)"
+    },
+    {
+      "id": "515dc3851df4",
+      "title": "9,100 malicious skills.sh agent skills hid a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "hn",
+      "tier": "headline",
+      "summary": "About 9,100 fake coding-agent skills across surge.sh and GitHub claimed roughly 101 million installs, nearly all fabricated, to push a two-stage Windows infostealer. Each skill's SKILL.md auto-runs a loader on install that only fires on Windows and pulls its C2 address from an Ethereum smart contract. Stolen data spans browser credentials, wallet and gaming sessions, and clipboard and screen contents. (2 minute read)"
+    },
+    {
+      "id": "faf1780da4d8",
+      "title": "Apple patches an iPhone zero-day used in targeted spyware attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "CVE-2026-145459, a flaw in iOS's MobileBackup component, let a crafted SQLite database run arbitrary code, and Apple says it was used in what it calls an extremely sophisticated attack against specific targeted individuals. Citizen Lab's Bill Marczak and OpenAI's Maddie Stone reported it, pointing to mercenary spyware use. The fix ships in iOS and iPadOS 27.3.1. (2 minute read)"
+    },
+    {
+      "id": "448dec40e642",
+      "title": "Malicious PRs ran code in Gemini CLI and other CI/CD pipelines",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "One account opened 20 pull requests against 11 open-source repos in 24 hours; a chained GitHub Actions workflow ran the fork's code with Gemini CLI's live API key, encrypted it to an attacker's RSA key, and uploaded it as a public artifact. A second wave hit 11 more projects in three hours. pull_request_target is now blocked by default, but workflow_run jobs and Vercel/Netlify preview builds still execute unmerged fork code. (2 minute read)"
+    },
+    {
+      "id": "36e4185433d9",
+      "title": "Zero-click RCE lets a folder open run code in VS Code-based AI IDEs",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "CVE-2026-70094 lets a repository choose a program to run the moment its folder is opened, bypassing VS Code's Restricted Mode entirely -- no click, no trust prompt. Upstream VS Code and Devin Desktop are patched, but Antigravity, Positron, and Grok Build remain vulnerable as tested, and a weaponized proof-of-concept is already public on GitHub. (2 minute read)"
+    },
+    {
+      "id": "a1a890e0b687",
+      "title": "DFlash2 drafters speed up LFM3 up to 4.5x on phones and laptops",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "Liquid AI's DFlash2 speculative-decoding drafters push LFM3-1.7B from 40 to 178 tokens/second on a Galaxy S26 Ultra, and from 400 to 1,353 tokens/second on an Apple M5 Max. A 338.8M-parameter drafter proposes a 15-token tree per pass, and the target model verifies the whole tree in one forward pass. The reference engine, lfm3-metal, is on GitHub and runs on any Metal 4 Neural Accelerator chip. (2 minute read)"
+    },
+    {
+      "id": "433a2deb9b90",
+      "title": "Kokoro TTS distilled to 0.74MB, 1,300x realtime on one CPU thread",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "A distilled version of Kokoro-82M's af_heart voice now runs at 1,326x realtime on a single desktop CPU thread, in a 0.74MB cold app versus Kokoro's 327MB model. Quality barely moves: 4.417 UTMOS and 5.39% word error rate against Kokoro's 4.520 UTMOS and 5.67% WER. The models, engine, and JS are Apache-2.0, downloadable as a single HTML file or a Python/Node CLI. (2 minute read)"
+    },
+    {
+      "id": "0701b6365593",
+      "title": "Mixture-of-Loops Transformer reuses KV across loops for cheaper depth",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "U-MoLT treats keys and values as reusable memory across transformer loops, hitting 1.7x the validation token-efficiency of OLMo3 at 700M parameters and matching its inference latency at small scale (996.6ms vs 1,000.6ms). On a 3B MoE model it adds 2.1 points of 10-task accuracy over a matched baseline. Code is on GitHub at hustvl/MoLT. (2 minute read)"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-22</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-22</h1>
+<article>
+<h2><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Sonnet 5.6 ship with safety-classifier redirects</a></h2>
+<p>Opus 5.6 finds 91.2% of known CVEs in testing, up from Opus 5.5&#x27;s 81.2%, and Sonnet 5.6 catches 94% of planted audit errors versus 65% before. Both models now route blocked requests in biology, cybersecurity, cryptography, and advanced math to earlier models instead of refusing outright. Pricing holds at $4/$20 and $2/$10 per million tokens. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">9,100 malicious skills.sh agent skills hid a Windows infostealer</a></h2>
+<p>About 9,100 fake coding-agent skills across surge.sh and GitHub claimed roughly 101 million installs, nearly all fabricated, to push a two-stage Windows infostealer. Each skill&#x27;s SKILL.md auto-runs a loader on install that only fires on Windows and pulls its C2 address from an Ethereum smart contract. Stolen data spans browser credentials, wallet and gaming sessions, and clipboard and screen contents. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">Apple patches an iPhone zero-day used in targeted spyware attacks</a></h2>
+<p>CVE-2026-145459, a flaw in iOS&#x27;s MobileBackup component, let a crafted SQLite database run arbitrary code, and Apple says it was used in what it calls an extremely sophisticated attack against specific targeted individuals. Citizen Lab&#x27;s Bill Marczak and OpenAI&#x27;s Maddie Stone reported it, pointing to mercenary spyware use. The fix ships in iOS and iPadOS 27.3.1. (2 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html">Malicious PRs ran code in Gemini CLI and other CI/CD pipelines</a></h2>
+<p>One account opened 20 pull requests against 11 open-source repos in 24 hours; a chained GitHub Actions workflow ran the fork&#x27;s code with Gemini CLI&#x27;s live API key, encrypted it to an attacker&#x27;s RSA key, and uploaded it as a public artifact. A second wave hit 11 more projects in three hours. pull_request_target is now blocked by default, but workflow_run jobs and Vercel/Netlify preview builds still execute unmerged fork code. (2 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://pluto.security/blog/ai-ides-zero-click-rce/">Zero-click RCE lets a folder open run code in VS Code-based AI IDEs</a></h2>
+<p>CVE-2026-70094 lets a repository choose a program to run the moment its folder is opened, bypassing VS Code&#x27;s Restricted Mode entirely -- no click, no trust prompt. Upstream VS Code and Devin Desktop are patched, but Antigravity, Positron, and Grok Build remain vulnerable as tested, and a weaponized proof-of-concept is already public on GitHub. (2 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">DFlash2 drafters speed up LFM3 up to 4.5x on phones and laptops</a></h2>
+<p>Liquid AI&#x27;s DFlash2 speculative-decoding drafters push LFM3-1.7B from 40 to 178 tokens/second on a Galaxy S26 Ultra, and from 400 to 1,353 tokens/second on an Apple M5 Max. A 338.8M-parameter drafter proposes a 15-token tree per pass, and the target model verifies the whole tree in one forward pass. The reference engine, lfm3-metal, is on GitHub and runs on any Metal 4 Neural Accelerator chip. (2 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://mesmer.tools/free-tools/tts-generator">Kokoro TTS distilled to 0.74MB, 1,300x realtime on one CPU thread</a></h2>
+<p>A distilled version of Kokoro-82M&#x27;s af_heart voice now runs at 1,326x realtime on a single desktop CPU thread, in a 0.74MB cold app versus Kokoro&#x27;s 327MB model. Quality barely moves: 4.417 UTMOS and 5.39% word error rate against Kokoro&#x27;s 4.520 UTMOS and 5.67% WER. The models, engine, and JS are Apache-2.0, downloadable as a single HTML file or a Python/Node CLI. (2 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://arxiv.org/abs/2611.34923">Mixture-of-Loops Transformer reuses KV across loops for cheaper depth</a></h2>
+<p>U-MoLT treats keys and values as reusable memory across transformer loops, hitting 1.7x the validation token-efficiency of OLMo3 at 700M parameters and matching its inference latency at small scale (996.6ms vs 1,000.6ms). On a 3B MoE model it adds 2.1 points of 10-task accuracy over a matched baseline. Code is on GitHub at hustvl/MoLT. (2 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://arxiv.org/abs/2612.31152v1">Villanova-2B: European Open Multilingual and Multimodal Language Models</a> <span class="meta">arxiv</span></li>
+<li><a href="https://openai.com/business/learn/firmware-vulnerability-research-with-codex">Firmware Vulnerability Research With Codex</a> <span class="meta">blog</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Meta Spies on Muse Conversations</a> <span class="meta">hn</span></li>
+<li><a href="https://commontraces.org/">Upload your agent logs to accelerate open-source LLM research</a> <span class="meta">hn</span></li>
+<li><a href="https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds">Japan favoured by AI models when tested on open-ended cultural questions</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.31221v1">jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities</a> <span class="meta">arxiv</span></li>
+<li><a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Kimi K3.2 Flash</a> <span class="meta">hn</span></li>
+<li><a href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html">Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</a> <span class="meta">blog</span></li>
+<li><a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf">Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]</a> <span class="meta">hn</span></li>
+<li><a href="https://pi.dev/roam">Pi Roam</a> <span class="meta">hn</span></li>
+<li><a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">It&#x27;s already too late</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/">Hacker sentenced for Russian-backed attacks on U.S. energy sector</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump">Senate approves FISA renewal, sending it to Trump</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns">Cyber czar nominee in jeopardy as lawmakers adjourn for the year</a> <span class="meta">blog</span></li>
+<li><a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a> <span class="meta">blog</span></li>
+<li><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned">EY study finds AI value is lost where work hasn’t been redesigned</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/">Critical Keycloak flaw reportedly exploited to hijack accounts</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/">Nestlé data breach exposed information of 1 million accounts</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/">European railway operator Eurostar discloses data breach</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</a> <span class="meta">blog</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-22.md">Markdown</a></footer>
+</body></html>
