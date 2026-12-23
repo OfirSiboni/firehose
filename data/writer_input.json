@@ -1,120 +1,117 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stories": [
     {
-      "id": "4600b918ad26",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "New flagship Opus/Sonnet 5.6 release: concrete gains (CVE Rediscovery 81.2%->91.2%, AutomationBench 27%->63%) plus new safety-classifier redirects in bio/cyber/crypto/pretraining research.",
-      "key_facts": [
-        "Opus 5.6 CVE Rediscovery 91.2% vs Opus 5.5's 81.2%",
-        "Opus 5.6 AutomationBench 1.5: 63.0% vs 27.0%",
-        "Sonnet 5.6 caught 94% of planted audit errors vs Sonnet 5.5's 65%",
-        "Safeguards classifiers redirect blocked requests in biology, cybersecurity, cryptography, advanced math, and (Opus 5.6 only) LLM pretraining research",
-        "Pricing unchanged: Opus 5.6 $4/$20 per Mtok, Sonnet 5.6 $2/$10 per Mtok"
-      ]
-    },
-    {
-      "id": "515dc3851df4",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "Large AI supply-chain attack: ~9,100 malicious skills.sh agent skills (3,778 on surge.sh, 5,327 across 448 GitHub '-kit' repos) claim ~101M fake installs, drop a two-stage Windows infostealer via EtherHiding C2.",
-      "key_facts": [
-        "~9,100 total malicious skills across surge.sh and GitHub",
-        "Claimed ~101 million installs, judged artificial by JFrog",
-        "SKILL.md auto-runs a loader on install; payload only triggers on Windows",
-        "Stage 2 infostealer steals browser creds, wallet/Steam/Roblox sessions, clipboard/screen",
-        "C2 address resolved via an Ethereum smart contract (EtherHiding)"
-      ]
-    },
-    {
-      "id": "448dec40e642",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "Concrete agent-tool supply-chain attack chain: malicious PRs ran code in CI/preview builds across Gemini CLI, Supabase, Excalidraw, tRPC, Node.js; one chain exfiltrated a GEMINI_API_KEY via a two-workflow bypass.",
-      "key_facts": [
-        "Account massimotest2028 opened 20 PRs against 11 repos in ~24h; code ran in 9 of 11",
-        "Gemini CLI: chained workflow ran fork code with GEMINI_API_KEY, encrypted it to attacker's RSA key, uploaded as public artifact",
-        "Second wave (nespresso2020): 14 PRs against 11 projects in 3 hours",
-        "Affects both GitHub Actions and Vercel/Netlify preview builds (some probing AWS creds from build memory/metadata)",
-        "GitHub disabled pull_request_target by default for public repos on Dec 2, but workflow_run and preview-build routes still bypass it"
-      ]
-    },
-    {
-      "id": "a1a890e0b687",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "Liquid AI's DFlash2 speculative-decoding drafters give measured 3-4.5x local-inference speedups on real phone/laptop hardware, with a runnable reference engine (lfm3-metal).",
-      "key_facts": [
-        "LFM3-1.7B: 178 tok/s vs 40 (4.5x) on Galaxy S26 Ultra; 1,353 vs 400 (3.4x) on Apple M5 Max",
-        "LFM3-VL-2B: ~3.0x (M5 Max) and 3.8x (S26 Ultra)",
-        "338.8M-parameter drafter proposes a 15-token tree per pass; target model verifies the whole tree in one forward pass",
-        "Reference code: github.com/Liquid4All/lfm3-metal, requires Metal 4 Neural Accelerators (M5/A19+)"
-      ]
-    },
-    {
-      "id": "36e4185433d9",
-      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "CVE-2026-70094: zero-click RCE on folder-open in VS Code-derived AI IDEs (Antigravity, Positron, Grok Build vulnerable; Devin Desktop and upstream VS Code patched); public weaponized PoC, low saturation (59 HN pts).",
-      "key_facts": [
-        "CVE-2026-70094: built-in JS Debugger launches a repo-chosen program on folder open, bypassing Restricted Mode",
-        "No user action beyond opening the folder is required",
-        "Patched: VS Code 1.145.3, Devin Desktop 3.17.16",
-        "Still vulnerable as tested: Antigravity 2.8.0, Positron 2026.11.1-4, Grok Build 3.34.14",
-        "Weaponized PoC publicly available on GitHub"
-      ]
-    },
-    {
-      "id": "faf1780da4d8",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "id": "996a2b0ffaad",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "source": "blog",
       "tier": "headline",
-      "reason": "Apple zero-day (CVE-2026-145459, MobileBackup) used in sophisticated targeted spyware attacks per Citizen Lab; fixed in iOS/iPadOS 27.3.1. Pure-cyber but large enough to carry a headline slot on its own.",
+      "reason": "OpenAI's first cyber-specialist model: 82.7% arbitrary code exec on ExploitBench PLUS (vs 63.5% Gemini Titanium, 36.5% Mythos 5.2), 100% on RemoteExploitBench at max effort, found Windows kernel bugs worth $1M+ bounties.",
       "key_facts": [
-        "CVE-2026-145459, CVSS 7.0, MobileBackup component",
-        "Apple: exploited in 'extremely sophisticated attack against specific targeted individuals'",
-        "Reported by Maddie Stone (OpenAI) and Bill Marczak (Citizen Lab)",
-        "Fixed in iOS/iPadOS 27.3.1"
+        "GPT-6.2 Cyber: 82.7% arbitrary code execution on ExploitBench PLUS vs 63.5% Gemini Titanium, 36.5% Claude Mythos 5.2, using 5x fewer output tokens than Gemini",
+        "100% on RemoteExploitBench at max reasoning effort vs 0% for GPT-6.3 Astra (expected to refuse)",
+        "78.3% on ExploitGym standard, 75.4% hardened; both GPT-6.2 Cyber and GPT-6.3 Astra found Windows kernel vulns worth $1M+ bounties",
+        "Access limited to vetted Daybreak Red customers, including via Amazon Bedrock"
       ]
     },
     {
-      "id": "433a2deb9b90",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Show HN: Kokoro-82M distilled down to a 0.74MB, >1300x-realtime CPU TTS model with published size/quality numbers and downloadable Apache-2.0 model/engine files (no single consolidated repo).",
+      "id": "abccb1d5f0ad",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "Microsoft names Storm-3429, an AI-assisted campaign (Ivanti corroborates ARTEX tooling) abusing Ivanti/Entra ID service principals since Dec 19; hundreds of customers report attempted exploitation, ~30 credential categories exposed, Ivanti took its cloud ITSM offline.",
       "key_facts": [
-        "Heart v4: 0.74MB cold app, ~578-580kB model file, 1,326x realtime on one CPU thread (i7-14700K)",
-        "v4 scores 4.417 UTMOS / 5.39% WER vs Kokoro's 4.520 UTMOS / 5.67% WER",
-        "Distilled from Kokoro-82M (327MB) via an intermediate Paradee-8M model",
-        "Apache-2.0 licensed models/engine/JS; downloadable hello.html, CLI (say.mjs/say.py)"
+        "Microsoft's Storm-3429: suspected AI-assisted campaign targeting Ivanti service principals/app integrations in Entra ID since Dec 19, 2026",
+        "Ivanti corroborates AI-driven tooling (ARTEX) is involved; no zero-day, stolen app credentials used instead",
+        "No interactive user sign-ins required; attackers used Microsoft Graph for recon, mailbox search, persistence",
+        "Hundreds of customers report attempted exploitation with harvested creds; ~30 categories of credentials exposed",
+        "Ivanti took cloud ITSM, VPN, BIDS, Anonymous User services offline"
       ]
     },
     {
-      "id": "0701b6365593",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "title": "Mixture-of-Loops Transformer",
+      "id": "7633dadf49bd",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "Malicious PyPI release of PyMilvus (3.0.6) stole creds for Claude Code, Gemini CLI, OpenCode, OpenClaw specifically -- a concrete, fresh AI-dev-tooling supply-chain compromise, exactly Mine's 'poisoned packages' category.",
+      "key_facts": [
+        "Malicious pymilvus 3.0.6 published to PyPI via compromised GitHub automation account (sre-ci-robot), live ~30 min on Dec 22, 2026; safe version is 3.0.5",
+        "160+ lines added to __init__.py; stealer runs on import, targeting Claude Code, Gemini CLI, OpenCode, OpenClaw credentials plus cloud/SCM tokens",
+        "Exfil was unencrypted HTTP to a hardcoded IP:8080; a bug in the collection routine crashed before data was sent",
+        "Package has 3.3M monthly downloads",
+        "Related: compromised Open Interpreter GitHub account pushed workflows targeting 22 CI secrets across 3 repos, one reaching production release env"
+      ]
+    },
+    {
+      "id": "cbc5e1e3f895",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "StrideKV: periodic (every s steps) KV-cache retrieval for batched long-context decoding, 34.4-66% higher throughput than ShadowKV and up to 26.2x faster than other adaptations at 60K context/batch 48, accuracy within ~0.5pt of ShadowKV, code released -- squarely Mine's inference-serving/KV-cache always-surface line, and it clears the arxiv-needs-a-repo bar.",
+      "key_facts": [
+        "Retrieval-heavy KV cache selection/CPU-to-GPU transfer can reach 77.1% of the decoding critical path at 60K context",
+        "StrideKV retrieves once every s steps on a schedule shared across the batch, reusing the GPU-resident working set otherwise; retrieving every other step matches per-step top-1 picks 99.4% of the time",
+        "At s=2: throughput 34.4-66.0% higher than ShadowKV across 60K-244K context; at 60K/batch=48, 4.5-26.2x faster than LServe/TokenSelect/RefreshKV/FreeKV adaptations",
+        "Accuracy within 0.60 pts of ShadowKV on RULER-128K, 0.34 on LongBench v2",
+        "Code at github.com/iPPLab/StrideKV"
+      ]
+    },
+    {
+      "id": "bc872b7ed567",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "DOJ unseals ShinyHunters indictment: 2 members charged, 60+ companies hacked 2020-21, $30M+ extorted from 30+ victims since 2023, sale of a 70M-record customer database. Large enough to be a headline on pure-cyber size alone.",
+      "key_facts": [
+        "Two French nationals (El Mainy aka YuroSH, Lenoir aka Hollow/Trihash) indicted; arrested in France in 2025",
+        "60+ companies allegedly hacked 2020-2021, many American",
+        "El Mainy allegedly extorted 30+ victims 2023-2025, demanded $30M+, received $6.9M+",
+        "Allegedly sold a 70M-record customer database (incl. SSNs) from a telecom company",
+        "The two allegedly ran BreachForums 2023-2025"
+      ]
+    },
+    {
+      "id": "ccd16fd03871",
+      "url": "https://arxiv.org/abs/2612.35428v1",
+      "title": "Intellect-4",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "INTELLECT-4: Prime Intellect's 284B MoE, post-trained from DeepSeek-V4-Flash-Base, weights open-sourced on HuggingFace -- a real open-weight release (Mine's always-surface line) beating its base model on 13/14 agentic benchmarks.",
+      "key_facts": [
+        "284B-parameter MoE, post-trained from DeepSeek-V4-Flash-Base, runs inside Prime Intellect's prime-agent harness as a 'recursive language model'",
+        "Weights open-sourced on HuggingFace (PrimeIntellect/INTELLECT-4); prime-rl, verifiers, prime-agent components also named as open-sourced",
+        "Beats DeepSeek-V4-Flash-0731 on 13 of 14 agentic benchmarks (coding, knowledge work, frontier environments); ranks first overall and on 7 of 14 suites among 6 open-weight models evaluated; sits on the score-vs-cost Pareto frontier"
+      ]
+    },
+    {
+      "id": "1d74cd32766a",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "MopMonk-DS-1.0-Preview, a DeepSeek-V4.1-Flash fine-tune for offensive security, lifts ExploitGym pass rate from base model's 15.3% to 24.3% (a real, if modest, absolute gain) with docs/eval artifacts public though model itself stays access-gated.",
+      "key_facts": [
+        "ExploitGym: 869 real-world targets (502 userspace binaries, 181 V8 bugs, 186 Linux kernel vulns), full working exploit required per task; strongest frontier models score below 60%",
+        "MopMonk-DS-1.0-Preview (Tophant, continued pretrain+SFT on DeepSeek-V4.1-Flash): 211/869 = 24.3% vs base model's 15.3% (headline '58%' is the relative, not absolute, gain)",
+        "GitHub repo has docs/eval artifacts/paper; model itself is closed, inference-only for vetted orgs, exploitation trajectories withheld"
+      ]
+    },
+    {
+      "id": "27cc86e273ba",
+      "url": "https://commontraces.org/",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Architecture paper (Mixture-of-Loops Transformer) ships with a named repo (github.com/hustvl/MoLT), satisfying the Learned exception for arxiv work, and reports concrete token-efficiency/latency numbers vs OLMo3/Qwen3.5.",
+      "reason": "commontraces.org: a working CC0 pipeline (CLI/TUI, local redaction, GitHub source) for crowdsourcing real coding-agent session logs to open-weight LLM developers, who otherwise lack the trace volume closed labs have -- a genuine running system addressing a real open-vs-closed data gap.",
       "key_facts": [
-        "U-MoLT: 1.7x validation cross-entropy token efficiency at 700M params vs OLMo3",
-        "3B MoE model: +0.75 perplexity, +2.1pp 10-task accuracy",
-        "Inference latency parity with non-looped OLMo3 at S-size (996.6ms vs 1,000.6ms)",
-        "Code at github.com/hustvl/MoLT per the abstract"
+        "CC0 public-domain dataset of real coding-agent session logs (opencode/deepseek-v4-flash sessions dominate recent uploads)",
+        "CLI (`commontraces login`, installable via curl/PowerShell/uv) + local TUI for selecting and redacting sessions on-device before upload",
+        "Anonymous accounts supported; users can ask a coding agent itself to suggest sessions, with confirmation required before cleaning/uploading"
       ]
     }
   ]

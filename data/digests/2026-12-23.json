@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-23",
+  "sent": false,
+  "items": [
+    {
+      "id": "996a2b0ffaad",
+      "title": "GPT-6.2 Cyber beats Gemini Titanium 82.7% to 63.5% on exploit benchmark",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "GPT-6.2 Cyber scores 82.7% arbitrary code execution on ExploitBench PLUS, beating Gemini Titanium's 63.5% and Mythos 5.2's 36.5%, with 5x fewer output tokens than Gemini. It clears 100% of RemoteExploitBench at max reasoning effort and has found Windows kernel bugs worth $1M+ in bounties. Vetted Daybreak Red customers can now hand it full exploit-dev and patch-verification work. (3 minute read)"
+    },
+    {
+      "id": "abccb1d5f0ad",
+      "title": "Storm-3429 hits Ivanti's Entra ID with AI-assisted credential abuse",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "Microsoft ties a suspected AI-assisted campaign, Storm-3429, to abuse of Ivanti's Entra ID service principals since December 19, using stolen app credentials rather than a zero-day. Ivanti corroborates AI-driven tooling resembling ARTEX reaching Microsoft Graph for recon with no interactive sign-ins. Hundreds of customers must now rotate roughly 30 categories of exposed credentials after Ivanti took its ITSM and VPN services offline. (3 minute read)"
+    },
+    {
+      "id": "bc872b7ed567",
+      "title": "DOJ unseals ShinyHunters indictment over hacks of 60+ companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "source": "blog",
+      "tier": "headline",
+      "summary": "The DOJ has unsealed a 2025 indictment against two alleged ShinyHunters members, Adel Zohair El Mainy and Rafael Lenoir, over hacks of 60+ companies between 2020 and 2021. El Mainy allegedly extorted 30+ victims from 2023-2025, demanding $30M+ and collecting $6.9M+, and sold a 70-million-record customer database from one telecom breach. Both allegedly ran BreachForums from 2023 to 2025 before their arrests in France last year. (3 minute read)"
+    },
+    {
+      "id": "7633dadf49bd",
+      "title": "Malicious PyMilvus release stole Claude Code, Gemini CLI credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "A malicious PyMilvus 3.0.6 sat on PyPI for about 30 minutes on December 22 after a compromised GitHub automation account added a credential stealer to __init__.py. On import it targeted Claude Code, Gemini CLI, OpenCode, and OpenClaw credentials, but a bug crashed the collector before any data left the machine. Pin to 3.0.5 and rotate credentials if you installed the bad version. (3 minute read)"
+    },
+    {
+      "id": "cbc5e1e3f895",
+      "title": "StrideKV cuts batched long-context decoding up to 26x via KV reuse",
+      "url": "https://arxiv.org/abs/2612.35527v1",
+      "source": "arxiv",
+      "tier": "discovery",
+      "summary": "StrideKV retrieves KV cache entries once every few steps on a schedule shared across the batch, instead of per-request, since adjacent queries pick nearly the same tokens anyway. At 60K context and batch size 48 it runs 4.5-26.2x faster than LServe, TokenSelect, RefreshKV, and FreeKV, and 34-66% faster than ShadowKV, within 0.6 points of its accuracy. Code is on GitHub, ready to drop into batched long-context serving. (3 minute read)"
+    },
+    {
+      "id": "ccd16fd03871",
+      "title": "Prime Intellect open-sources INTELLECT-4, a 284B recursive-agent MoE",
+      "url": "https://arxiv.org/abs/2612.35428v1",
+      "source": "arxiv",
+      "tier": "discovery",
+      "summary": "Prime Intellect has open-sourced INTELLECT-4, a 284B-parameter MoE post-trained from DeepSeek-V4-Flash-Base to run as a recursive agent in its prime-agent harness, with weights on Hugging Face. It beats the DeepSeek base model on 13 of 14 agentic benchmarks, ranks first overall among six open-weight models tested, and sits on the score-versus-cost Pareto frontier. The training stack (prime-rl, verifiers, prime-agent) is open too, for anyone to reproduce the setup. (3 minute read)"
+    },
+    {
+      "id": "1d74cd32766a",
+      "title": "MopMonk security LLM lifts ExploitGym score from 15.3% to 24.3%",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "blog",
+      "tier": "discovery",
+      "summary": "Tophant's MopMonk-DS-1.0-Preview, a continued-pretrain-and-SFT tune of DeepSeek-V4.1-Flash for offensive security, solves 211 of 869 ExploitGym targets (24.3%) versus its base model's 15.3% -- a real gain, though the headline '58%' is the relative jump, not percentage points. ExploitGym requires a full working exploit per task across 502 userspace binaries, 181 V8 bugs, and 186 kernel vulnerabilities; even top frontier models score under 60%. Docs and eval artifacts are public on GitHub; the model stays inference-only for vetted orgs. (4 minute read)"
+    },
+    {
+      "id": "27cc86e273ba",
+      "title": "commontraces crowdsources coding-agent logs for open LLM research",
+      "url": "https://commontraces.org/",
+      "source": "hn",
+      "tier": "discovery",
+      "summary": "commontraces.org now collects real coding-agent session logs under a CC0 public-domain license, redacting secrets locally before upload so open-weight LLM developers get the trace volume closed labs already have. Contributors install a CLI (`commontraces login`) or run a local TUI to pick and clean sessions, with anonymous accounts supported and a coding agent itself able to suggest which sessions to share. Recent uploads are mostly opencode sessions on DeepSeek-V4-Flash. (3 minute read)"
+    }
+  ]
+}

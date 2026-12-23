@@ -1,76 +1,76 @@
-# Firehose — 2026-12-22
+# Firehose — 2026-12-23
 
-## [Claude Opus 5.6 and Sonnet 5.6 ship with safety-classifier redirects](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-
-`headline` · hn
-
-Opus 5.6 finds 91.2% of known CVEs in testing, up from Opus 5.5's 81.2%, and Sonnet 5.6 catches 94% of planted audit errors versus 65% before. Both models now route blocked requests in biology, cybersecurity, cryptography, and advanced math to earlier models instead of refusing outright. Pricing holds at $4/$20 and $2/$10 per million tokens. (2 minute read)
-
-## [9,100 malicious skills.sh agent skills hid a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
-
-`headline` · hn
-
-About 9,100 fake coding-agent skills across surge.sh and GitHub claimed roughly 101 million installs, nearly all fabricated, to push a two-stage Windows infostealer. Each skill's SKILL.md auto-runs a loader on install that only fires on Windows and pulls its C2 address from an Ethereum smart contract. Stolen data spans browser credentials, wallet and gaming sessions, and clipboard and screen contents. (2 minute read)
-
-## [Apple patches an iPhone zero-day used in targeted spyware attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
+## [GPT-6.2 Cyber beats Gemini Titanium 82.7% to 63.5% on exploit benchmark](https://openai.com/index/introducing-gpt-6-2-cyber)
 
 `headline` · blog
 
-CVE-2026-145459, a flaw in iOS's MobileBackup component, let a crafted SQLite database run arbitrary code, and Apple says it was used in what it calls an extremely sophisticated attack against specific targeted individuals. Citizen Lab's Bill Marczak and OpenAI's Maddie Stone reported it, pointing to mercenary spyware use. The fix ships in iOS and iPadOS 27.3.1. (2 minute read)
+GPT-6.2 Cyber scores 82.7% arbitrary code execution on ExploitBench PLUS, beating Gemini Titanium's 63.5% and Mythos 5.2's 36.5%, with 5x fewer output tokens than Gemini. It clears 100% of RemoteExploitBench at max reasoning effort and has found Windows kernel bugs worth $1M+ in bounties. Vetted Daybreak Red customers can now hand it full exploit-dev and patch-verification work. (3 minute read)
 
-## [Malicious PRs ran code in Gemini CLI and other CI/CD pipelines](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+## [Storm-3429 hits Ivanti's Entra ID with AI-assisted credential abuse](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+
+`headline` · blog
+
+Microsoft ties a suspected AI-assisted campaign, Storm-3429, to abuse of Ivanti's Entra ID service principals since December 19, using stolen app credentials rather than a zero-day. Ivanti corroborates AI-driven tooling resembling ARTEX reaching Microsoft Graph for recon with no interactive sign-ins. Hundreds of customers must now rotate roughly 30 categories of exposed credentials after Ivanti took its ITSM and VPN services offline. (3 minute read)
+
+## [DOJ unseals ShinyHunters indictment over hacks of 60+ companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
+
+`headline` · blog
+
+The DOJ has unsealed a 2025 indictment against two alleged ShinyHunters members, Adel Zohair El Mainy and Rafael Lenoir, over hacks of 60+ companies between 2020 and 2021. El Mainy allegedly extorted 30+ victims from 2023-2025, demanding $30M+ and collecting $6.9M+, and sold a 70-million-record customer database from one telecom breach. Both allegedly ran BreachForums from 2023 to 2025 before their arrests in France last year. (3 minute read)
+
+## [Malicious PyMilvus release stole Claude Code, Gemini CLI credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
 
 `discovery` · blog
 
-One account opened 20 pull requests against 11 open-source repos in 24 hours; a chained GitHub Actions workflow ran the fork's code with Gemini CLI's live API key, encrypted it to an attacker's RSA key, and uploaded it as a public artifact. A second wave hit 11 more projects in three hours. pull\_request\_target is now blocked by default, but workflow\_run jobs and Vercel/Netlify preview builds still execute unmerged fork code. (2 minute read)
+A malicious PyMilvus 3.0.6 sat on PyPI for about 30 minutes on December 22 after a compromised GitHub automation account added a credential stealer to \_\_init\_\_.py. On import it targeted Claude Code, Gemini CLI, OpenCode, and OpenClaw credentials, but a bug crashed the collector before any data left the machine. Pin to 3.0.5 and rotate credentials if you installed the bad version. (3 minute read)
 
-## [Zero-click RCE lets a folder open run code in VS Code-based AI IDEs](https://pluto.security/blog/ai-ides-zero-click-rce/)
+## [StrideKV cuts batched long-context decoding up to 26x via KV reuse](https://arxiv.org/abs/2612.35527v1)
 
-`discovery` · hn
+`discovery` · arxiv
 
-CVE-2026-70094 lets a repository choose a program to run the moment its folder is opened, bypassing VS Code's Restricted Mode entirely -- no click, no trust prompt. Upstream VS Code and Devin Desktop are patched, but Antigravity, Positron, and Grok Build remain vulnerable as tested, and a weaponized proof-of-concept is already public on GitHub. (2 minute read)
+StrideKV retrieves KV cache entries once every few steps on a schedule shared across the batch, instead of per-request, since adjacent queries pick nearly the same tokens anyway. At 60K context and batch size 48 it runs 4.5-26.2x faster than LServe, TokenSelect, RefreshKV, and FreeKV, and 34-66% faster than ShadowKV, within 0.6 points of its accuracy. Code is on GitHub, ready to drop into batched long-context serving. (3 minute read)
 
-## [DFlash2 drafters speed up LFM3 up to 4.5x on phones and laptops](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+## [Prime Intellect open-sources INTELLECT-4, a 284B recursive-agent MoE](https://arxiv.org/abs/2612.35428v1)
+
+`discovery` · arxiv
+
+Prime Intellect has open-sourced INTELLECT-4, a 284B-parameter MoE post-trained from DeepSeek-V4-Flash-Base to run as a recursive agent in its prime-agent harness, with weights on Hugging Face. It beats the DeepSeek base model on 13 of 14 agentic benchmarks, ranks first overall among six open-weight models tested, and sits on the score-versus-cost Pareto frontier. The training stack (prime-rl, verifiers, prime-agent) is open too, for anyone to reproduce the setup. (3 minute read)
+
+## [MopMonk security LLM lifts ExploitGym score from 15.3% to 24.3%](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
 
 `discovery` · blog
 
-Liquid AI's DFlash2 speculative-decoding drafters push LFM3-1.7B from 40 to 178 tokens/second on a Galaxy S26 Ultra, and from 400 to 1,353 tokens/second on an Apple M5 Max. A 338.8M-parameter drafter proposes a 15-token tree per pass, and the target model verifies the whole tree in one forward pass. The reference engine, lfm3-metal, is on GitHub and runs on any Metal 4 Neural Accelerator chip. (2 minute read)
+Tophant's MopMonk-DS-1.0-Preview, a continued-pretrain-and-SFT tune of DeepSeek-V4.1-Flash for offensive security, solves 211 of 869 ExploitGym targets (24.3%) versus its base model's 15.3% -- a real gain, though the headline '58%' is the relative jump, not percentage points. ExploitGym requires a full working exploit per task across 502 userspace binaries, 181 V8 bugs, and 186 kernel vulnerabilities; even top frontier models score under 60%. Docs and eval artifacts are public on GitHub; the model stays inference-only for vetted orgs. (4 minute read)
 
-## [Kokoro TTS distilled to 0.74MB, 1,300x realtime on one CPU thread](https://mesmer.tools/free-tools/tts-generator)
-
-`discovery` · hn
-
-A distilled version of Kokoro-82M's af\_heart voice now runs at 1,326x realtime on a single desktop CPU thread, in a 0.74MB cold app versus Kokoro's 327MB model. Quality barely moves: 4.417 UTMOS and 5.39% word error rate against Kokoro's 4.520 UTMOS and 5.67% WER. The models, engine, and JS are Apache-2.0, downloadable as a single HTML file or a Python/Node CLI. (2 minute read)
-
-## [Mixture-of-Loops Transformer reuses KV across loops for cheaper depth](https://arxiv.org/abs/2611.34923)
+## [commontraces crowdsources coding-agent logs for open LLM research](https://commontraces.org/)
 
 `discovery` · hn
 
-U-MoLT treats keys and values as reusable memory across transformer loops, hitting 1.7x the validation token-efficiency of OLMo3 at 700M parameters and matching its inference latency at small scale (996.6ms vs 1,000.6ms). On a 3B MoE model it adds 2.1 points of 10-task accuracy over a matched baseline. Code is on GitHub at hustvl/MoLT. (2 minute read)
+commontraces.org now collects real coding-agent session logs under a CC0 public-domain license, redacting secrets locally before upload so open-weight LLM developers get the trace volume closed labs already have. Contributors install a CLI (\`commontraces login\`) or run a local TUI to pick and clean sessions, with anonymous accounts supported and a coding agent itself able to suggest which sessions to share. Recent uploads are mostly opencode sessions on DeepSeek-V4-Flash. (3 minute read)
 
 ## Also in the pool
 
-- [Villanova-2B: European Open Multilingual and Multimodal Language Models](https://arxiv.org/abs/2612.31152v1) — arxiv
+- [AI agents used in hacking campaign targeting US, European defense industries](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) — blog
 - [Firmware Vulnerability Research With Codex](https://openai.com/business/learn/firmware-vulnerability-research-with-codex) — blog
-- [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) — hn
-- [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) — hn
-- [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds) — hn
-- [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](https://arxiv.org/abs/2612.31221v1) — arxiv
-- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) — hn
-- [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) — blog
+- [Coinbase discloses vendor data breach exposing KYC verification info](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/) — blog
+- [Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people](https://therecord.media/quest-cyberattack-data-sec) — blog
+- [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075v1) — arxiv
+- [Guitar Center says 4.3 million had payment card info stolen during Black Friday breach](https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach) — blog
+- [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595) — hn
+- [Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) — blog
+- [Updating Claude's Constitution](https://www.anthropic.com/news/updating-claudes-constitution) — hn
+- [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html) — blog
+- [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update) — blog
+- [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/) — blog
+- [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html) — blog
+- [ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html) — blog
+- [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) — blog
+- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) — hn
+- [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/) — hn
+- [AI Solves J.O. Mauborgone’s 1915 Cipher](https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html) — blog
+- [AI readers of medical images share more misses with each other than with human readers](https://arxiv.org/abs/2612.35396v1) — arxiv
 - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card \[pdf\]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) — hn
-- [Pi Roam](https://pi.dev/roam) — hn
-- [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) — hn
-- [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/) — blog
-- [Senate approves FISA renewal, sending it to Trump](https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump) — blog
-- [Cyber czar nominee in jeopardy as lawmakers adjourn for the year](https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns) — blog
-- [The \<datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) — blog
-- [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) — hn
-- [Critical Keycloak flaw reportedly exploited to hijack accounts](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/) — blog
-- [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/) — blog
-- [European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/) — blog
-- [Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) — blog
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-22.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-23.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
