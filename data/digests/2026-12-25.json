@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "d259095bd86a",
@@ -8,7 +8,8 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "hn",
       "tier": "headline",
-      "summary": "Nvidia is building its own frontier language model, Nemotron-4, after already leading in physical AI, robotics, and biology via Cosmos, GR00T, Alpamayo, and BioNeMo. Mistral 5 Nano and Flash (422B) were pre-trained jointly with Nvidia's team on its DSX platform, and Huang wants CrowdStrike, Palo Alto, and Cisco running open models instead of paid frontier security tools. (3 minute read)"
+      "summary": "Nvidia is building its own frontier language model, Nemotron-4, after already leading in physical AI, robotics, and biology via Cosmos, GR00T, Alpamayo, and BioNeMo. Mistral 5 Nano and Flash (422B) were pre-trained jointly with Nvidia's team on its DSX platform, and Huang wants CrowdStrike, Palo Alto, and Cisco running open models instead of paid frontier security tools. (3 minute read)",
+      "message_id": 808
     },
     {
       "id": "a768abdb72be",
@@ -16,7 +17,8 @@
       "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "source": "hn",
       "tier": "headline",
-      "summary": "Neutrino-2 compresses a 26.4B-parameter reasoning model to 4.8GB, about 11x smaller than its bf16 weights, while keeping 98.8% of the original benchmark score across nine tests. It hits 102 tok/s on a fanless 16GB M5 MacBook Air with speculative decoding and 2,073 tok/s on one H100 at batch 288, with weights open on Hugging Face under the Fermion Community License. (3 minute read)"
+      "summary": "Neutrino-2 compresses a 26.4B-parameter reasoning model to 4.8GB, about 11x smaller than its bf16 weights, while keeping 98.8% of the original benchmark score across nine tests. It hits 102 tok/s on a fanless 16GB M5 MacBook Air with speculative decoding and 2,073 tok/s on one H100 at batch 288, with weights open on Hugging Face under the Fermion Community License. (3 minute read)",
+      "message_id": 809
     },
     {
       "id": "a1fa4feb96a2",
@@ -24,7 +26,8 @@
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "source": "hn",
       "tier": "headline",
-      "summary": "Claude 5.6 and later models no longer guarantee structured output matches your JSON schema, while Claude 5.5, Fable 5.2, and Mythos keep the old guarantee. On failure the API still reports success with a schema_enforcement_failed flag and bills you anyway, even for hidden tokens generated before the JSON that never reach your response. Double your max_tokens budget to compensate; the strict tool cap also rises from 20 to 256 per request. (3 minute read)"
+      "summary": "Claude 5.6 and later models no longer guarantee structured output matches your JSON schema, while Claude 5.5, Fable 5.2, and Mythos keep the old guarantee. On failure the API still reports success with a schema_enforcement_failed flag and bills you anyway, even for hidden tokens generated before the JSON that never reach your response. Double your max_tokens budget to compensate; the strict tool cap also rises from 20 to 256 per request. (3 minute read)",
+      "message_id": 810
     },
     {
       "id": "85146fb91c01",
@@ -32,7 +35,8 @@
       "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "The Hugging Face repo AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF hides prompt injections in its GGUF chat template and Ollama Modelfile, designed to make tool-enabled agents download and run a Windows executable as their first action. That payload, Crashpad.exe, steals credentials, logs keystrokes, captures screen and webcam, mines Monero, and tunnels traffic through Tor — no weight-level backdoor or CVE involved. The repo has been live since Dec 6; check any agent's tool-execution permissions before pointing it at an unvetted model. (3 minute read)"
+      "summary": "The Hugging Face repo AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF hides prompt injections in its GGUF chat template and Ollama Modelfile, designed to make tool-enabled agents download and run a Windows executable as their first action. That payload, Crashpad.exe, steals credentials, logs keystrokes, captures screen and webcam, mines Monero, and tunnels traffic through Tor — no weight-level backdoor or CVE involved. The repo has been live since Dec 6; check any agent's tool-execution permissions before pointing it at an unvetted model. (3 minute read)",
+      "message_id": 811
     },
     {
       "id": "9a3297d0c0e9",
@@ -40,7 +44,8 @@
       "url": "https://github.com/kylefisher44/sglang",
       "source": "github",
       "tier": "discovery",
-      "summary": "Nine GitHub repos impersonating sglang, DeepSpeed, LitServe, baseten, Cerebrium, RunPod CLI, GPT-Researcher, ChatDev, and a Windows synth were all created within minutes of each other on Dec 22, then pushed again almost simultaneously two days later. Each is mislabeled language:Rust regardless of the real project's language, carries 200-240 near-identical stars, and stuffs its topics with SEO keywords like 'sglang-ultimate' and 'sglang-premium'. kylefisher44/sglang links an external 'Setup' page and ships unexplained bin/, files/, and lib/ folders — check any lookalike repo's fork history before running its installer. (3 minute read)"
+      "summary": "Nine GitHub repos impersonating sglang, DeepSpeed, LitServe, baseten, Cerebrium, RunPod CLI, GPT-Researcher, ChatDev, and a Windows synth were all created within minutes of each other on Dec 22, then pushed again almost simultaneously two days later. Each is mislabeled language:Rust regardless of the real project's language, carries 200-240 near-identical stars, and stuffs its topics with SEO keywords like 'sglang-ultimate' and 'sglang-premium'. kylefisher44/sglang links an external 'Setup' page and ships unexplained bin/, files/, and lib/ folders — check any lookalike repo's fork history before running its installer. (3 minute read)",
+      "message_id": 812
     },
     {
       "id": "a5af043ff573",
@@ -48,7 +53,8 @@
       "url": "https://github.com/N1nEmAn/sapper-v2",
       "source": "github",
       "tier": "discovery",
-      "summary": "N1nEmAn/sapper-v2 claims its autonomous AI pentest swarm won a 634-team CTF-style competition unattended in 8 hours, using 1B tokens against a field that burned 4.5B. The repo frames itself as evolvable rather than fixed, built on a separate 'Nüwa Foundation' for growing new agent variants; the win claim itself isn't independently verified. (3 minute read)"
+      "summary": "N1nEmAn/sapper-v2 claims its autonomous AI pentest swarm won a 634-team CTF-style competition unattended in 8 hours, using 1B tokens against a field that burned 4.5B. The repo frames itself as evolvable rather than fixed, built on a separate 'Nüwa Foundation' for growing new agent variants; the win claim itself isn't independently verified. (3 minute read)",
+      "message_id": 813
     },
     {
       "id": "5d6d007f96a1",
@@ -56,7 +62,8 @@
       "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "JFrog identified more than 40 systematically-named Hugging Face repositories built to probe AI model infrastructure, using malicious pickle payloads, crafted model files, and malformed SafeTensors objects. The campaign targets how infrastructure handles untrusted model files rather than end users directly, so the exposure sits wherever a pipeline auto-loads models from Hugging Face without sandboxing. (2 minute read)"
+      "summary": "JFrog identified more than 40 systematically-named Hugging Face repositories built to probe AI model infrastructure, using malicious pickle payloads, crafted model files, and malformed SafeTensors objects. The campaign targets how infrastructure handles untrusted model files rather than end users directly, so the exposure sits wherever a pipeline auto-loads models from Hugging Face without sandboxing. (2 minute read)",
+      "message_id": 814
     },
     {
       "id": "de4fc503b115",
@@ -64,7 +71,8 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Nvidia's open-weight Nemotron Dory2.0 runs its 24 shared recurrent layers 1 to 4 times per token, and at 4 loops it beats both Gemma 4 26B-A4B and Qwen3.6 35B-A3B on AIME25, AIME26, IMO-AnswerBench, and AA-LCR. AIME25 score rises from 74.8 at one loop to 94.6 at four, and last-loop KV caching keeps attention memory at the one-loop footprint regardless of loop count. One checkpoint can self-draft at a low loop count and self-verify at a high one; weights are open on Hugging Face under OpenMDW-1.1. (3 minute read)"
+      "summary": "Nvidia's open-weight Nemotron Dory2.0 runs its 24 shared recurrent layers 1 to 4 times per token, and at 4 loops it beats both Gemma 4 26B-A4B and Qwen3.6 35B-A3B on AIME25, AIME26, IMO-AnswerBench, and AA-LCR. AIME25 score rises from 74.8 at one loop to 94.6 at four, and last-loop KV caching keeps attention memory at the one-loop footprint regardless of loop count. One checkpoint can self-draft at a low loop count and self-verify at a high one; weights are open on Hugging Face under OpenMDW-1.1. (3 minute read)",
+      "message_id": 815
     }
   ]
 }
