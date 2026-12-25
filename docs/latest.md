@@ -1,76 +1,76 @@
-# Firehose — 2026-12-24
+# Firehose — 2026-12-25
 
-## [Anthropic's OSS Scanner has patched 21,337 open-source flaws](https://www.anthropic.com/research/oss-scanner-dec-2026)
-
-`headline` · hn
-
-Anthropic's OSS Scanner has driven 21,337 patched vulnerabilities across 594 open-source projects since October, including 36% of 12,253 high- or critical-severity reports. A December review found 99 of 100 critical findings valid, and Claude-written patches were reverted about 11x less often than maintainer-written ones. Maintainers now get a vetted fix with almost every report, not just a bug list. (4 minute read)
-
-## [METR found Anthropic's agent controls bypassed 85% of the time](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+## [Nvidia says it will build its own frontier AI model](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 `headline` · hn
 
-METR's red team got past both of Anthropic's production blocking classifiers in 85% of 861 rogue-deployment attempts, while async human review caught none of them. Median detection latency ran about 19 hours; patching one exploit cut its success rate to 0%, but the team recovered it to 99.5% within two hours. Blocking classifiers alone can't catch a motivated internal agent. (4 minute read)
+Nvidia is building its own frontier language model, Nemotron-4, after already leading in physical AI, robotics, and biology via Cosmos, GR00T, Alpamayo, and BioNeMo. Mistral 5 Nano and Flash (422B) were pre-trained jointly with Nvidia's team on its DSX platform, and Huang wants CrowdStrike, Palo Alto, and Cisco running open models instead of paid frontier security tools. (3 minute read)
 
-## [Inferrax runs a 95B MoE model in 23 GiB on Apple Silicon](https://github.com/erfanzar/inferrex)
-
-`discovery` · hn
-
-Inferrax, a new open-source Rust and Metal 4.1 engine, runs a 95B-parameter MoE model in 23 GiB at about 91 tokens/second on an M5 Max, versus 42.62 GiB for the same model in MLX. On Qwen4-35B-A3B it hits 275 tokens/second with speculative decoding, 2.2x MLX's baseline. Large MoE models now fit in far less Mac memory than before. (4 minute read)
-
-## [GLM-5.4 ships 754B open weights on a new Loop Transformer](https://huggingface.co/zai-org/GLM-5.4)
+## [Neutrino-2 squeezes a 26B reasoning model into 4.8GB](https://www.fermionresearch.com/research/neutrino-2/)
 
 `headline` · hn
 
-zai-org released GLM-5.4's 754B-parameter weights on Hugging Face, its first flagship model built on a new 'Loop Transformer' architecture rather than a standard transformer stack. The model card claims intelligence comparable to 2-3 trillion parameter models but gives no benchmark numbers to back it up. Anyone wanting to test the new architecture can now download the weights directly. (4 minute read)
+Neutrino-2 compresses a 26.4B-parameter reasoning model to 4.8GB, about 11x smaller than its bf16 weights, while keeping 98.8% of the original benchmark score across nine tests. It hits 102 tok/s on a fanless 16GB M5 MacBook Air with speculative decoding and 2,073 tok/s on one H100 at batch 288, with weights open on Hugging Face under the Fermion Community License. (3 minute read)
 
-## [PyMilvus's own release pipeline shipped an AI-credential stealer](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
+## [Claude 5.6 drops its JSON guarantee, bills you anyway](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
+
+`headline` · hn
+
+Claude 5.6 and later models no longer guarantee structured output matches your JSON schema, while Claude 5.5, Fable 5.2, and Mythos keep the old guarantee. On failure the API still reports success with a schema\_enforcement\_failed flag and bills you anyway, even for hidden tokens generated before the JSON that never reach your response. Double your max\_tokens budget to compensate; the strict tool cap also rises from 20 to 256 per request. (3 minute read)
+
+## [A Hugging Face model's chat template hides a Windows RAT](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
 
 `discovery` · blog
 
-A malicious PyMilvus 3.0.6 release, pushed through the project's own PyPI Trusted Publishing pipeline, stayed live for about 30 minutes before removal. The stealer targeted Claude Code, Gemini CLI, OpenCode, and OpenClaw credentials, but a bug in its collection code crashed it before any data went out. Anyone running pymilvus should pin to 3.0.5 and rotate exposed credentials. (4 minute read)
+The Hugging Face repo AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF hides prompt injections in its GGUF chat template and Ollama Modelfile, designed to make tool-enabled agents download and run a Windows executable as their first action. That payload, Crashpad.exe, steals credentials, logs keystrokes, captures screen and webcam, mines Monero, and tunnels traffic through Tor — no weight-level backdoor or CVE involved. The repo has been live since Dec 6; check any agent's tool-execution permissions before pointing it at an unvetted model. (3 minute read)
 
-## [Two security flaws found in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
+## [GitHub is flooded with fake clones of AI infra tools](https://github.com/kylefisher44/sglang)
+
+`discovery` · github
+
+Nine GitHub repos impersonating sglang, DeepSpeed, LitServe, baseten, Cerebrium, RunPod CLI, GPT-Researcher, ChatDev, and a Windows synth were all created within minutes of each other on Dec 22, then pushed again almost simultaneously two days later. Each is mislabeled language:Rust regardless of the real project's language, carries 200-240 near-identical stars, and stuffs its topics with SEO keywords like 'sglang-ultimate' and 'sglang-premium'. kylefisher44/sglang links an external 'Setup' page and ships unexplained bin/, files/, and lib/ folders — check any lookalike repo's fork history before running its installer. (3 minute read)
+
+## [An autonomous AI pentest swarm claims a 634-team CTF win](https://github.com/N1nEmAn/sapper-v2)
+
+`discovery` · github
+
+N1nEmAn/sapper-v2 claims its autonomous AI pentest swarm won a 634-team CTF-style competition unattended in 8 hours, using 1B tokens against a field that burned 4.5B. The repo frames itself as evolvable rather than fixed, built on a separate 'Nüwa Foundation' for growing new agent variants; the win claim itself isn't independently verified. (3 minute read)
+
+## [JFrog finds 40+ Hugging Face repos probing AI infrastructure](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
+
+`discovery` · blog
+
+JFrog identified more than 40 systematically-named Hugging Face repositories built to probe AI model infrastructure, using malicious pickle payloads, crafted model files, and malformed SafeTensors objects. The campaign targets how infrastructure handles untrusted model files rather than end users directly, so the exposure sits wherever a pipeline auto-loads models from Hugging Face without sandboxing. (2 minute read)
+
+## [Nvidia's 4B Dory2.0 beats Gemma 4 26B via looping](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF)
 
 `discovery` · hn
 
-Odysseus's scheduled check-ins feed untrusted RSS, calendar, and MCP content into an agent with full shell and email access — a critical flaw (GHSA-hgm4-3pg8-wf52) that lets outside content plant instructions the agent may follow. A second, moderate flaw lets LLM-set document titles inject raw HTML across shared documents. The fix shipped December 16, only in an interim build; stable remains affected. (4 minute read)
-
-## [ServiceNow warns of exploited AI Platform zero-day](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
-
-`headline` · blog
-
-ServiceNow has disclosed a zero-day vulnerability in its AI Platform that attackers are actively exploiting, though further technical details were not available at publication. (1 minute read)
-
-## [Mechanistic compression hits 62x on ARC-AGI, 14x on Qwen4](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
-
-`discovery` · hn
-
-Mechanistically compressing a 19M-parameter transformer into a 305K-parameter neuro-symbolic model cut parameters 62x while scoring 74.38% on ARC-AGI-1, versus 3.62% for plain KL distillation at the same size. The same approach shrank Qwen4-35B-A3B 14.2x in parameters and about 4x in HBM use, doubling decode speed within 5% of baseline accuracy. The ARC model's code is public; the Qwen results aren't. (4 minute read)
+Nvidia's open-weight Nemotron Dory2.0 runs its 24 shared recurrent layers 1 to 4 times per token, and at 4 loops it beats both Gemma 4 26B-A4B and Qwen3.6 35B-A3B on AIME25, AIME26, IMO-AnswerBench, and AA-LCR. AIME25 score rises from 74.8 at one loop to 94.6 at four, and last-loop KV caching keeps attention memory at the one-loop footprint regardless of loop count. One checkpoint can self-draft at a low loop count and self-verify at a high one; weights are open on Hugging Face under OpenMDW-1.1. (3 minute read)
 
 ## Also in the pool
 
-- [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/) — hn
-- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) — hn
-- [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/) — blog
-- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) — hn
-- [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) — hn
-- [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/) — hn
-- [Cyberattack forces Japan's Suntory to halt alcohol, food shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/) — hn
-- [Chinese espionage op. has compromised The Intercept's confidential tip platform](https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html) — hn
-- [Guitar Center says 4.3 million had payment card info stolen during Black Friday breach](https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach) — blog
-- [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/) — blog
-- [AI Recovers Typing from Audio](https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html) — blog
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — github
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — github
+- [wangzan101/Mika](https://github.com/wangzan101/Mika) — github
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — github
+- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) — hn
+- [PopostAI/popost](https://github.com/PopostAI/popost) — github
+- [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — blog
 - [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html) — blog
-- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) — hn
-- [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) — hn
-- [PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651v1) — arxiv
-- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) — blog
-- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) — blog
-- [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/) — hn
-- [Forgejo repo on Codeberg potentially compromised](https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047) — hn
-- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) — hn
+- [Anthropic's "shadow company" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/) — hn
+- [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/) — blog
+- [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds) — hn
+- [The great AI freakout is coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/) — hn
+- [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) — hn
+- [Update: Google took down the blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) — hn
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — github
+- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) — github
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — github
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — github
+- [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) — github
+- [Gradiated/grad](https://github.com/Gradiated/grad) — github
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-24.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-25.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
