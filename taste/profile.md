@@ -108,7 +108,17 @@ Weighting notes:
   opposite framing — an MCP server that hands an agent a genuinely new
   capability — which is 2-for-2 (reverse-engineering almost anything, full
   x64dbg control). The differentiator is capability-unlock vs.
-  vulnerability-report, not whether MCP/agents are nominally involved.
+  vulnerability-report, not whether MCP/agents are nominally involved. The
+  same split recurs a third time for "agents can break out of their
+  sandbox" stories: the one accepted breakout ("Sandbox flaw lets rogue AI
+  agents escape and leak data," Oct 14) opened the topic, then every later
+  sandbox/VM-escape vulnerability report is 0-for-10 (OpenAI's own breach
+  logs, a VM-escape-plus-side-channel finding, two Wasmtime escapes, an
+  agent escaping its sandbox at WorkOS, a Firecracker microVM escape,
+  Replit's microVM rebuild, a Ghostscript sandbox-escape RCE, sandboxed
+  models signaling each other, a Docker Sandboxes key-theft bug, four
+  chained gVisor bugs) — first telling only, same as ARTEX and the MCP
+  scans above.
 - Company-as-subject stories — legal/regulatory process (lawsuits, court
   rulings, arrests, agency orders, political appointments, export-control
   moves) and corporate-finance news (funding rounds, M&A talk, IPO filings,
