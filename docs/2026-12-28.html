@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-28</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-28</h1>
+<article>
+<h2><a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html">Intel&#x27;s D270 hits 2,119 tok/s serving Qwen4-35B before the chip even ships</a></h2>
+<p>Intel&#x27;s unreleased GPU D270 decoded Qwen4-35B-A3B at 2,119 tok/s with 64 concurrent requests on vLLM and SGLang, backed by an MXFP4 KV cache holding ~3x the tokens of BF16. MTP acceptance ran 53-60% across both stacks. Anyone evaluating non-Nvidia inference hardware now has a real throughput number to benchmark against, ahead of the card&#x27;s actual release. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Gemini now refuses requests that would help crack encryption</a></h2>
+<p>Google now blocks Gemini (Carbon and Neon) from requests that would weaken widely-used cryptography, citing the Dec 2 NSA/CISA/ONCD advisory on post-quantum migration. Its usage policy now explicitly bans using its models to reduce cryptographic security, while defensive work, education, and formal-proof use stay permitted. Security teams keep access for hardening and PQC migration; cryptanalysis-adjacent requests get blocked outright. (4 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/ShinMegamiBoson/lookatmyquant">LookAtMyQuant quantizes models by sensitivity score, not bit-width</a></h2>
+<p>LookAtMyQuant compiles models to a size budget via per-piece sensitivity scoring (KL divergence from full precision) instead of one blanket bit-width, plus lossless speculative decoding with small drafters. An 11.0GB Gemma 4 26B-A4B build scores 75.0% vs 78.3% full precision; a 3.6GB Qwen3.5-4B build hits 1,175.7 tok/s on an H100. Anyone fitting a model on one GPU or phone now has a working compiler and checkpoints to start from. (4 minute read)</p>
+<p class="meta">discovery · github</p>
+</article>
+<article>
+<h2><a href="https://jeremycai.com/writing/new-model-decay">Week-two usage, not launch week, predicts whether a model sticks</a></h2>
+<p>One engineer logged his own model usage across 18 releases: week-2 share predicts week-4 share far better than week-1 does (r=0.90 vs 0.45). 17 of 18 models were tried within 3 days of release, but only 5 still handled a fifth of his work by week 4, and the median model kept just 10% of its peak share after two weeks. Judge a launch by its week-two usage, not week-one hype. (5 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE bug lets a container console user become root on the host</a></h2>
+<p>A CVSS 9.9 integer overflow in Proxmox VE&#x27;s spiceterm lets anyone with container console access (the built-in PVEVMUser role) corrupt memory and run commands as root on the host, via an oversized SPICE screen-resize request. The bug dates to a 2013 change and is fixed in spiceterm 3.4.3 for Proxmox VE 9; VE 8 has no fix. No public exploit exists yet, so patch now before one does. (4 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028">US AI compute set to grow 5.7x by 2028</a></h2>
+<p>US AI data-center compute is projected to rise 5.7x, from 13 million to 74 million H100-equivalent-years, between 2026 and 2028, per Apollo&#x27;s chief economist using Epoch AI&#x27;s data-center timelines. Installed capacity grows more slowly, about 3.4x, from 17 million to 58 million H100e, as new facilities come online through 2028. Plan infrastructure and pricing expectations around that gap between cumulative compute and installed capacity. (2 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Nvidia&#x27;s AI chips now use 6-9% of world EUV capacity, up from 1%</a></h2>
+<p>Nvidia&#x27;s AI chips now consume 6-9% of the world&#x27;s EUV lithography capacity, up from about 1% in 2023, per Epoch AI. That&#x27;s the clearest single number yet on how much the AI buildout is bending chip manufacturing capacity away from everything else. Anyone forecasting chip supply or pricing now has a concrete share to track quarter over quarter. (2 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/Heman10x-NGU/llama.blood">llama.blood&#x27;s 3.92x speedup claim is a best-case number, not typical</a></h2>
+<p>llama.blood rewrites llama.cpp&#x27;s serving layer to share one prompt&#x27;s KV cache across up to 8 agents, written in an obscure language called Blood. Its headline 3.92x claim is the best-case HTTP setup (16 agents, H100); the engine-only speedup for the same test is a more modest 1.31x, and llama.cpp still beats it 1.4-1.6x on Qwen3 32B by the project&#x27;s own numbers. Treat 3.92x as a ceiling, not a typical gain. (4 minute read)</p>
+<p class="meta">discovery · github</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://tianxingwu.github.io/pages/WorldFlow/">WorldFlow – Large-scale Text-to-Video Generation in Representation Space</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/oy-ai/konyok">oy-ai/konyok</a> <span class="meta">github</span></li>
+<li><a href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models">US bill would require identity checks to download certain AI models</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/opensetlabs/openset-llm">opensetlabs/openset-llm</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning">brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/pierridotite/mobile-agent-testers">pierridotite/mobile-agent-testers</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/aryamandarda/tamserve">aryamandarda/tamserve</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/mdiri-ai/SoduWork">mdiri-ai/SoduWork</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/mankidev/antialgorithm">mankidev/antialgorithm</a> <span class="meta">github</span></li>
+<li><a href="https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/">Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware</a> <span class="meta">hn</span></li>
+<li><a href="https://osaidefense.org/">OSAI Defense</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/future-agi/omega">future-agi/omega</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/gogoymh/ontology-anything">gogoymh/ontology-anything</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/Sudhendra/pretrain-index">Sudhendra/pretrain-index</a> <span class="meta">github</span></li>
+<li><a href="https://www.bbc.com/news/articles/c3rrr5gdreveo">German voice actors who fear being dubbed out of existence by AI</a> <span class="meta">hn</span></li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy">If AI is so good, why is no one using it?</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/KKKKhazix/agent-autoloop">KKKKhazix/agent-autoloop</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/expo/exact">expo/exact</a> <span class="meta">github</span></li>
+<li><a href="https://www.nippon.com/en/articles/-/58275">Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI</a> <span class="meta">hn</span></li>
+<li><a href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/">Why you should still hire human engineers</a> <span class="meta">hn</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-28.md">Markdown</a></footer>
+</body></html>

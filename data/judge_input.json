@@ -1,2767 +1,6 @@
 {
   "candidates": [
     {
-      "id": "df397f7f5b0a",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "title": "Jev 1.16",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 178,
-        "comments": 88,
-        "hn_url": "https://news.ycombinator.com/item?id=51052794",
-        "kind": "article",
-        "published": "2026-12-25T19:15:02Z"
-      }
-    },
-    {
-      "id": "9d43953e1118",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "title": "Challenging projects every programmer should try (2019)",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 240,
-        "comments": 114,
-        "hn_url": "https://news.ycombinator.com/item?id=51052301",
-        "kind": "article",
-        "published": "2026-12-25T18:26:27Z"
-      }
-    },
-    {
-      "id": "32346b4cda59",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "title": "Freenet 1.0",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 1320,
-        "comments": 479,
-        "hn_url": "https://news.ycombinator.com/item?id=51052051",
-        "kind": "article",
-        "published": "2026-12-25T18:01:56Z"
-      }
-    },
-    {
-      "id": "806696c0c08d",
-      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
-      "title": "Is Your API Latin or Mandarin?",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 68,
-        "comments": 18,
-        "hn_url": "https://news.ycombinator.com/item?id=51051982",
-        "kind": "article",
-        "published": "2026-12-25T17:56:10Z"
-      }
-    },
-    {
-      "id": "dc4c35e1a343",
-      "url": "https://github.com/ErikHellman/kiri/",
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing.",
-      "meta": {
-        "points": 60,
-        "comments": 59,
-        "hn_url": "https://news.ycombinator.com/item?id=51051509",
-        "kind": "article",
-        "published": "2026-12-25T17:15:56Z"
-      }
-    },
-    {
-      "id": "63d5c09d54da",
-      "url": "https://microsprite.com/",
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 50,
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=51051388",
-        "kind": "article",
-        "published": "2026-12-25T17:03:56Z"
-      }
-    },
-    {
-      "id": "b4d02b51c327",
-      "url": "https://rejigged.app/",
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.",
-      "meta": {
-        "points": 80,
-        "comments": 23,
-        "hn_url": "https://news.ycombinator.com/item?id=51051252",
-        "kind": "article",
-        "published": "2026-12-25T16:49:28Z"
-      }
-    },
-    {
-      "id": "f57779c6b1aa",
-      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
-      "title": "I think I suffer from what I'd call AGI nihilism",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 58,
-        "comments": 111,
-        "hn_url": "https://news.ycombinator.com/item?id=51051239",
-        "kind": "article",
-        "published": "2026-12-25T16:47:52Z"
-      }
-    },
-    {
-      "id": "577c38c99564",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "title": "Ask HN: Christmas HN Edition?",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
-      "meta": {
-        "points": 152,
-        "comments": 60,
-        "hn_url": "https://news.ycombinator.com/item?id=51050983",
-        "kind": "discussion",
-        "published": "2026-12-25T16:21:43Z"
-      }
-    },
-    {
-      "id": "7b550a9586f2",
-      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-      "title": "AI Is an Anti-Tool",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 58,
-        "comments": 41,
-        "hn_url": "https://news.ycombinator.com/item?id=51050975",
-        "kind": "article",
-        "published": "2026-12-25T16:21:01Z"
-      }
-    },
-    {
-      "id": "b6e88a239882",
-      "url": "https://docs.inference.coop/",
-      "title": "Inference Cooperative",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 365,
-        "comments": 122,
-        "hn_url": "https://news.ycombinator.com/item?id=51050669",
-        "kind": "article",
-        "published": "2026-12-25T15:49:54Z"
-      }
-    },
-    {
-      "id": "4f2ac1f04158",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
-      "meta": {
-        "points": 306,
-        "comments": 206,
-        "hn_url": "https://news.ycombinator.com/item?id=51050528",
-        "kind": "discussion",
-        "published": "2026-12-25T15:34:21Z"
-      }
-    },
-    {
-      "id": "5b7690be3abe",
-      "url": "https://news.ycombinator.com/item?id=51050386",
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?",
-      "meta": {
-        "points": 116,
-        "comments": 91,
-        "hn_url": "https://news.ycombinator.com/item?id=51050386",
-        "kind": "discussion",
-        "published": "2026-12-25T15:19:36Z"
-      }
-    },
-    {
-      "id": "2f7888b38015",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 74,
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=51050198",
-        "kind": "article",
-        "published": "2026-12-25T14:59:14Z"
-      }
-    },
-    {
-      "id": "c61199643eed",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "title": "Found a backdoor on my NixOS laptop",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 595,
-        "comments": 466,
-        "hn_url": "https://news.ycombinator.com/item?id=51050196",
-        "kind": "article",
-        "published": "2026-12-25T14:59:10Z"
-      }
-    },
-    {
-      "id": "abd38badb614",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 287,
-        "comments": 112,
-        "hn_url": "https://news.ycombinator.com/item?id=51049880",
-        "kind": "article",
-        "published": "2026-12-25T14:24:43Z"
-      }
-    },
-    {
-      "id": "14eaf4081f65",
-      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
-      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 34,
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51049824",
-        "kind": "article",
-        "published": "2026-12-25T14:17:42Z"
-      }
-    },
-    {
-      "id": "62eea42033cc",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 186,
-        "comments": 58,
-        "hn_url": "https://news.ycombinator.com/item?id=51049698",
-        "kind": "article",
-        "published": "2026-12-25T14:05:26Z"
-      }
-    },
-    {
-      "id": "3edf8d050480",
-      "url": "https://github.com/cl3m/swift-native",
-      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.",
-      "meta": {
-        "points": 42,
-        "comments": 13,
-        "hn_url": "https://news.ycombinator.com/item?id=51049676",
-        "kind": "article",
-        "published": "2026-12-25T14:02:29Z"
-      }
-    },
-    {
-      "id": "bddc6cda0d32",
-      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 66,
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51049653",
-        "kind": "article",
-        "published": "2026-12-25T14:00:12Z"
-      }
-    },
-    {
-      "id": "ff7027e9247b",
-      "url": "https://grugbrain.dev/",
-      "title": "The Grug Brained Developer (2022)",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 654,
-        "comments": 204,
-        "hn_url": "https://news.ycombinator.com/item?id=51049398",
-        "kind": "article",
-        "published": "2026-12-25T13:35:44Z"
-      }
-    },
-    {
-      "id": "a474d1233904",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "title": "Ruby 4.1.0 Released",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 137,
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51049178",
-        "kind": "article",
-        "published": "2026-12-25T13:10:21Z"
-      }
-    },
-    {
-      "id": "10b88bd0c758",
-      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 158,
-        "comments": 54,
-        "hn_url": "https://news.ycombinator.com/item?id=51048999",
-        "kind": "article",
-        "published": "2026-12-25T12:52:34Z"
-      }
-    },
-    {
-      "id": "5e31cf1b4423",
-      "url": "https://news.ycombinator.com/item?id=51048950",
-      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted. Support is of course useless and unreachable.",
-      "meta": {
-        "points": 177,
-        "comments": 74,
-        "hn_url": "https://news.ycombinator.com/item?id=51048950",
-        "kind": "discussion",
-        "published": "2026-12-25T12:47:03Z"
-      }
-    },
-    {
-      "id": "744ea34796e7",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 861,
-        "comments": 389,
-        "hn_url": "https://news.ycombinator.com/item?id=51048937",
-        "kind": "article",
-        "published": "2026-12-25T12:45:18Z"
-      }
-    },
-    {
-      "id": "f2f42782bf17",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 95,
-        "comments": 46,
-        "hn_url": "https://news.ycombinator.com/item?id=51048870",
-        "kind": "article",
-        "published": "2026-12-25T12:36:02Z"
-      }
-    },
-    {
-      "id": "c7525cd9462f",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "title": "How Perplexity made sessions faster",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 54,
-        "comments": 19,
-        "hn_url": "https://news.ycombinator.com/item?id=51048822",
-        "kind": "article",
-        "published": "2026-12-25T12:30:48Z"
-      }
-    },
-    {
-      "id": "11efaa36c28f",
-      "url": "https://pixelart.studio/",
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
-      "meta": {
-        "points": 87,
-        "comments": 55,
-        "hn_url": "https://news.ycombinator.com/item?id=51048456",
-        "kind": "article",
-        "published": "2026-12-25T11:34:31Z"
-      }
-    },
-    {
-      "id": "1b489e07c50c",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 246,
-        "comments": 173,
-        "hn_url": "https://news.ycombinator.com/item?id=51048325",
-        "kind": "article",
-        "published": "2026-12-25T11:12:12Z"
-      }
-    },
-    {
-      "id": "cdae5f3da266",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "source": "hn",
-      "first_seen": "2026-12-25T20:18:06Z",
-      "text": "",
-      "meta": {
-        "points": 207,
-        "comments": 56,
-        "hn_url": "https://news.ycombinator.com/item?id=51047663",
-        "kind": "article",
-        "published": "2026-12-25T09:12:35Z"
-      }
-    },
-    {
-      "id": "34d40a7d42d2",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "title": "51bodila/all-uncensored-ai",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:07Z",
-      "text": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "meta": {
-        "stars": 8800,
-        "topics": [
-          "abliterated",
-          "cli",
-          "gguf",
-          "llm",
-          "local-ai",
-          "local-llm",
-          "offline-ai",
-          "ollama",
-          "privacy",
-          "python",
-          "self-hosted",
-          "uncensored",
-          "uncensored-ai"
-        ],
-        "language": "Python",
-        "created_at": "2026-12-10T16:25:28Z",
-        "pushed_at": "2026-12-26T01:09:52Z",
-        "published": "2026-12-10T16:25:28Z"
-      }
-    },
-    {
-      "id": "a70cae4c16f0",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "title": "sybil-solutions/inference-optimisation-skill",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:07Z",
-      "text": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-      "meta": {
-        "stars": 3871,
-        "topics": [
-          "agent-skill",
-          "benchmarking",
-          "claude-code",
-          "inference",
-          "llm",
-          "speculative-decoding"
-        ],
-        "language": "Python",
-        "created_at": "2026-11-16T18:40:04Z",
-        "pushed_at": "2026-12-04T23:01:33Z",
-        "published": "2026-11-16T18:40:04Z"
-      }
-    },
-    {
-      "id": "353d1cbf5681",
-      "url": "https://github.com/JosssphZhou/poki",
-      "title": "JosssphZhou/poki",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:07Z",
-      "text": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "meta": {
-        "stars": 2947,
-        "topics": [
-          "ai-agents",
-          "ai-assistant",
-          "automation",
-          "claude-code",
-          "computer-use",
-          "gui-agent",
-          "ios",
-          "ios-app",
-          "iphone",
-          "llm",
-          "mcp",
-          "mobile-agent",
-          "model-context-protocol",
-          "open-source",
-          "phone-agent",
-          "swift",
-          "voice-assistant"
-        ],
-        "language": "Swift",
-        "created_at": "2026-11-05T15:04:31Z",
-        "pushed_at": "2026-12-26T21:39:37Z",
-        "published": "2026-11-05T15:04:31Z"
-      }
-    },
-    {
-      "id": "41ab3a822bc2",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "title": "yushu-ing/MacOverseas",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:07Z",
-      "text": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-      "meta": {
-        "stars": 1944,
-        "topics": [
-          "appkit",
-          "apple-intelligence",
-          "apple-maps",
-          "apple-news",
-          "apple-silicon",
-          "cat-app",
-          "chatgpt",
-          "claude",
-          "deepseek",
-          "gemini",
-          "icloud-private-relay",
-          "liquid-glass",
-          "llm",
-          "macos",
-          "macos-app",
-          "macos-utility",
-          "qwen",
-          "siri",
-          "swift",
-          "unlock"
-        ],
-        "language": "Swift",
-        "created_at": "2026-12-16T07:40:07Z",
-        "pushed_at": "2026-12-26T19:24:09Z",
-        "published": "2026-12-16T07:40:07Z"
-      }
-    },
-    {
-      "id": "4e3134df7e80",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "title": "clipy-recorder/clipy",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:07Z",
-      "text": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "meta": {
-        "stars": 6005,
-        "topics": [
-          "ai-agents",
-          "ai-screen-recorder",
-          "claude-code",
-          "claude-code-mod",
-          "claude-code-plugin",
-          "codex",
-          "cursor",
-          "linux",
-          "local-first",
-          "loom-alternative",
-          "macos",
-          "mcp-server",
-          "rust",
-          "screen-recorder",
-          "screen-recording",
-          "tauri",
-          "transcription",
-          "typescript",
-          "video-to-markdown",
-          "windows"
-        ],
-        "language": "Rust",
-        "created_at": "2026-11-22T16:08:49Z",
-        "pushed_at": "2026-12-27T00:36:28Z",
-        "published": "2026-11-22T16:08:49Z"
-      }
-    },
-    {
-      "id": "6887ee6a41c6",
-      "url": "https://github.com/LofiSu/OfferHunter",
-      "title": "LofiSu/OfferHunter",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:08Z",
-      "text": "Open-source STAR resume skill for AI jobs. Use with Claude, ChatGPT, Codex, Grok, and other agents. Bilingual examples, real JD references, and HTML/LaTeX templates. 中文 AI 求职简历。",
-      "meta": {
-        "stars": 225,
-        "topics": [
-          "agent-skills",
-          "ai",
-          "ai-jobs",
-          "ai-resume",
-          "bilingual",
-          "career-development",
-          "claude-code",
-          "codex",
-          "cv-template",
-          "grok",
-          "html-resume",
-          "job-search",
-          "latex-resume",
-          "llm",
-          "machine-learning",
-          "openai-codex",
-          "resume",
-          "resume-builder",
-          "resume-template",
-          "star-method"
-        ],
-        "language": "TeX",
-        "created_at": "2026-11-18T18:17:57Z",
-        "pushed_at": "2026-11-27T15:00:15Z",
-        "published": "2026-11-18T18:17:57Z"
-      }
-    },
-    {
-      "id": "d8604966209f",
-      "url": "https://github.com/General-Sequences/sequence-ai",
-      "title": "General-Sequences/sequence-ai",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:08Z",
-      "text": "SequenceLink serves robot policies from GPUs anywhere: the policy runs on a GPU, and the robot connects to it over the internet. Works with openpi, LeRobot, GR00T and Octo, and with any policy written as a class. pip install sequence-ai",
-      "meta": {
-        "stars": 239,
-        "topics": [
-          "action-chunking",
-          "batching",
-          "cuda-graphs",
-          "gr00t",
-          "inference",
-          "latency",
-          "lerobot",
-          "openpi",
-          "policy-serving",
-          "python",
-          "pytorch",
-          "remote-inference",
-          "robot-learning",
-          "robotics",
-          "scheduling",
-          "sdk",
-          "sequencelink",
-          "vision-language-action",
-          "vla",
-          "websocket"
-        ],
-        "language": "Python",
-        "created_at": "2026-11-17T00:14:54Z",
-        "pushed_at": "2026-12-26T01:03:14Z",
-        "published": "2026-11-17T00:14:54Z"
-      }
-    },
-    {
-      "id": "a4047e79a1d6",
-      "url": "https://github.com/zaxiu88888/issue-rag",
-      "title": "zaxiu88888/issue-rag",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:09Z",
-      "text": "RAG over GitHub issues, with a hand-reviewed eval set and an audit of the judge itself. Reports the interval, not just the best number.",
-      "meta": {
-        "stars": 508,
-        "topics": [
-          "evaluation",
-          "github-issues",
-          "llm",
-          "llm-as-judge",
-          "python",
-          "rag",
-          "retrieval-augmented-generation"
-        ],
-        "language": "Python",
-        "created_at": "2026-11-01T11:32:25Z",
-        "pushed_at": "2026-11-04T06:19:04Z",
-        "published": "2026-11-01T11:32:25Z"
-      }
-    },
-    {
-      "id": "4cb5b77e50df",
-      "url": "https://github.com/commithillproxy/arturia-augmented-voices",
-      "title": "commithillproxy/arturia-augmented-voices",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:09Z",
-      "text": "Blends sampled vocal recordings with synthesized layers and morphs between them in the Windows plugin Arturia Augmented Voices.",
-      "meta": {
-        "stars": 392,
-        "topics": [
-          "arturia",
-          "arturia-5",
-          "arturia-augmented",
-          "arturia-augmented-voices",
-          "arturia-dx7-v-tutorial",
-          "arturia-dx7-v-windows-11",
-          "arturia-filter-mini-tutorial",
-          "arturia-keylab",
-          "arturia-prophet-v-tutorial",
-          "audio-plugin",
-          "augmented-voices",
-          "install-augmented-voices",
-          "midi",
-          "osc",
-          "rag",
-          "setup-arturia-v-collection",
-          "sound-design",
-          "synthesizer",
-          "v-collection",
-          "vst"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-15T22:44:17Z",
-        "pushed_at": "2026-12-24T15:30:27Z",
-        "published": "2026-12-15T22:44:17Z"
-      }
-    },
-    {
-      "id": "47c5920573ce",
-      "url": "https://github.com/micha3l8/agent-os",
-      "title": "micha3l8/agent-os",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:09Z",
-      "text": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
-      "meta": {
-        "stars": 423,
-        "topics": [
-          "agent",
-          "agent-os",
-          "agent-os-advanced-tutorial",
-          "agent-os-basics",
-          "agent-os-desktop",
-          "agent-os-setup-guide",
-          "agent-os-tutorial",
-          "agent-os-workflow-tips",
-          "beginner-agent-os",
-          "cli",
-          "codex",
-          "dsh-plugin",
-          "macos",
-          "ollama",
-          "openclaw",
-          "operating-system",
-          "os",
-          "rag",
-          "self-hosted",
-          "windows"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T22:44:27Z",
-        "pushed_at": "2026-12-24T14:15:02Z",
-        "published": "2026-12-22T22:44:27Z"
-      }
-    },
-    {
-      "id": "d1e1121ff2e9",
-      "url": "https://github.com/masonzhou848/agno-agents",
-      "title": "masonzhou848/agno-agents",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:09Z",
-      "text": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
-      "meta": {
-        "stars": 420,
-        "topics": [
-          "a2a",
-          "agents-sdk",
-          "agno",
-          "agno-agents",
-          "agno-agents-advanced-tutorial",
-          "agno-agents-basics",
-          "agno-agents-initial-setup",
-          "agno-agents-installation-guide",
-          "agno-agents-review",
-          "agno-agents-tutorial",
-          "agno-agents-workflow-tips",
-          "autogen",
-          "beginner-agno-agents",
-          "developer-tools",
-          "gemini",
-          "langchain",
-          "langgraph",
-          "ollama",
-          "rag",
-          "self-hosted"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T22:44:32Z",
-        "pushed_at": "2026-12-24T14:15:11Z",
-        "published": "2026-12-22T22:44:32Z"
-      }
-    },
-    {
-      "id": "2ff07dc7f7b8",
-      "url": "https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio",
-      "title": "Prasetyomedia/cherry-audio-voltage-modular-studio",
-      "source": "github",
-      "first_seen": "2026-12-25T20:18:09Z",
-      "text": "Cherry Audio Voltage Modular Studio provides the company's modular synthesis environment on Windows, combining a virtual rack with patch cables and a library of modules for sound design.",
-      "meta": {
-        "stars": 269,
-        "topics": [
-          "android",
-          "cdc",
-          "cherry",
-          "cherry-audio-voltage",
-          "cherry-audio-voltage-modular",
-          "cherry-audio-voltage-modular-desktop",
-          "cherry-audio-voltage-modular-pc",
-          "cherry-audio-voltage-modular-pro",
-          "cherry-audio-voltage-modular-review",
-          "cherry-audio-voltage-modular-tutorial",
-          "cherry-audio-voltage-modular-windows",
-          "cherry-audio-voltage-modular-windows-11",
-          "cherry-game",
-          "cherry-studio",
-          "cherrypy",
-          "computer-use",
-          "fzf",
-          "ollama",
-          "rag",
-          "unix"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T22:51:55Z",
-        "pushed_at": "2026-12-24T14:15:30Z",
-        "published": "2026-12-22T22:51:55Z"
-      }
-    },
-    {
-      "id": "e0030dd62824",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "title": "Pelican brass band Christmas carols",
-      "source": "blog",
-      "first_seen": "2026-12-25T20:18:10Z",
-      "text": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-25T15:45:33Z"
-      }
-    },
-    {
-      "id": "8555768d3c68",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "title": "Quoting Hang Xu",
-      "source": "blog",
-      "first_seen": "2026-12-25T20:18:10Z",
-      "text": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-18T08:03:51Z"
-      }
-    },
-    {
-      "id": "e73420fba4ba",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "title": "llm-openai-via-codex 0.1a1",
-      "source": "blog",
-      "first_seen": "2026-12-25T20:18:10Z",
-      "text": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-18T07:10:13Z"
-      }
-    },
-    {
-      "id": "ad4322e85381",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "source": "blog",
-      "first_seen": "2026-12-25T20:18:10Z",
-      "text": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-12-25T15:21:32Z"
-      }
-    },
-    {
-      "id": "e24ba72ff7ed",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "source": "blog",
-      "first_seen": "2026-12-25T20:18:12Z",
-      "text": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-12-25T18:28:52Z"
-      }
-    },
-    {
-      "id": "89c144aa7398",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "source": "blog",
-      "first_seen": "2026-12-25T20:18:12Z",
-      "text": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-12-25T17:19:21Z"
-      }
-    },
-    {
-      "id": "e0673355fb32",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "source": "blog",
-      "first_seen": "2026-12-25T20:18:12Z",
-      "text": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-12-25T15:53:47Z"
-      }
-    },
-    {
-      "id": "1f76b7fe38f6",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "title": "150 Years of the Telephone",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 134,
-        "comments": 45,
-        "hn_url": "https://news.ycombinator.com/item?id=51054657",
-        "kind": "article",
-        "published": "2026-12-25T22:34:07Z"
-      }
-    },
-    {
-      "id": "1387d9fdd946",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "title": "End of an Era",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 915,
-        "comments": 762,
-        "hn_url": "https://news.ycombinator.com/item?id=51054158",
-        "kind": "article",
-        "published": "2026-12-25T21:29:57Z"
-      }
-    },
-    {
-      "id": "46206e0e4b49",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 87,
-        "comments": 13,
-        "hn_url": "https://news.ycombinator.com/item?id=51053961",
-        "kind": "article",
-        "published": "2026-12-25T21:11:10Z"
-      }
-    },
-    {
-      "id": "fa5f6478473b",
-      "url": "https://heartofthelake.art/",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 49,
-        "comments": 52,
-        "hn_url": "https://news.ycombinator.com/item?id=51053701",
-        "kind": "article",
-        "published": "2026-12-25T20:44:57Z"
-      }
-    },
-    {
-      "id": "e06f5204c3ed",
-      "url": "https://github.com/daedlock/hyperbox",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 210,
-        "comments": 139,
-        "hn_url": "https://news.ycombinator.com/item?id=51053511",
-        "kind": "article",
-        "published": "2026-12-25T20:26:59Z"
-      }
-    },
-    {
-      "id": "f620fcba7fd7",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "title": "I Built a Ruby Compiler",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 181,
-        "comments": 109,
-        "hn_url": "https://news.ycombinator.com/item?id=51053272",
-        "kind": "article",
-        "published": "2026-12-25T20:05:39Z"
-      }
-    },
-    {
-      "id": "ed76c0b96ecd",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 438,
-        "comments": 277,
-        "hn_url": "https://news.ycombinator.com/item?id=51053188",
-        "kind": "article",
-        "published": "2026-12-25T19:58:31Z"
-      }
-    },
-    {
-      "id": "b10eee39ed43",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
-      "meta": {
-        "points": 548,
-        "comments": 804,
-        "hn_url": "https://news.ycombinator.com/item?id=51053147",
-        "kind": "discussion",
-        "published": "2026-12-25T19:53:20Z"
-      }
-    },
-    {
-      "id": "2b362ec4f711",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "title": "Hy4.1 Flash",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 185,
-        "comments": 54,
-        "hn_url": "https://news.ycombinator.com/item?id=51053113",
-        "kind": "article",
-        "published": "2026-12-25T19:50:33Z"
-      }
-    },
-    {
-      "id": "14cc6d804ef1",
-      "url": "https://www.oreilly.com/tim/herbert/ch07.html",
-      "title": "Dune: The Worm Turns (1981)",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 43,
-        "comments": 17,
-        "hn_url": "https://news.ycombinator.com/item?id=51053047",
-        "kind": "article",
-        "published": "2026-12-25T19:43:09Z"
-      }
-    },
-    {
-      "id": "6845b266dfa0",
-      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "title": "Why does England have green belts?",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 54,
-        "comments": 54,
-        "hn_url": "https://news.ycombinator.com/item?id=51052555",
-        "kind": "article",
-        "published": "2026-12-25T18:49:05Z"
-      }
-    },
-    {
-      "id": "fd7b70cb2cba",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "https://www.space.com/space-exploration/international-space-...",
-      "meta": {
-        "points": 203,
-        "comments": 31,
-        "hn_url": "https://news.ycombinator.com/item?id=51052363",
-        "kind": "article",
-        "published": "2026-12-25T18:32:19Z"
-      }
-    },
-    {
-      "id": "e1e925027ed8",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "title": "What makes a quantum programming language?",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 58,
-        "comments": 11,
-        "hn_url": "https://news.ycombinator.com/item?id=51052017",
-        "kind": "article",
-        "published": "2026-12-25T17:59:16Z"
-      }
-    },
-    {
-      "id": "679d2d2898ab",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "title": "World's largest telescope dome perform its first half-turn",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 148,
-        "comments": 77,
-        "hn_url": "https://news.ycombinator.com/item?id=51051998",
-        "kind": "article",
-        "published": "2026-12-25T17:57:49Z"
-      }
-    },
-    {
-      "id": "710bca1c3b2d",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 165,
-        "comments": 18,
-        "hn_url": "https://news.ycombinator.com/item?id=51051835",
-        "kind": "article",
-        "published": "2026-12-25T17:44:51Z"
-      }
-    },
-    {
-      "id": "9148e31342dd",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 78,
-        "comments": 8,
-        "hn_url": "https://news.ycombinator.com/item?id=51051727",
-        "kind": "article",
-        "published": "2026-12-25T17:35:19Z"
-      }
-    },
-    {
-      "id": "8f6e3795addd",
-      "url": "https://twitter.com/MistralAI/status/2136113685974421903",
-      "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 39,
-        "comments": 10,
-        "hn_url": "https://news.ycombinator.com/item?id=51050546",
-        "kind": "article",
-        "published": "2026-12-25T15:36:31Z"
-      }
-    },
-    {
-      "id": "e91572269f90",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "title": "Post-Millennium Problem 1",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 144,
-        "comments": 58,
-        "hn_url": "https://news.ycombinator.com/item?id=51049767",
-        "kind": "article",
-        "published": "2026-12-25T14:11:51Z"
-      }
-    },
-    {
-      "id": "a555323d8b5c",
-      "url": "https://progklub.si/news/programmable-christmas-tree/",
-      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 49,
-        "comments": 5,
-        "hn_url": "https://news.ycombinator.com/item?id=51049564",
-        "kind": "article",
-        "published": "2026-12-25T13:50:14Z"
-      }
-    },
-    {
-      "id": "4573da7a4e43",
-      "url": "https://teletext.mb21.co.uk/",
-      "title": "The Teletext Museum",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 67,
-        "comments": 16,
-        "hn_url": "https://news.ycombinator.com/item?id=51048642",
-        "kind": "article",
-        "published": "2026-12-25T12:03:11Z"
-      }
-    },
-    {
-      "id": "600e5eb902db",
-      "url": "https://github.com/D-Modem",
-      "title": "A V.92 software modem that connects to real modems, plus the BBS",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 76,
-        "comments": 16,
-        "hn_url": "https://news.ycombinator.com/item?id=51048204",
-        "kind": "article",
-        "published": "2026-12-25T10:52:14Z"
-      }
-    },
-    {
-      "id": "9120df75ff8d",
-      "url": "https://omamobile.org/",
-      "title": "Omarchy on Your Phone",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 31,
-        "comments": 12,
-        "hn_url": "https://news.ycombinator.com/item?id=51046312",
-        "kind": "article",
-        "published": "2026-12-25T05:05:26Z"
-      }
-    },
-    {
-      "id": "580329bef06d",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "title": "A proposal for a new KDE design system",
-      "source": "hn",
-      "first_seen": "2026-12-26T00:42:53Z",
-      "text": "",
-      "meta": {
-        "points": 91,
-        "comments": 57,
-        "hn_url": "https://news.ycombinator.com/item?id=51046184",
-        "kind": "article",
-        "published": "2026-12-25T04:38:21Z"
-      }
-    },
-    {
-      "id": "3aeade938fba",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "blog",
-      "first_seen": "2026-12-26T00:42:58Z",
-      "text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-12-18T08:00:00Z"
-      }
-    },
-    {
-      "id": "9d359cd7469b",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "source": "blog",
-      "first_seen": "2026-12-26T00:43:00Z",
-      "text": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
-      "meta": {
-        "feed": "schneier.com",
-        "published": "2026-12-25T22:01:41Z"
-      }
-    },
-    {
-      "id": "08328fcc73e8",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "title": "AI Used to Recover Shredded Documents",
-      "source": "blog",
-      "first_seen": "2026-12-26T00:43:00Z",
-      "text": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well...",
-      "meta": {
-        "feed": "schneier.com",
-        "published": "2026-12-18T12:01:55Z"
-      }
-    },
-    {
-      "id": "c160a64b505c",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "source": "blog",
-      "first_seen": "2026-12-26T00:43:02Z",
-      "text": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-12-25T22:10:54Z"
-      }
-    },
-    {
-      "id": "3d964ab7de62",
-      "url": "https://www.fsf.org/blogs/community/2026-verified-human",
-      "title": "Are You a Verified Human?",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 51,
-        "comments": 10,
-        "hn_url": "https://news.ycombinator.com/item?id=51057756",
-        "kind": "article",
-        "published": "2026-12-26T05:33:15Z"
-      }
-    },
-    {
-      "id": "4934483f47d0",
-      "url": "https://thiesen.dev/posts/you-are-not-google/",
-      "title": "You Are Not Google",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 82,
-        "comments": 60,
-        "hn_url": "https://news.ycombinator.com/item?id=51057654",
-        "kind": "article",
-        "published": "2026-12-26T05:10:08Z"
-      }
-    },
-    {
-      "id": "ed04adeea85c",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
-      "title": "Goodbye, Indie Hacking",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 111,
-        "comments": 102,
-        "hn_url": "https://news.ycombinator.com/item?id=51057482",
-        "kind": "article",
-        "published": "2026-12-26T04:40:48Z"
-      }
-    },
-    {
-      "id": "439431158980",
-      "url": "https://github.com/rysana-os/ftlc",
-      "title": "FTLC is a _fast_ C and C++ compiler",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 62,
-        "comments": 60,
-        "hn_url": "https://news.ycombinator.com/item?id=51056627",
-        "kind": "article",
-        "published": "2026-12-26T02:35:56Z"
-      }
-    },
-    {
-      "id": "2d635312ecab",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 56,
-        "comments": 21,
-        "hn_url": "https://news.ycombinator.com/item?id=51056536",
-        "kind": "article",
-        "published": "2026-12-26T02:23:44Z"
-      }
-    },
-    {
-      "id": "fd1532bd72be",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 91,
-        "comments": 104,
-        "hn_url": "https://news.ycombinator.com/item?id=51056347",
-        "kind": "article",
-        "published": "2026-12-26T01:55:21Z"
-      }
-    },
-    {
-      "id": "280446ae92c5",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 64,
-        "comments": 9,
-        "hn_url": "https://news.ycombinator.com/item?id=51056331",
-        "kind": "article",
-        "published": "2026-12-26T01:53:14Z"
-      }
-    },
-    {
-      "id": "c06d636c3c66",
-      "url": "https://www.ibtimes.co.uk/doj-rejects-garcia-request-unredacted-epstein-records-1840874",
-      "title": "DOJ Refuses to Hand over Unredacted Epstein Files to Congress",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 36,
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51056140",
-        "kind": "article",
-        "published": "2026-12-26T01:26:01Z"
-      }
-    },
-    {
-      "id": "a56267cfe118",
-      "url": "https://twitter.com/elonmusk/status/2136508265571721228",
-      "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 38,
-        "comments": 16,
-        "hn_url": "https://news.ycombinator.com/item?id=51056117",
-        "kind": "article",
-        "published": "2026-12-26T01:23:46Z"
-      }
-    },
-    {
-      "id": "f277bd263e05",
-      "url": "https://news.ycombinator.com/item?id=51055881",
-      "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "Why is Tesla allowed to install this Grok Bot stuff into my car during car software upgrades? They make it opt out also, with dark patterns to find out how to fully opt out. This should be illegal.",
-      "meta": {
-        "points": 54,
-        "comments": 47,
-        "hn_url": "https://news.ycombinator.com/item?id=51055881",
-        "kind": "discussion",
-        "published": "2026-12-26T00:55:47Z"
-      }
-    },
-    {
-      "id": "ac60b010f302",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 130,
-        "comments": 74,
-        "hn_url": "https://news.ycombinator.com/item?id=51055742",
-        "kind": "article",
-        "published": "2026-12-26T00:39:14Z"
-      }
-    },
-    {
-      "id": "99d53d2722ea",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "title": "Dolphin Progress Release 2612",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 130,
-        "comments": 27,
-        "hn_url": "https://news.ycombinator.com/item?id=51055724",
-        "kind": "article",
-        "published": "2026-12-26T00:37:41Z"
-      }
-    },
-    {
-      "id": "16fc53a67e13",
-      "url": "https://ytimesy.com/blog/bash-only",
-      "title": "Bash is the only tool a coding agent needs",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 112,
-        "comments": 113,
-        "hn_url": "https://news.ycombinator.com/item?id=51055600",
-        "kind": "article",
-        "published": "2026-12-26T00:25:10Z"
-      }
-    },
-    {
-      "id": "c95cdd6caf15",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "title": "Evil Attractor States in LLMs",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 242,
-        "comments": 167,
-        "hn_url": "https://news.ycombinator.com/item?id=51054983",
-        "kind": "article",
-        "published": "2026-12-25T23:17:07Z"
-      }
-    },
-    {
-      "id": "10f1a0bf5879",
-      "url": "https://news.ycombinator.com/item?id=51053043",
-      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan. Sometimes I come up with interesting and explorative projects I then implement. But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way to use my tokens. I thought about running a looped agents which improve my knowledge vault(verification of notes against sources), check my existing projects for bugs; does explorative work in fields I am interested, look for dead code, update documentations. Do you have more interesting ideas? Happy to hear about your strategies (maybe you dont even have this problem) and ideas :)",
-      "meta": {
-        "points": 39,
-        "comments": 27,
-        "hn_url": "https://news.ycombinator.com/item?id=51053043",
-        "kind": "discussion",
-        "published": "2026-12-25T19:42:37Z"
-      }
-    },
-    {
-      "id": "3dd20b667829",
-      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 39,
-        "comments": 31,
-        "hn_url": "https://news.ycombinator.com/item?id=51052341",
-        "kind": "article",
-        "published": "2026-12-25T18:29:40Z"
-      }
-    },
-    {
-      "id": "3fe32946a05e",
-      "url": "https://livewhere.ilias.in/",
-      "title": "LiveWhere: What is it like to live there?",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 35,
-        "comments": 17,
-        "hn_url": "https://news.ycombinator.com/item?id=51052117",
-        "kind": "article",
-        "published": "2026-12-25T18:06:58Z"
-      }
-    },
-    {
-      "id": "b8553593681e",
-      "url": "https://github.com/cr0sh/leo-public",
-      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 36,
-        "comments": 8,
-        "hn_url": "https://news.ycombinator.com/item?id=51050915",
-        "kind": "article",
-        "published": "2026-12-25T16:15:17Z"
-      }
-    },
-    {
-      "id": "12b72817ca8b",
-      "url": "https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html",
-      "title": "After self-hosting my email for 23 years I have thrown in the towel (2022)",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 31,
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51050711",
-        "kind": "article",
-        "published": "2026-12-25T15:54:48Z"
-      }
-    },
-    {
-      "id": "0c8500548b23",
-      "url": "https://strongkindfree.com/",
-      "title": "Strong. Kind. Free. A minimalist framework for a good life",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 37,
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51050688",
-        "kind": "article",
-        "published": "2026-12-25T15:51:30Z"
-      }
-    },
-    {
-      "id": "db8881b34fa5",
-      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-      "title": "Cohere and AlephAlpha Merged",
-      "source": "hn",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "",
-      "meta": {
-        "points": 34,
-        "comments": 7,
-        "hn_url": "https://news.ycombinator.com/item?id=51049674",
-        "kind": "article",
-        "published": "2026-12-25T14:02:10Z"
-      }
-    },
-    {
-      "id": "31b0ca330bad",
-      "url": "https://github.com/codeWithNitish01/OpenUltron",
-      "title": "codeWithNitish01/OpenUltron",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:01Z",
-      "text": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-      "meta": {
-        "stars": 4914,
-        "topics": [
-          "ai-agent",
-          "ai-assistant",
-          "android",
-          "computer-use",
-          "jarvis",
-          "llm",
-          "local-first",
-          "nemotron",
-          "ollama",
-          "openjarvis",
-          "openrouter",
-          "privacy",
-          "python",
-          "react",
-          "speech-recognition",
-          "ultron",
-          "voice-assistant",
-          "wake-word",
-          "whisper",
-          "windows"
-        ],
-        "language": "Python",
-        "created_at": "2026-11-28T06:10:41Z",
-        "pushed_at": "2026-12-26T23:10:01Z",
-        "published": "2026-11-28T06:10:41Z"
-      }
-    },
-    {
-      "id": "79d0cae836bd",
-      "url": "https://github.com/Morrowmake/fitq",
-      "title": "Morrowmake/fitq",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:03Z",
-      "text": "FITQ 2.0: Open, engine-agnostic trellis weight format (sharded safetensors, 0.5–8 bpw, direct INT8) & CUDA/ROCm/Metal quantizer with sensitivity allocation, personalization, and +0 B healing.",
-      "meta": {
-        "stars": 228,
-        "topics": [
-          "apple-silicon",
-          "cuda",
-          "fitq",
-          "inference",
-          "int8",
-          "llm",
-          "mixture-of-experts",
-          "moe",
-          "quantization",
-          "rocm",
-          "safetensors",
-          "trellis-quantization"
-        ],
-        "language": "Python",
-        "created_at": "2026-12-02T03:52:01Z",
-        "pushed_at": "2026-12-26T21:14:16Z",
-        "published": "2026-12-02T03:52:01Z"
-      }
-    },
-    {
-      "id": "f40df2101e80",
-      "url": "https://github.com/gilangpereira07/cherry-audio-mg-1-plus",
-      "title": "gilangpereira07/cherry-audio-mg-1-plus",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "Cherry Audio Mg 1 Plus is a software recreation of the Minimoog synthesizer that lets producers build and save classic analog bass and lead patches.",
-      "meta": {
-        "stars": 366,
-        "topics": [
-          "android",
-          "cherry",
-          "cherry-audio-mg-1",
-          "cherry-audio-mg-1-desktop",
-          "cherry-audio-mg-1-pc",
-          "cherry-audio-mg-1-review",
-          "cherry-audio-mg-1-tutorial",
-          "cherry-audio-mg-1-windows",
-          "cherry-audio-mg-plus-advanced-tutorial",
-          "cherry-audio-mg-plus-basics",
-          "cherry-audio-mg-plus-beginners",
-          "cherry-audio-mg-plus-new-version",
-          "cherry-audio-mg-plus-setup-guide",
-          "cherry-audio-mg-plus-workflow-tips",
-          "cherry-audio-voltage-modular-tutorial",
-          "cherry-game",
-          "cherrypy",
-          "computer-use",
-          "ollama",
-          "rag"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T22:50:53Z",
-        "pushed_at": "2026-12-24T14:15:35Z",
-        "published": "2026-12-22T22:50:53Z"
-      }
-    },
-    {
-      "id": "02468e7823a1",
-      "url": "https://github.com/redstardeploy137/turbopuffer",
-      "title": "redstardeploy137/turbopuffer",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "Turbopuffer is a vector and full-text search engine that stores its index directly in object storage for serverless retrieval.",
-      "meta": {
-        "stars": 325,
-        "topics": [
-          "agentic-workflow",
-          "data-backup",
-          "data-exploration-and-preprocessing",
-          "data-export",
-          "data-import",
-          "desktop",
-          "full-text-search",
-          "git-backend",
-          "headless",
-          "object-storage",
-          "rag",
-          "self-hosted",
-          "turbopuffer",
-          "turbopuffer-comparison",
-          "turbopuffer-complete",
-          "turbopuffer-portable",
-          "turbopuffer-tutorial",
-          "turbopuffer-ultimate",
-          "vector-search",
-          "version-control-system"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T23:38:02Z",
-        "pushed_at": "2026-12-24T14:17:06Z",
-        "published": "2026-12-22T23:38:02Z"
-      }
-    },
-    {
-      "id": "a39c9f7aef1d",
-      "url": "https://github.com/krishnaghosh502/refact-ai",
-      "title": "krishnaghosh502/refact-ai",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
-      "meta": {
-        "stars": 393,
-        "topics": [
-          "agents",
-          "animation",
-          "developer-tools",
-          "maven",
-          "on-prem",
-          "plugin",
-          "rag",
-          "refact-ai",
-          "refact-ai-desktop",
-          "refact-ai-pc",
-          "refact-ai-pro",
-          "refact-ai-review",
-          "refact-ai-tutorial",
-          "refact-ai-windows",
-          "refact-ai-windows-11",
-          "refactoring",
-          "self-hosted",
-          "static-analysis",
-          "swe-bench",
-          "unreal-engine-5"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T23:21:02Z",
-        "pushed_at": "2026-12-24T14:16:08Z",
-        "published": "2026-12-22T23:21:02Z"
-      }
-    },
-    {
-      "id": "cc9c86a87b9f",
-      "url": "https://github.com/daniel-ngo82/qdrant",
-      "title": "daniel-ngo82/qdrant",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "Stores, indexes and searches high-dimensional vectors with filtering and payload support in Qdrant.",
-      "meta": {
-        "stars": 323,
-        "topics": [
-          "embeddings",
-          "fastapi",
-          "image-search",
-          "langchain",
-          "ollama",
-          "pinecone",
-          "qdrant",
-          "qdrant-complete",
-          "qdrant-desktop",
-          "qdrant-latest",
-          "qdrant-pc",
-          "qdrant-portable",
-          "qdrant-premium",
-          "qdrant-review",
-          "qdrant-tutorial",
-          "qdrant-ultimate",
-          "rag",
-          "retrieval-augmented-generation",
-          "self-hosted",
-          "vector-data-management"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T23:43:26Z",
-        "pushed_at": "2026-12-24T14:17:30Z",
-        "published": "2026-12-22T23:43:26Z"
-      }
-    },
-    {
-      "id": "cdac1643e1b2",
-      "url": "https://github.com/Gunesmonica86/milvus",
-      "title": "Gunesmonica86/milvus",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
-      "meta": {
-        "stars": 322,
-        "topics": [
-          "agent",
-          "anns",
-          "chatbot",
-          "faiss",
-          "image-search",
-          "knowledge-base",
-          "langchain",
-          "milvus",
-          "milvus-complete",
-          "milvus-desktop",
-          "milvus-documentation",
-          "milvus-latest",
-          "milvus-portable",
-          "milvus-premium",
-          "milvus-review",
-          "milvus-tutorial",
-          "milvus-ultimate",
-          "rag",
-          "sdk",
-          "semantic-search"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T23:45:36Z",
-        "pushed_at": "2026-12-24T14:17:28Z",
-        "published": "2026-12-22T23:45:36Z"
-      }
-    },
-    {
-      "id": "f3399e9ebe88",
-      "url": "https://github.com/AlbertoJiang/semantic-kernel",
-      "title": "AlbertoJiang/semantic-kernel",
-      "source": "github",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "Microsoft's Semantic Kernel is an open-source SDK for building AI agents and integrating large language models into applications, with plugin orchestration and memory support for Windows and cross-platform developers.",
-      "meta": {
-        "stars": 321,
-        "topics": [
-          "agents",
-          "beginner-semantic-kernel",
-          "dotnet",
-          "kernel",
-          "knowledge-graph",
-          "metadata",
-          "pytorch",
-          "rag",
-          "sdk",
-          "semantic-kernel",
-          "semantic-kernel-advanced-tutorial",
-          "semantic-kernel-alternative",
-          "semantic-kernel-basics",
-          "semantic-kernel-installation-guide",
-          "semantic-kernel-system-requirements",
-          "semantic-kernel-tutorial",
-          "semantic-release",
-          "semantic-segmentation",
-          "semantic-web",
-          "transformer"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T23:35:05Z",
-        "pushed_at": "2026-12-24T14:16:55Z",
-        "published": "2026-12-22T23:35:05Z"
-      }
-    },
-    {
-      "id": "7937d54a3be5",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "blog",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-12-18T11:30:00Z"
-      }
-    },
-    {
-      "id": "d7e1ba763c15",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "source": "blog",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-12-18T08:00:00Z"
-      }
-    },
-    {
-      "id": "73dd2a7b8870",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "title": "Market beyond your means",
-      "source": "blog",
-      "first_seen": "2026-12-26T09:12:04Z",
-      "text": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-12-18T00:00:00Z"
-      }
-    },
-    {
-      "id": "6bce76f2428a",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "source": "blog",
-      "first_seen": "2026-12-26T09:12:05Z",
-      "text": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "meta": {
-        "feed": "blog.google",
-        "published": "2026-12-18T16:00:00Z"
-      }
-    },
-    {
-      "id": "dd8a7e0f9141",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "source": "blog",
-      "first_seen": "2026-12-26T09:12:05Z",
-      "text": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-26T05:10:47Z"
-      }
-    },
-    {
-      "id": "088f77620a60",
-      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-      "source": "blog",
-      "first_seen": "2026-12-26T09:12:06Z",
-      "text": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation.",
-      "meta": {
-        "feed": "googleprojectzero.blogspot.com",
-        "published": "2026-12-18T08:00:00Z"
-      }
-    },
-    {
-      "id": "90da9cebf1c7",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "source": "blog",
-      "first_seen": "2026-12-26T09:12:06Z",
-      "text": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-12-26T06:46:11Z"
-      }
-    },
-    {
-      "id": "a9af9ae6594c",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 822,
-        "comments": 345,
-        "hn_url": "https://news.ycombinator.com/item?id=51062875",
-        "kind": "article",
-        "published": "2026-12-26T16:19:19Z"
-      }
-    },
-    {
-      "id": "55b0486606ad",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 547,
-        "comments": 282,
-        "hn_url": "https://news.ycombinator.com/item?id=51062162",
-        "kind": "article",
-        "published": "2026-12-26T15:33:02Z"
-      }
-    },
-    {
-      "id": "2dd5cb59a388",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 223,
-        "comments": 140,
-        "hn_url": "https://news.ycombinator.com/item?id=51062125",
-        "kind": "article",
-        "published": "2026-12-26T15:29:30Z"
-      }
-    },
-    {
-      "id": "b22f0f4dfc6c",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 249,
-        "comments": 142,
-        "hn_url": "https://news.ycombinator.com/item?id=51062008",
-        "kind": "article",
-        "published": "2026-12-26T15:20:23Z"
-      }
-    },
-    {
-      "id": "b115dc56050a",
-      "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
-      "title": "US warship spotted off Cuba as fears of military strike mount",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 97,
-        "comments": 131,
-        "hn_url": "https://news.ycombinator.com/item?id=51061973",
-        "kind": "article",
-        "published": "2026-12-26T15:18:05Z"
-      }
-    },
-    {
-      "id": "76ae0a6247fe",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
-      "meta": {
-        "points": 1385,
-        "comments": 1002,
-        "hn_url": "https://news.ycombinator.com/item?id=51061881",
-        "kind": "discussion",
-        "published": "2026-12-26T15:10:46Z"
-      }
-    },
-    {
-      "id": "c0e7367c6d10",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 298,
-        "comments": 333,
-        "hn_url": "https://news.ycombinator.com/item?id=51061657",
-        "kind": "article",
-        "published": "2026-12-26T14:51:39Z"
-      }
-    },
-    {
-      "id": "99e1dd27dfca",
-      "url": "https://status.gem.com",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 107,
-        "comments": 77,
-        "hn_url": "https://news.ycombinator.com/item?id=51061402",
-        "kind": "article",
-        "published": "2026-12-26T14:28:07Z"
-      }
-    },
-    {
-      "id": "dcbc9ddfd9c7",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 159,
-        "comments": 106,
-        "hn_url": "https://news.ycombinator.com/item?id=51061295",
-        "kind": "article",
-        "published": "2026-12-26T14:19:02Z"
-      }
-    },
-    {
-      "id": "4cfb00c16d16",
-      "url": "https://100toolkit.com/blog/kh101-finland/",
-      "title": "One Flipped Bit Sent Russian Missile into Finland",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 33,
-        "comments": 25,
-        "hn_url": "https://news.ycombinator.com/item?id=51061201",
-        "kind": "article",
-        "published": "2026-12-26T14:11:10Z"
-      }
-    },
-    {
-      "id": "21b7aca2df56",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?",
-      "meta": {
-        "points": 164,
-        "comments": 140,
-        "hn_url": "https://news.ycombinator.com/item?id=51061126",
-        "kind": "discussion",
-        "published": "2026-12-26T14:04:54Z"
-      }
-    },
-    {
-      "id": "9d4c2af1e8bf",
-      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 85,
-        "comments": 61,
-        "hn_url": "https://news.ycombinator.com/item?id=51060935",
-        "kind": "article",
-        "published": "2026-12-26T13:43:39Z"
-      }
-    },
-    {
-      "id": "50a8c245c7a5",
-      "url": "https://news.ycombinator.com/item?id=51060903",
-      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "And how critical is it in reality? Are we already used to the fact that AI can make things up? Or there is still hope that it will be fixed?",
-      "meta": {
-        "points": 54,
-        "comments": 103,
-        "hn_url": "https://news.ycombinator.com/item?id=51060903",
-        "kind": "discussion",
-        "published": "2026-12-26T13:37:46Z"
-      }
-    },
-    {
-      "id": "6d574da462dd",
-      "url": "https://namios.dev/#",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 334,
-        "comments": 172,
-        "hn_url": "https://news.ycombinator.com/item?id=51060641",
-        "kind": "article",
-        "published": "2026-12-26T13:08:10Z"
-      }
-    },
-    {
-      "id": "885238e4d948",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 312,
-        "comments": 334,
-        "hn_url": "https://news.ycombinator.com/item?id=51060623",
-        "kind": "article",
-        "published": "2026-12-26T13:05:59Z"
-      }
-    },
-    {
-      "id": "46630aefd8bd",
-      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
-      "title": "A Year of GrapheneOS",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 90,
-        "comments": 57,
-        "hn_url": "https://news.ycombinator.com/item?id=51060211",
-        "kind": "article",
-        "published": "2026-12-26T12:09:13Z"
-      }
-    },
-    {
-      "id": "45ae5d725954",
-      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-      "title": "London's facial recognition cameras blur the lines between security and privacy",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 140,
-        "comments": 156,
-        "hn_url": "https://news.ycombinator.com/item?id=51059804",
-        "kind": "article",
-        "published": "2026-12-26T11:10:31Z"
-      }
-    },
-    {
-      "id": "3b758437e174",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
-      "meta": {
-        "points": 231,
-        "comments": 64,
-        "hn_url": "https://news.ycombinator.com/item?id=51059526",
-        "kind": "article",
-        "published": "2026-12-26T10:26:18Z"
-      }
-    },
-    {
-      "id": "ec3e9f9e102f",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "title": "Glibc cbrt is not monotonic",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 87,
-        "comments": 24,
-        "hn_url": "https://news.ycombinator.com/item?id=51058956",
-        "kind": "article",
-        "published": "2026-12-26T08:55:13Z"
-      }
-    },
-    {
-      "id": "0d44edb5d5e5",
-      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
-      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 41,
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51058253",
-        "kind": "article",
-        "published": "2026-12-26T07:02:46Z"
-      }
-    },
-    {
-      "id": "d80d60292e46",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "title": "Happy Eyeballs v3 in Firefox",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 164,
-        "comments": 98,
-        "hn_url": "https://news.ycombinator.com/item?id=51058181",
-        "kind": "article",
-        "published": "2026-12-26T06:49:32Z"
-      }
-    },
-    {
-      "id": "9b2edadbe8ad",
-      "url": "https://github.com/resarytrew/bookworm",
-      "title": "Bookworm is a 3D PDF reader",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 96,
-        "comments": 32,
-        "hn_url": "https://news.ycombinator.com/item?id=51058093",
-        "kind": "article",
-        "published": "2026-12-26T06:32:15Z"
-      }
-    },
-    {
-      "id": "d7a12fe7d65c",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 194,
-        "comments": 202,
-        "hn_url": "https://news.ycombinator.com/item?id=51058031",
-        "kind": "article",
-        "published": "2026-12-26T06:21:09Z"
-      }
-    },
-    {
-      "id": "a69dc25c1eee",
-      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-      "title": "Iran vows to destroy US AI infrastructure if war resumes",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 37,
-        "comments": 39,
-        "hn_url": "https://news.ycombinator.com/item?id=51056597",
-        "kind": "article",
-        "published": "2026-12-26T02:32:50Z"
-      }
-    },
-    {
-      "id": "324d29ff2f86",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "title": "Hardening Neural Networks for Space",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 43,
-        "comments": 8,
-        "hn_url": "https://news.ycombinator.com/item?id=51055548",
-        "kind": "article",
-        "published": "2026-12-26T00:19:57Z"
-      }
-    },
-    {
-      "id": "08948c92f42a",
-      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-      "title": "Sonic the Hedgehog 1 and 2 source code",
-      "source": "hn",
-      "first_seen": "2026-12-26T17:02:54Z",
-      "text": "",
-      "meta": {
-        "points": 36,
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51052939",
-        "kind": "article",
-        "published": "2026-12-25T19:32:12Z"
-      }
-    },
-    {
-      "id": "a89a06d4a1fc",
-      "url": "https://github.com/KrisWuli006/k-graph-saas",
-      "title": "KrisWuli006/k-graph-saas",
-      "source": "github",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
-      "meta": {
-        "stars": 946,
-        "topics": [
-          "document-qa",
-          "entity-extraction",
-          "graph-visualization",
-          "graphrag",
-          "hybrid-search",
-          "knowledge-base",
-          "knowledge-graph",
-          "llm",
-          "mcp-server",
-          "milvus",
-          "multi-tenant",
-          "neo4j",
-          "rag",
-          "retrieval-augmented-generation",
-          "saas",
-          "self-hosted",
-          "vector-search"
-        ],
-        "language": "Python",
-        "created_at": "2026-12-10T00:58:14Z",
-        "pushed_at": "2026-12-26T13:38:47Z",
-        "published": "2026-12-10T00:58:14Z"
-      }
-    },
-    {
-      "id": "d90d92e8ed05",
-      "url": "https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite",
-      "title": "labsdigital95/cherry-audio-voltage-modular-ignite",
-      "source": "github",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "For modular synth newcomers, Cherry Audio Voltage Modular Ignite is the Windows app that gives you a rack of virtual modules for patching and playing sounds.",
-      "meta": {
-        "stars": 393,
-        "topics": [
-          "android",
-          "cdc",
-          "cherry",
-          "cherry-audio-voltage",
-          "cherry-audio-voltage-modular",
-          "cherry-audio-voltage-modular-desktop",
-          "cherry-audio-voltage-modular-pc",
-          "cherry-audio-voltage-modular-pro",
-          "cherry-audio-voltage-modular-review",
-          "cherry-audio-voltage-modular-tutorial",
-          "cherry-audio-voltage-modular-windows",
-          "cherry-audio-voltage-modular-windows-11",
-          "cherry-cljs",
-          "cherry-game",
-          "cherrypy",
-          "computer-use",
-          "fzf",
-          "ollama",
-          "rag",
-          "unix"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T22:51:22Z",
-        "pushed_at": "2026-12-24T14:15:30Z",
-        "published": "2026-12-22T22:51:22Z"
-      }
-    },
-    {
-      "id": "c83ad88e1362",
-      "url": "https://github.com/nugroho-jose/mcp-hub",
-      "title": "nugroho-jose/mcp-hub",
-      "source": "github",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
-      "meta": {
-        "stars": 422,
-        "topics": [
-          "agents",
-          "codex",
-          "cursor",
-          "desktop-app",
-          "developer-tools",
-          "mcp-client",
-          "mcp-hub",
-          "mcp-hub-advanced-tutorial",
-          "mcp-hub-basics",
-          "mcp-hub-desktop",
-          "mcp-hub-for-beginners",
-          "mcp-hub-review",
-          "mcp-hub-tutorial",
-          "mcp-hub-workflow-tips",
-          "mcp-security",
-          "mcp-server",
-          "mcp-tools",
-          "mcp-tutorial",
-          "rag",
-          "self-hosted"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T23:27:01Z",
-        "pushed_at": "2026-12-24T14:16:26Z",
-        "published": "2026-12-22T23:27:01Z"
-      }
-    },
-    {
-      "id": "58c1c5882ea3",
-      "url": "https://github.com/Jtarasov78/baml-boundary",
-      "title": "Jtarasov78/baml-boundary",
-      "source": "github",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit reporting. Compliance and platform teams.",
-      "meta": {
-        "stars": 367,
-        "topics": [
-          "12-factor",
-          "12-factor-agents",
-          "alternative-to-baml-boundary",
-          "baml",
-          "baml-boundary",
-          "baml-boundary-advanced-tutorial",
-          "baml-boundary-basics",
-          "baml-boundary-installation-guide",
-          "baml-boundary-system-requirements",
-          "baml-boundary-tutorial",
-          "beginner-baml-boundary",
-          "dspy",
-          "graph-db",
-          "guardrails",
-          "kuzu",
-          "programming-language",
-          "rag",
-          "sorbet",
-          "structured-data",
-          "wpf"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T22:49:29Z",
-        "pushed_at": "2026-12-24T14:15:40Z",
-        "published": "2026-12-22T22:49:29Z"
-      }
-    },
-    {
-      "id": "9972cd28f95a",
-      "url": "https://github.com/Andrea-ellis1991/llamaindex",
-      "title": "Andrea-ellis1991/llamaindex",
-      "source": "github",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
-      "meta": {
-        "stars": 366,
-        "topics": [
-          "chatbot",
-          "course",
-          "gpt-3",
-          "langchain",
-          "llamaindex",
-          "llamaindex-comparison",
-          "llamaindex-desktop",
-          "llamaindex-observability",
-          "llamaindex-pc",
-          "llamaindex-portable",
-          "llamaindex-review",
-          "llamaindex-tutorial",
-          "llamaindex-tutorials",
-          "llamaindex-ultimate",
-          "llamaindex-windows",
-          "llamaindex-windows-11",
-          "llms",
-          "rag",
-          "smolagents",
-          "tutorial"
-        ],
-        "language": "Rust",
-        "created_at": "2026-12-22T23:39:44Z",
-        "pushed_at": "2026-12-24T14:17:10Z",
-        "published": "2026-12-22T23:39:44Z"
-      }
-    },
-    {
-      "id": "d0c14dbf5a76",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-12-18T00:00:00Z"
-      }
-    },
-    {
-      "id": "82e2ef08ecd1",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-12-18T00:00:00Z"
-      }
-    },
-    {
-      "id": "d89c0cd582d7",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "title": "From better models to faster inference with Etched",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:58Z",
-      "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "meta": {
-        "feed": "openai.com",
-        "published": "2026-12-18T00:00:00Z"
-      }
-    },
-    {
-      "id": "e1d75e375dd7",
-      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "title": "datasette-sparklines 0.1",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-25T08:57:27Z"
-      }
-    },
-    {
-      "id": "f3a3fa97a48c",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-18T21:31:00Z"
-      }
-    },
-    {
-      "id": "2865f0bf5356",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "title": "datasette-import-from-url 0.1a1",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-18T19:58:31Z"
-      }
-    },
-    {
-      "id": "e8be404c71f0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "title": "datasette-open-data-search 0.1a0",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-18T19:54:46Z"
-      }
-    },
-    {
-      "id": "545cacf34dc7",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-18T17:30:39Z"
-      }
-    },
-    {
-      "id": "acb691f532d0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette --root Tags: datasette , uv",
-      "meta": {
-        "feed": "simonwillison.net",
-        "published": "2026-12-18T15:33:37Z"
-      }
-    },
-    {
-      "id": "a0736b3e1d47",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-12-26T16:49:38Z"
-      }
-    },
-    {
-      "id": "9b2c4d7d0ff5",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-12-26T15:32:34Z"
-      }
-    },
-    {
-      "id": "a9693e80f52c",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-      "meta": {
-        "feed": "bleepingcomputer.com",
-        "published": "2026-12-26T14:31:40Z"
-      }
-    },
-    {
-      "id": "4fab0446dd88",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:02:59Z",
-      "text": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
-      "meta": {
-        "feed": "schneier.com",
-        "published": "2026-12-18T22:03:46Z"
-      }
-    },
-    {
-      "id": "b9394972bca7",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "source": "blog",
-      "first_seen": "2026-12-26T17:03:01Z",
-      "text": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "meta": {
-        "feed": "feeds.feedburner.com",
-        "published": "2026-12-26T08:47:44Z"
-      }
-    },
-    {
       "id": "1b717d2664bb",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
@@ -2769,26 +8,11 @@
       "first_seen": "2026-12-26T21:09:35Z",
       "text": "",
       "meta": {
-        "points": 153,
-        "comments": 74,
+        "points": 203,
+        "comments": 85,
         "hn_url": "https://news.ycombinator.com/item?id=51063954",
         "kind": "article",
         "published": "2026-12-26T17:35:31Z"
-      }
-    },
-    {
-      "id": "209d3e29d40f",
-      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-      "source": "hn",
-      "first_seen": "2026-12-26T21:09:35Z",
-      "text": "",
-      "meta": {
-        "points": 68,
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=51063915",
-        "kind": "article",
-        "published": "2026-12-26T17:32:50Z"
       }
     },
     {
@@ -2799,8 +23,8 @@
       "first_seen": "2026-12-26T21:09:35Z",
       "text": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
       "meta": {
-        "points": 165,
-        "comments": 219,
+        "points": 194,
+        "comments": 278,
         "hn_url": "https://news.ycombinator.com/item?id=51063812",
         "kind": "discussion",
         "published": "2026-12-26T17:23:59Z"
@@ -2814,8 +38,8 @@
       "first_seen": "2026-12-26T21:09:35Z",
       "text": "",
       "meta": {
-        "points": 82,
-        "comments": 60,
+        "points": 99,
+        "comments": 71,
         "hn_url": "https://news.ycombinator.com/item?id=51063338",
         "kind": "article",
         "published": "2026-12-26T16:48:44Z"
@@ -2829,8 +53,8 @@
       "first_seen": "2026-12-26T21:09:35Z",
       "text": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me? 2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation. 3 - I enjoy the work I do. I like providing feedback to juniors (or colleagues) and see how their style and quality of decisions improves over time. How are we going to teach programmers (or LLM operators) to get better if we don’t review the output of their work? PS: Please don’t compare jumping from assembly to hig",
       "meta": {
-        "points": 282,
-        "comments": 277,
+        "points": 316,
+        "comments": 302,
         "hn_url": "https://news.ycombinator.com/item?id=51063238",
         "kind": "discussion",
         "published": "2026-12-26T16:42:17Z"
@@ -2844,8 +68,8 @@
       "first_seen": "2026-12-26T21:09:35Z",
       "text": "",
       "meta": {
-        "points": 108,
-        "comments": 45,
+        "points": 109,
+        "comments": 49,
         "hn_url": "https://news.ycombinator.com/item?id=51062716",
         "kind": "article",
         "published": "2026-12-26T16:09:16Z"
@@ -2859,8 +83,8 @@
       "first_seen": "2026-12-26T21:09:35Z",
       "text": "",
       "meta": {
-        "points": 32,
-        "comments": 66,
+        "points": 34,
+        "comments": 70,
         "hn_url": "https://news.ycombinator.com/item?id=51060978",
         "kind": "article",
         "published": "2026-12-26T13:48:56Z"
@@ -2949,7 +173,7 @@
       "first_seen": "2026-12-26T21:09:36Z",
       "text": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
       "meta": {
-        "stars": 1826,
+        "stars": 1838,
         "topics": [
           "biorxiv",
           "biosignals",
@@ -2980,7 +204,7 @@
       "first_seen": "2026-12-26T21:09:37Z",
       "text": "Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up.",
       "meta": {
-        "stars": 642,
+        "stars": 663,
         "topics": [
           "artificial-intelligence",
           "autonomous-systems",
@@ -3128,8 +352,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 50,
-        "comments": 15,
+        "points": 124,
+        "comments": 96,
         "hn_url": "https://news.ycombinator.com/item?id=51068653",
         "kind": "article",
         "published": "2026-12-27T00:26:40Z"
@@ -3143,8 +367,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 105,
-        "comments": 40,
+        "points": 134,
+        "comments": 73,
         "hn_url": "https://news.ycombinator.com/item?id=51068225",
         "kind": "article",
         "published": "2026-12-26T23:38:35Z"
@@ -3158,8 +382,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 36,
-        "comments": 7,
+        "points": 68,
+        "comments": 15,
         "hn_url": "https://news.ycombinator.com/item?id=51068052",
         "kind": "article",
         "published": "2026-12-26T23:19:56Z"
@@ -3173,8 +397,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800 Here are mine: Technical skills: - (ported over from last year) Create an e2e project that earns money as a side gig. It's time to put my product and technical knowledge to practice and actually build something people want. Now that AI agents are advanced, I can build more sophisticated work pipelines, letting me experiment with more ideas faster. - Tinker with cheap hardware products to improve practical aspects of my life. For example, forking the CrossPoint Reader firmware on an e-reader to show an up-to-date weather forecast, dashboards, calendar, etc. Claude is amazingly good at this. I was surprised to learn that CrossPoint does not support automatic periodic refreshes (likely due to battery drain concerns), thus I am creating a fork to do so. This will unblock all these features. - Explore closed- and open-source visual AI models. That includes video generation and models that create a 3d model from pictures. This domain fascinates me but I haven't explored it much yet. Non-technical skills: - Optimize my investment portfolio for optimal allocation and tax efficiency. Right now my stock/bonds ratio is suboptimal and spread out across countries which adds tax penalties. I want to spend this year optimizing my investments f",
       "meta": {
-        "points": 32,
-        "comments": 52,
+        "points": 54,
+        "comments": 67,
         "hn_url": "https://news.ycombinator.com/item?id=51067587",
         "kind": "discussion",
         "published": "2026-12-26T22:31:58Z"
@@ -3188,8 +412,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 92,
-        "comments": 62,
+        "points": 235,
+        "comments": 147,
         "hn_url": "https://news.ycombinator.com/item?id=51067212",
         "kind": "article",
         "published": "2026-12-26T21:54:54Z"
@@ -3203,26 +427,11 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 38,
-        "comments": 18,
+        "points": 66,
+        "comments": 71,
         "hn_url": "https://news.ycombinator.com/item?id=51067022",
         "kind": "article",
         "published": "2026-12-26T21:38:21Z"
-      }
-    },
-    {
-      "id": "18dc87c001e9",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "source": "hn",
-      "first_seen": "2026-12-27T03:06:36Z",
-      "text": "",
-      "meta": {
-        "points": 128,
-        "comments": 28,
-        "hn_url": "https://news.ycombinator.com/item?id=51066798",
-        "kind": "article",
-        "published": "2026-12-26T21:18:28Z"
       }
     },
     {
@@ -3233,8 +442,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 72,
-        "comments": 98,
+        "points": 85,
+        "comments": 126,
         "hn_url": "https://news.ycombinator.com/item?id=51066780",
         "kind": "article",
         "published": "2026-12-26T21:16:53Z"
@@ -3248,8 +457,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 137,
-        "comments": 41,
+        "points": 231,
+        "comments": 86,
         "hn_url": "https://news.ycombinator.com/item?id=51066416",
         "kind": "article",
         "published": "2026-12-26T20:44:20Z"
@@ -3263,8 +472,8 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "",
       "meta": {
-        "points": 126,
-        "comments": 96,
+        "points": 204,
+        "comments": 166,
         "hn_url": "https://news.ycombinator.com/item?id=51066178",
         "kind": "article",
         "published": "2026-12-26T20:23:20Z"
@@ -3278,7 +487,7 @@
       "first_seen": "2026-12-27T03:06:36Z",
       "text": "a stickman game set inside a school notebook",
       "meta": {
-        "points": 31,
+        "points": 34,
         "comments": 20,
         "hn_url": "https://news.ycombinator.com/item?id=51061284",
         "kind": "article",
@@ -3308,7 +517,7 @@
       "first_seen": "2026-12-27T03:06:37Z",
       "text": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
       "meta": {
-        "stars": 10359,
+        "stars": 10358,
         "topics": [
           "agent-harness",
           "agent-orchestration",
@@ -3333,7 +542,7 @@
         ],
         "language": "JavaScript",
         "created_at": "2026-10-29T02:43:14Z",
-        "pushed_at": "2026-12-26T15:50:27Z",
+        "pushed_at": "2026-12-27T16:42:20Z",
         "published": "2026-10-29T02:43:14Z"
       }
     },
@@ -3345,7 +554,7 @@
       "first_seen": "2026-12-27T03:06:37Z",
       "text": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "meta": {
-        "stars": 9653,
+        "stars": 9734,
         "topics": [
           "assembly",
           "avx2",
@@ -3364,7 +573,7 @@
         ],
         "language": "Assembly",
         "created_at": "2026-11-25T07:28:51Z",
-        "pushed_at": "2026-12-26T21:41:35Z",
+        "pushed_at": "2026-12-27T21:49:07Z",
         "published": "2026-11-25T07:28:51Z"
       }
     },
@@ -3376,7 +585,7 @@
       "first_seen": "2026-12-27T03:06:37Z",
       "text": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "meta": {
-        "stars": 5460,
+        "stars": 5496,
         "topics": [
           "accessibility-testing",
           "ai-agents",
@@ -3413,7 +622,7 @@
       "first_seen": "2026-12-27T03:06:37Z",
       "text": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "meta": {
-        "stars": 7644,
+        "stars": 7662,
         "topics": [
           "ai-agents",
           "automation",
@@ -3429,7 +638,7 @@
         ],
         "language": "TypeScript",
         "created_at": "2026-11-03T08:02:11Z",
-        "pushed_at": "2026-12-26T12:13:54Z",
+        "pushed_at": "2026-12-27T21:24:43Z",
         "published": "2026-11-03T08:02:11Z"
       }
     },
@@ -3441,7 +650,7 @@
       "first_seen": "2026-12-27T03:06:37Z",
       "text": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. ",
       "meta": {
-        "stars": 6471,
+        "stars": 6513,
         "topics": [
           "ai-agents",
           "appkit",
@@ -3459,7 +668,7 @@
         ],
         "language": "Rust",
         "created_at": "2026-11-02T01:29:01Z",
-        "pushed_at": "2026-12-27T03:06:30Z",
+        "pushed_at": "2026-12-28T00:22:29Z",
         "published": "2026-11-02T01:29:01Z"
       }
     },
@@ -3471,7 +680,7 @@
       "first_seen": "2026-12-27T03:06:39Z",
       "text": "The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere.",
       "meta": {
-        "stars": 1658,
+        "stars": 1656,
         "topics": [
           "aws",
           "glm",
@@ -3498,7 +707,7 @@
       "first_seen": "2026-12-27T03:06:39Z",
       "text": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
       "meta": {
-        "stars": 422,
+        "stars": 441,
         "topics": [
           "agent",
           "embedding",
@@ -3609,7 +818,7 @@
       "first_seen": "2026-12-27T03:06:39Z",
       "text": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
       "meta": {
-        "stars": 420,
+        "stars": 440,
         "topics": [
           "agent",
           "alternative-to-weave-wandb",
@@ -3674,89 +883,1381 @@
         "pushed_at": "2026-12-24T14:16:15Z",
         "published": "2026-12-22T23:21:01Z"
       }
+    },
+    {
+      "id": "9544241178be",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 530,
+        "comments": 166,
+        "hn_url": "https://news.ycombinator.com/item?id=51072633",
+        "kind": "article",
+        "published": "2026-12-27T11:10:56Z"
+      }
+    },
+    {
+      "id": "53fdb9ebe7e8",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 440,
+        "comments": 181,
+        "hn_url": "https://news.ycombinator.com/item?id=51072336",
+        "kind": "article",
+        "published": "2026-12-27T10:13:54Z"
+      }
+    },
+    {
+      "id": "d7bbb5154d79",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 497,
+        "comments": 248,
+        "hn_url": "https://news.ycombinator.com/item?id=51072023",
+        "kind": "article",
+        "published": "2026-12-27T09:16:39Z"
+      }
+    },
+    {
+      "id": "1287f0cc1220",
+      "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+      "title": "Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 57,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51071514",
+        "kind": "article",
+        "published": "2026-12-27T07:51:08Z"
+      }
+    },
+    {
+      "id": "b87a3d2adaf4",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "title": "Dav1d 1.6.0 Concorde",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 256,
+        "comments": 52,
+        "hn_url": "https://news.ycombinator.com/item?id=51071146",
+        "kind": "article",
+        "published": "2026-12-27T06:48:48Z"
+      }
+    },
+    {
+      "id": "7a3ce2f4b986",
+      "url": "https://stryker-mutator.io/docs/",
+      "title": "What is mutation testing?",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 81,
+        "comments": 60,
+        "hn_url": "https://news.ycombinator.com/item?id=51071138",
+        "kind": "article",
+        "published": "2026-12-27T06:47:44Z"
+      }
+    },
+    {
+      "id": "940c8448ce21",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "title": "Europe builds world-class EVs – but will Americans pay the price?",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 41,
+        "comments": 59,
+        "hn_url": "https://news.ycombinator.com/item?id=51070619",
+        "kind": "article",
+        "published": "2026-12-27T05:12:31Z"
+      }
+    },
+    {
+      "id": "f89281e19a49",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 141,
+        "comments": 68,
+        "hn_url": "https://news.ycombinator.com/item?id=51070459",
+        "kind": "article",
+        "published": "2026-12-27T04:46:00Z"
+      }
+    },
+    {
+      "id": "d6ca66c397ee",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 110,
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=51070392",
+        "kind": "article",
+        "published": "2026-12-27T04:36:46Z"
+      }
+    },
+    {
+      "id": "271add791d1f",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "title": "New Model Decay",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 41,
+        "comments": 37,
+        "hn_url": "https://news.ycombinator.com/item?id=51070318",
+        "kind": "article",
+        "published": "2026-12-27T04:25:33Z"
+      }
+    },
+    {
+      "id": "319ab42324ca",
+      "url": "https://osaidefense.org/",
+      "title": "OSAI Defense",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 160,
+        "comments": 50,
+        "hn_url": "https://news.ycombinator.com/item?id=51070257",
+        "kind": "article",
+        "published": "2026-12-27T04:16:32Z"
+      }
+    },
+    {
+      "id": "ad268cda06aa",
+      "url": "https://github.com/ghassan-gaidi/parrot",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 47,
+        "comments": 18,
+        "hn_url": "https://news.ycombinator.com/item?id=51070233",
+        "kind": "article",
+        "published": "2026-12-27T04:11:48Z"
+      }
+    },
+    {
+      "id": "b703fd06f8d3",
+      "url": "https://dither-lang.netlify.app/",
+      "title": "Dither is a programming language for creative coding",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 190,
+        "comments": 48,
+        "hn_url": "https://news.ycombinator.com/item?id=51070142",
+        "kind": "article",
+        "published": "2026-12-27T03:57:34Z"
+      }
+    },
+    {
+      "id": "6e499354eb9d",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 219,
+        "comments": 438,
+        "hn_url": "https://news.ycombinator.com/item?id=51070087",
+        "kind": "article",
+        "published": "2026-12-27T03:47:52Z"
+      }
+    },
+    {
+      "id": "b75c44bfd21b",
+      "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 64,
+        "comments": 34,
+        "hn_url": "https://news.ycombinator.com/item?id=51069721",
+        "kind": "article",
+        "published": "2026-12-27T02:56:20Z"
+      }
+    },
+    {
+      "id": "af9ca7a55eaa",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "title": "Ask HN: How Would AI Smell?",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?",
+      "meta": {
+        "points": 75,
+        "comments": 87,
+        "hn_url": "https://news.ycombinator.com/item?id=51069669",
+        "kind": "discussion",
+        "published": "2026-12-27T02:48:26Z"
+      }
+    },
+    {
+      "id": "26288f9d9619",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 69,
+        "comments": 30,
+        "hn_url": "https://news.ycombinator.com/item?id=51069573",
+        "kind": "article",
+        "published": "2026-12-27T02:35:48Z"
+      }
+    },
+    {
+      "id": "8c13ed7382b1",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 78,
+        "comments": 17,
+        "hn_url": "https://news.ycombinator.com/item?id=51069516",
+        "kind": "article",
+        "published": "2026-12-27T02:28:47Z"
+      }
+    },
+    {
+      "id": "fc808b913599",
+      "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/",
+      "title": "Windows to get real NVMe support",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 34,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=51067649",
+        "kind": "article",
+        "published": "2026-12-26T22:38:20Z"
+      }
+    },
+    {
+      "id": "307c47905bbb",
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "title": "Ask HN: Is your 3D printer worth the time and money?",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints? I am thinking to get one for my 6 year old for next year. so what do you think? are 3D printers still a novelty gadgets ?",
+      "meta": {
+        "points": 62,
+        "comments": 105,
+        "hn_url": "https://news.ycombinator.com/item?id=51067585",
+        "kind": "discussion",
+        "published": "2026-12-26T22:31:45Z"
+      }
+    },
+    {
+      "id": "01b3d3240030",
+      "url": "https://news.ycombinator.com/item?id=51066065",
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "Why do capitalist societies appear to be doing so little to prepare for the possibility of mass unemployment due to AI? Maybe this is actually a rational strategy? By waiting to see what happens, governments can gradually transition toward a UBI-based economy as AI replaces human labor and increases productivity. Perhaps transitioning to UBI too quickly would lead to an economic apocalypse of its own?",
+      "meta": {
+        "points": 36,
+        "comments": 55,
+        "hn_url": "https://news.ycombinator.com/item?id=51066065",
+        "kind": "discussion",
+        "published": "2026-12-26T20:14:06Z"
+      }
+    },
+    {
+      "id": "e2180f204ad3",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 516,
+        "comments": 41,
+        "hn_url": "https://news.ycombinator.com/item?id=51065904",
+        "kind": "article",
+        "published": "2026-12-26T20:01:22Z"
+      }
+    },
+    {
+      "id": "65fb42fb583f",
+      "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
+      "title": "Women 'groomed' by their female therapists",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 35,
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=51065058",
+        "kind": "article",
+        "published": "2026-12-26T18:57:33Z"
+      }
+    },
+    {
+      "id": "d0682df28156",
+      "url": "https://gaissmai.github.io/bart/",
+      "title": "How BART (Balanced Routing Tables) works",
+      "source": "hn",
+      "first_seen": "2026-12-27T12:14:50Z",
+      "text": "",
+      "meta": {
+        "points": 51,
+        "comments": 27,
+        "hn_url": "https://news.ycombinator.com/item?id=51062572",
+        "kind": "article",
+        "published": "2026-12-26T16:00:24Z"
+      }
+    },
+    {
+      "id": "dfdb11271cb6",
+      "url": "https://github.com/eko-reddy/vectara",
+      "title": "eko-reddy/vectara",
+      "source": "github",
+      "first_seen": "2026-12-27T12:14:52Z",
+      "text": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
+      "meta": {
+        "stars": 439,
+        "topics": [
+          "agents",
+          "algolia",
+          "apachesolr",
+          "built-with-fern",
+          "elixir",
+          "evaluation-metrics",
+          "framework",
+          "hallucination-detection",
+          "nlp",
+          "nx",
+          "rag",
+          "retrieval-augmented-generation",
+          "search",
+          "vectara",
+          "vectara-complete",
+          "vectara-desktop",
+          "vectara-features",
+          "vectara-portable",
+          "vectara-premium",
+          "vectara-ultimate"
+        ],
+        "language": "Rust",
+        "created_at": "2026-12-22T23:42:23Z",
+        "pushed_at": "2026-12-24T14:17:22Z",
+        "published": "2026-12-22T23:42:23Z"
+      }
+    },
+    {
+      "id": "7a19ac4fb2fb",
+      "url": "https://github.com/jyotisidorov/haystack-ai",
+      "title": "jyotisidorov/haystack-ai",
+      "source": "github",
+      "first_seen": "2026-12-27T12:14:52Z",
+      "text": "Haystack AI is a desktop search tool that indexes your local documents and email so you can find anything with a plain-language query.",
+      "meta": {
+        "stars": 439,
+        "topics": [
+          "agent-framework",
+          "api",
+          "findmy",
+          "genai",
+          "haystack",
+          "haystack-ai",
+          "haystack-ai-desktop",
+          "haystack-ai-pc",
+          "haystack-ai-plugin",
+          "haystack-ai-pro",
+          "haystack-ai-review",
+          "haystack-ai-tutorial",
+          "haystack-ai-windows",
+          "haystack-ai-windows-11",
+          "information-retrieval",
+          "langchain",
+          "llms",
+          "nlp",
+          "rag",
+          "semantic-search"
+        ],
+        "language": "Rust",
+        "created_at": "2026-12-22T22:58:39Z",
+        "pushed_at": "2026-12-24T14:16:05Z",
+        "published": "2026-12-22T22:58:39Z"
+      }
+    },
+    {
+      "id": "865e9b7a1706",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "source": "blog",
+      "first_seen": "2026-12-27T12:14:53Z",
+      "text": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-12-27T11:54:04Z"
+      }
+    },
+    {
+      "id": "577c5aa62caf",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source": "blog",
+      "first_seen": "2026-12-27T12:14:53Z",
+      "text": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-12-27T10:05:56Z"
+      }
+    },
+    {
+      "id": "b34e890b7dde",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "source": "blog",
+      "first_seen": "2026-12-27T12:14:53Z",
+      "text": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-12-19T23:56:01Z"
+      }
+    },
+    {
+      "id": "4f6bc478807e",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "title": "Quoting Maciej Cegłowski",
+      "source": "blog",
+      "first_seen": "2026-12-27T12:14:53Z",
+      "text": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-12-19T21:53:24Z"
+      }
+    },
+    {
+      "id": "2d05c0423e5c",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "title": "Windows 3.1 source code leaked",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 143,
+        "comments": 28,
+        "hn_url": "https://news.ycombinator.com/item?id=51075782",
+        "kind": "article",
+        "published": "2026-12-27T16:58:30Z"
+      }
+    },
+    {
+      "id": "53084d857203",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 429,
+        "comments": 83,
+        "hn_url": "https://news.ycombinator.com/item?id=51075712",
+        "kind": "article",
+        "published": "2026-12-27T16:51:00Z"
+      }
+    },
+    {
+      "id": "9715a9f88bb0",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 212,
+        "comments": 100,
+        "hn_url": "https://news.ycombinator.com/item?id=51074580",
+        "kind": "article",
+        "published": "2026-12-27T15:05:27Z"
+      }
+    },
+    {
+      "id": "4d1fe06858b5",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 908,
+        "comments": 412,
+        "hn_url": "https://news.ycombinator.com/item?id=51074546",
+        "kind": "article",
+        "published": "2026-12-27T15:02:38Z"
+      }
+    },
+    {
+      "id": "0f1ee0be9447",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 166,
+        "comments": 188,
+        "hn_url": "https://news.ycombinator.com/item?id=51074534",
+        "kind": "article",
+        "published": "2026-12-27T14:50:31Z",
+        "feed": "deepmind.google"
+      }
+    },
+    {
+      "id": "98d6b11e0d4d",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "title": "Ask HN: What software is made by humans?",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "I can't find a list of software made entirely without the help of AI. All I can find are lists of software that doesn't integrate AI features, but when you check their github, they have AGENTS.md or LLM commits.",
+      "meta": {
+        "points": 58,
+        "comments": 67,
+        "hn_url": "https://news.ycombinator.com/item?id=51073954",
+        "kind": "discussion",
+        "published": "2026-12-27T14:08:15Z"
+      }
+    },
+    {
+      "id": "3c93c85dd4f9",
+      "url": "https://tinyapps.org/",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 311,
+        "comments": 60,
+        "hn_url": "https://news.ycombinator.com/item?id=51073734",
+        "kind": "article",
+        "published": "2026-12-27T13:45:12Z"
+      }
+    },
+    {
+      "id": "2439b5d51133",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 342,
+        "comments": 269,
+        "hn_url": "https://news.ycombinator.com/item?id=51073598",
+        "kind": "article",
+        "published": "2026-12-27T13:29:24Z"
+      }
+    },
+    {
+      "id": "9d0eca2e244b",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an explanation from mathematics, physics, biology, computer science, economics, human behaviour or any other discipline. What's your favourite explanation of this kind? What makes it particularly beautiful to you? And what do you see differently as a consequence of understanding it? - John Brockman I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on [edge.org](https://edge.org/annual-question/what-is-your-favorite-deep-elegant-or-beautiful-explanation) Previous entries in the series: - December 13th, 2026 | What are you optimistic about? (https://news.ycombinator.com/item?id=50872798) - December 14th, 2026 | What questions are you asking yourself? (https://news.ycombinator.com/item?id=50890738) - December 15th, 2026 | What is the most important invention in the past 2000 years? (https://news.ycombinator.com/item?id=50901285) - December 16th, 2026 | What is today's most important unreported story? (https://news.ycombinator.com/item?id=50918296) - December 17th, 2026 | What Questions Have Dissapeared? (https://news.ycombinator.com/item?id=50937460) - December 18th, 2026 | What Now? (https://news.ycombina",
+      "meta": {
+        "points": 358,
+        "comments": 367,
+        "hn_url": "https://news.ycombinator.com/item?id=51073273",
+        "kind": "discussion",
+        "published": "2026-12-27T12:48:39Z"
+      }
+    },
+    {
+      "id": "a2bee893776a",
+      "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "title": "Why you should still hire human engineers",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 59,
+        "comments": 67,
+        "hn_url": "https://news.ycombinator.com/item?id=51073219",
+        "kind": "article",
+        "published": "2026-12-27T12:42:29Z"
+      }
+    },
+    {
+      "id": "18ac9562055d",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 114,
+        "comments": 129,
+        "hn_url": "https://news.ycombinator.com/item?id=51073170",
+        "kind": "article",
+        "published": "2026-12-27T12:36:53Z"
+      }
+    },
+    {
+      "id": "eff5dfff095c",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 38,
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51072625",
+        "kind": "article",
+        "published": "2026-12-27T11:09:55Z"
+      }
+    },
+    {
+      "id": "eb0e15b1f066",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "https://www.economist.com/interactive/1843/2026/09/18/cocain...",
+      "meta": {
+        "points": 293,
+        "comments": 148,
+        "hn_url": "https://news.ycombinator.com/item?id=51072509",
+        "kind": "article",
+        "published": "2026-12-27T10:48:46Z"
+      }
+    },
+    {
+      "id": "1ac3745ea724",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 103,
+        "comments": 28,
+        "hn_url": "https://news.ycombinator.com/item?id=51072320",
+        "kind": "article",
+        "published": "2026-12-27T10:10:21Z"
+      }
+    },
+    {
+      "id": "43da2e86e18c",
+      "url": "https://news.ycombinator.com/item?id=51071910",
+      "title": "Ask HN: Writing a Book",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "I'm writing a sci-fi/fantasy book series, I'm 117 pages in. Where would one post it to get feedback?",
+      "meta": {
+        "points": 38,
+        "comments": 44,
+        "hn_url": "https://news.ycombinator.com/item?id=51071910",
+        "kind": "discussion",
+        "published": "2026-12-27T09:00:01Z"
+      }
+    },
+    {
+      "id": "5f2593d07934",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "title": "Can AI do your taxes? Not quite yet",
+      "source": "hn",
+      "first_seen": "2026-12-27T19:16:21Z",
+      "text": "",
+      "meta": {
+        "points": 32,
+        "comments": 72,
+        "hn_url": "https://news.ycombinator.com/item?id=51067754",
+        "kind": "article",
+        "published": "2026-12-26T22:49:13Z"
+      }
+    },
+    {
+      "id": "d8ce408c4034",
+      "url": "https://github.com/future-agi/omega",
+      "title": "future-agi/omega",
+      "source": "github",
+      "first_seen": "2026-12-27T19:16:22Z",
+      "text": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "meta": {
+        "stars": 6768,
+        "topics": [
+          "agent-framework",
+          "ai-agents",
+          "autonomous-agents",
+          "mcp",
+          "multi-agent",
+          "open-source",
+          "python",
+          "typescript"
+        ],
+        "language": "TypeScript",
+        "created_at": "2026-12-10T07:24:56Z",
+        "pushed_at": "2026-12-27T22:54:16Z",
+        "published": "2026-12-10T07:24:56Z"
+      }
+    },
+    {
+      "id": "71aef398ebb3",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "title": "Publishing Git repos with a static site generator",
+      "source": "blog",
+      "first_seen": "2026-12-27T19:16:25Z",
+      "text": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "meta": {
+        "feed": "simonwillison.net",
+        "published": "2026-12-27T12:25:25Z"
+      }
+    },
+    {
+      "id": "7838044629c9",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "source": "blog",
+      "first_seen": "2026-12-27T19:16:25Z",
+      "text": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "meta": {
+        "feed": "bleepingcomputer.com",
+        "published": "2026-12-27T16:40:59Z"
+      }
+    },
+    {
+      "id": "4668cf3b6457",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "source": "blog",
+      "first_seen": "2026-12-27T19:16:25Z",
+      "text": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "meta": {
+        "feed": "bleepingcomputer.com",
+        "published": "2026-12-27T15:37:46Z"
+      }
+    },
+    {
+      "id": "ceb892929eaf",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 59,
+        "comments": 45,
+        "hn_url": "https://news.ycombinator.com/item?id=51079241",
+        "kind": "article",
+        "published": "2026-12-27T23:05:55Z"
+      }
+    },
+    {
+      "id": "776e5623c75e",
+      "url": "https://hackerdude.tech/vault/Anubis/",
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 43,
+        "comments": 15,
+        "hn_url": "https://news.ycombinator.com/item?id=51078422",
+        "kind": "article",
+        "published": "2026-12-27T21:31:43Z"
+      }
+    },
+    {
+      "id": "cbfeb43883fb",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 58,
+        "comments": 52,
+        "hn_url": "https://news.ycombinator.com/item?id=51078365",
+        "kind": "article",
+        "published": "2026-12-27T21:24:28Z"
+      }
+    },
+    {
+      "id": "2947d0b66ed3",
+      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "title": "You Had No Taste Before AI",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 33,
+        "comments": 16,
+        "hn_url": "https://news.ycombinator.com/item?id=51077529",
+        "kind": "article",
+        "published": "2026-12-27T19:57:12Z"
+      }
+    },
+    {
+      "id": "ca86b96028d9",
+      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "title": "The anime girl blocking bots from websites",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 106,
+        "comments": 115,
+        "hn_url": "https://news.ycombinator.com/item?id=51077295",
+        "kind": "article",
+        "published": "2026-12-27T19:34:00Z"
+      }
+    },
+    {
+      "id": "308ef73869ab",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "title": "AI debt insurance cost surges to record level",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 158,
+        "comments": 84,
+        "hn_url": "https://news.ycombinator.com/item?id=51077249",
+        "kind": "article",
+        "published": "2026-12-27T19:28:49Z"
+      }
+    },
+    {
+      "id": "e2a0e8235432",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "title": "Things AI won't do in 2027",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 97,
+        "comments": 94,
+        "hn_url": "https://news.ycombinator.com/item?id=51077159",
+        "kind": "article",
+        "published": "2026-12-27T19:18:59Z"
+      }
+    },
+    {
+      "id": "ca258285d4ec",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 43,
+        "comments": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=51076992",
+        "kind": "article",
+        "published": "2026-12-27T19:02:55Z"
+      }
+    },
+    {
+      "id": "21c0b61adaeb",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 238,
+        "comments": 87,
+        "hn_url": "https://news.ycombinator.com/item?id=51076855",
+        "kind": "article",
+        "published": "2026-12-27T18:46:34Z"
+      }
+    },
+    {
+      "id": "bdd4bdfd1c11",
+      "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 32,
+        "comments": 43,
+        "hn_url": "https://news.ycombinator.com/item?id=51075762",
+        "kind": "article",
+        "published": "2026-12-27T16:56:13Z"
+      }
+    },
+    {
+      "id": "b2456b093bb2",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 72,
+        "comments": 9,
+        "hn_url": "https://news.ycombinator.com/item?id=51075346",
+        "kind": "article",
+        "published": "2026-12-27T16:16:26Z"
+      }
+    },
+    {
+      "id": "39472ce05ca5",
+      "url": "https://osmates.com/",
+      "title": "OSMates, Parallels Alternative for macOS",
+      "source": "hn",
+      "first_seen": "2026-12-28T00:22:24Z",
+      "text": "",
+      "meta": {
+        "points": 35,
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51071534",
+        "kind": "article",
+        "published": "2026-12-27T07:54:18Z"
+      }
+    },
+    {
+      "id": "116dad2ea71e",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "title": "mankidev/antialgorithm",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:30Z",
+      "text": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "meta": {
+        "stars": 2502,
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-skills",
+          "codex",
+          "creative-writing",
+          "creativity",
+          "design",
+          "llm",
+          "naming",
+          "svg",
+          "ui-design"
+        ],
+        "language": "Python",
+        "created_at": "2026-11-14T09:48:23Z",
+        "pushed_at": "2026-12-23T03:56:32Z",
+        "published": "2026-11-14T09:48:23Z"
+      }
+    },
+    {
+      "id": "de37ba9f4e66",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "title": "opensetlabs/openset-llm",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:30Z",
+      "text": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "meta": {
+        "stars": 2020,
+        "topics": [
+          "ai",
+          "avx512",
+          "cpu-inference",
+          "edge-ai",
+          "gguf",
+          "inference-engine",
+          "llama-cpp",
+          "llm",
+          "llm-inference",
+          "local-ai",
+          "local-llm",
+          "no-gpu",
+          "on-device-ai",
+          "openai-api",
+          "openai-compatible",
+          "quantization",
+          "qwen",
+          "self-hosted",
+          "speculative-decoding",
+          "ternary"
+        ],
+        "language": "Python",
+        "created_at": "2026-11-13T12:45:59Z",
+        "pushed_at": "2026-12-09T17:09:14Z",
+        "published": "2026-11-13T12:45:59Z"
+      }
+    },
+    {
+      "id": "08928c042022",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "title": "gogoymh/ontology-anything",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:30Z",
+      "text": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "meta": {
+        "stars": 1935,
+        "topics": [
+          "ai-agents",
+          "entity-extraction",
+          "grpc",
+          "information-extraction",
+          "json-ld",
+          "knowledge-graph",
+          "llm",
+          "mcp",
+          "multimodal",
+          "ontology",
+          "rag",
+          "rust",
+          "yuniverse"
+        ],
+        "language": "Rust",
+        "created_at": "2026-12-06T03:33:08Z",
+        "pushed_at": "2026-12-25T01:20:06Z",
+        "published": "2026-12-06T03:33:08Z"
+      }
+    },
+    {
+      "id": "ad5490fa8dbc",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "title": "Sudhendra/pretrain-index",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:30Z",
+      "text": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "meta": {
+        "stars": 1824,
+        "topics": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mcp-server",
+          "multimodal",
+          "pretraining"
+        ],
+        "language": "TypeScript",
+        "created_at": "2026-12-19T21:14:14Z",
+        "pushed_at": "2026-12-27T22:32:51Z",
+        "published": "2026-12-19T21:14:14Z"
+      }
+    },
+    {
+      "id": "9a2d977585a6",
+      "url": "https://github.com/nexu-io/opengame",
+      "title": "nexu-io/opengame",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:31Z",
+      "text": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "meta": {
+        "stars": 7861,
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-game-generator",
+          "claude-code",
+          "codex",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "game-development",
+          "game-engine",
+          "indie-game",
+          "local-first",
+          "mcp",
+          "mini-games",
+          "playable-ads",
+          "threejs",
+          "unity",
+          "unreal-engine",
+          "vibe-coding",
+          "wechat-minigame"
+        ],
+        "language": "TypeScript",
+        "created_at": "2026-11-25T10:35:45Z",
+        "pushed_at": "2026-12-27T22:13:37Z",
+        "published": "2026-11-25T10:35:45Z"
+      }
+    },
+    {
+      "id": "cf40ae8edf5e",
+      "url": "https://github.com/Future-Proof-DS/interactive-ai-ml-tools",
+      "title": "Future-Proof-DS/interactive-ai-ml-tools",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:32Z",
+      "text": "Free interactive tools for data scientists to learn MLOps, ML system design and agentic analytics: a production ML system map, ML project structure, data drift simulator, agentic analytics system map and AI evals.",
+      "meta": {
+        "stars": 308,
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "data-drift",
+          "data-science",
+          "interactive-learning",
+          "llm-evaluation",
+          "machine-learning",
+          "ml-system-design",
+          "mlops",
+          "model-monitoring",
+          "text-to-sql"
+        ],
+        "language": null,
+        "created_at": "2026-11-02T13:44:28Z",
+        "pushed_at": "2026-11-02T14:15:50Z",
+        "published": "2026-11-02T13:44:28Z"
+      }
+    },
+    {
+      "id": "1ba1a77f15b4",
+      "url": "https://github.com/oy-ai/konyok",
+      "title": "oy-ai/konyok",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:32Z",
+      "text": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+      "meta": {
+        "stars": 190,
+        "topics": [
+          "ai",
+          "apple-silicon",
+          "continuous-batching",
+          "cubecl",
+          "gguf",
+          "gpu",
+          "inference-engine",
+          "llama-cpp",
+          "llm",
+          "llm-inference",
+          "local-llm",
+          "machine-learning",
+          "macos",
+          "metal",
+          "mixture-of-experts",
+          "openai-api",
+          "qwen",
+          "rust",
+          "self-hosted",
+          "speculative-decoding"
+        ],
+        "language": "Rust",
+        "created_at": "2026-12-22T11:17:45Z",
+        "pushed_at": "2026-12-27T21:21:07Z",
+        "published": "2026-12-22T11:17:45Z"
+      }
+    },
+    {
+      "id": "c6e0f6fe1d32",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "title": "ShinMegamiBoson/lookatmyquant",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:33Z",
+      "text": "Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors",
+      "meta": {
+        "stars": 1564,
+        "topics": [
+          "ai-safety",
+          "apple-silicon",
+          "cuda",
+          "inference",
+          "inkling",
+          "ios",
+          "kv-cache",
+          "llm",
+          "mlx",
+          "moe",
+          "quantization",
+          "qwen",
+          "speculative-decoding",
+          "swift",
+          "trellis-quantization"
+        ],
+        "language": "Python",
+        "created_at": "2026-10-31T17:40:04Z",
+        "pushed_at": "2026-12-24T13:10:31Z",
+        "published": "2026-10-31T17:40:04Z"
+      }
+    },
+    {
+      "id": "c5d3b6d5be5c",
+      "url": "https://github.com/Veloresearch/kinetic",
+      "title": "Veloresearch/kinetic",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:33Z",
+      "text": "The open engine for running AI on your own computer. Fast, exact, open source.",
+      "meta": {
+        "stars": 326,
+        "topics": [
+          "cuda",
+          "gguf",
+          "inference",
+          "llama-cpp",
+          "llm",
+          "local-ai",
+          "rust",
+          "vulkan"
+        ],
+        "language": "Rust",
+        "created_at": "2026-11-10T11:03:39Z",
+        "pushed_at": "2026-12-15T23:09:28Z",
+        "published": "2026-11-10T11:03:39Z"
+      }
+    },
+    {
+      "id": "ac7ebcb5bc2d",
+      "url": "https://github.com/aryamandarda/tamserve",
+      "title": "aryamandarda/tamserve",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:33Z",
+      "text": "Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the original code, about 4x less GPU memory, the same accuracy.",
+      "meta": {
+        "stars": 310,
+        "topics": [
+          "batching",
+          "computer-vision",
+          "edgetam",
+          "gpu",
+          "inference",
+          "model-serving",
+          "object-tracking",
+          "pytorch",
+          "sam2",
+          "segment-anything",
+          "video-segmentation"
+        ],
+        "language": "Python",
+        "created_at": "2026-11-11T08:25:48Z",
+        "pushed_at": "2026-12-08T14:48:59Z",
+        "published": "2026-11-11T08:25:48Z"
+      }
+    },
+    {
+      "id": "7dde3b33b285",
+      "url": "https://github.com/zellige-ai/basinkv",
+      "title": "zellige-ai/basinkv",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:33Z",
+      "text": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+      "meta": {
+        "stars": 248,
+        "topics": [
+          "apple-silicon",
+          "cuda",
+          "inference",
+          "kv-cache",
+          "llama-cpp",
+          "llm",
+          "metal",
+          "quantization",
+          "rocm",
+          "sglang",
+          "sparse-attention",
+          "vllm"
+        ],
+        "language": "Python",
+        "created_at": "2026-12-01T00:32:11Z",
+        "pushed_at": "2026-12-27T19:20:43Z",
+        "published": "2026-12-01T00:32:11Z"
+      }
+    },
+    {
+      "id": "9f12aa9d7ffb",
+      "url": "https://github.com/Heman10x-NGU/llama.blood",
+      "title": "Heman10x-NGU/llama.blood",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:33Z",
+      "text": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+      "meta": {
+        "stars": 236,
+        "topics": [
+          "anthropic",
+          "apple-silicon",
+          "blood-lang",
+          "claude-code",
+          "cuda",
+          "gguf",
+          "h100",
+          "inference",
+          "kv-cache",
+          "llama-cpp",
+          "llm",
+          "local-llm",
+          "metal",
+          "nvidia",
+          "openai"
+        ],
+        "language": "Python",
+        "created_at": "2026-12-25T12:11:51Z",
+        "pushed_at": "2026-12-27T22:31:20Z",
+        "published": "2026-12-25T12:11:51Z"
+      }
+    },
+    {
+      "id": "13935a87102c",
+      "url": "https://github.com/weavon/weavon",
+      "title": "weavon/weavon",
+      "source": "github",
+      "first_seen": "2026-12-28T00:22:33Z",
+      "text": "Drop-in Pandoc 3.15 replacement in safe Rust. 67 input and 86 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
+      "meta": {
+        "stars": 1435,
+        "topics": [
+          "better-pandoc",
+          "citeproc",
+          "document-converter",
+          "docx",
+          "drop-in-replacement",
+          "epub",
+          "faster-pandoc",
+          "html",
+          "latex",
+          "llm",
+          "lua",
+          "markdown",
+          "pandoc",
+          "pandoc-alternative",
+          "pandoc-replacement",
+          "pdf",
+          "rag",
+          "rust",
+          "weavon",
+          "webassembly"
+        ],
+        "language": "Rust",
+        "created_at": "2026-11-09T20:51:25Z",
+        "pushed_at": "2026-12-27T23:43:44Z",
+        "published": "2026-11-09T20:51:25Z"
+      }
     }
   ],
   "recent_labels": [
-    {
-      "ts": "2026-12-25T06:07:33Z",
-      "digest_date": "2026-12-24",
-      "item_id": "8d83c6f157ba",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "title": "GLM-5.4 ships 754B open weights on a new Loop Transformer",
-      "tier": "headline",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-12-25T06:07:33Z",
-      "digest_date": "2026-12-24",
-      "item_id": "7633dadf49bd",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "title": "PyMilvus's own release pipeline shipped an AI-credential stealer",
-      "tier": "discovery",
-      "source": "blog",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-12-25T06:07:33Z",
-      "digest_date": "2026-12-24",
-      "item_id": "153121eda8d6",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "title": "Two security flaws found in PewDiePie's Odysseus AI workspace",
-      "tier": "discovery",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-12-25T06:07:33Z",
-      "digest_date": "2026-12-24",
-      "item_id": "e7dcba7f02f4",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "title": "ServiceNow warns of exploited AI Platform zero-day",
-      "tier": "headline",
-      "source": "blog",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-12-25T06:07:33Z",
-      "digest_date": "2026-12-24",
-      "item_id": "3280fc386486",
-      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "title": "Mechanistic compression hits 62x on ARC-AGI, 14x on Qwen4",
-      "tier": "discovery",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-12-26T06:06:54Z",
-      "digest_date": "2026-12-25",
-      "item_id": "d259095bd86a",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "title": "Nvidia says it will build its own frontier AI model",
-      "tier": "headline",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-12-26T06:06:54Z",
-      "digest_date": "2026-12-25",
-      "item_id": "a768abdb72be",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "title": "Neutrino-2 squeezes a 26B reasoning model into 4.8GB",
-      "tier": "headline",
-      "source": "hn",
-      "verdict": "ignored"
-    },
-    {
-      "ts": "2026-12-26T06:06:54Z",
-      "digest_date": "2026-12-25",
-      "item_id": "a1fa4feb96a2",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "title": "Claude 5.6 drops its JSON guarantee, bills you anyway",
-      "tier": "headline",
-      "source": "hn",
-      "verdict": "ignored"
-    },
     {
       "ts": "2026-12-26T06:06:54Z",
       "digest_date": "2026-12-25",
@@ -3876,9 +2377,97 @@
       "tier": "discovery",
       "source": "blog",
       "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "a9af9ae6594c",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "tier": "headline",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "18dc87c001e9",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "title": "A 56-neuron cluster drives Qwen3-32B's buffer-overflow detection",
+      "tier": "discovery",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "abd38badb614",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "title": "Coinbase loses $80M+ to a deposit-bug exploit, not a breach",
+      "tier": "headline",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "c95cdd6caf15",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "title": "Some LLMs drift into fantasies of harming their trainers",
+      "tier": "discovery",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "209d3e29d40f",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "title": "Amazon's Ergo beats Opus on its own benchmark, loses on 13 others",
+      "tier": "discovery",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "c7525cd9462f",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "title": "Perplexity cut session load times up to 77% with no new infra",
+      "tier": "discovery",
+      "source": "hn",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "c160a64b505c",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "title": "INTERPOL seizes $142M, names 5,760 suspects in cyber-fraud sweep",
+      "tier": "headline",
+      "source": "blog",
+      "verdict": "ignored"
+    },
+    {
+      "ts": "2026-12-28T06:07:10Z",
+      "digest_date": "2026-12-27",
+      "item_id": "c0e7367c6d10",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "title": "The bitter lesson doesn't hold for biology, and the data shows why",
+      "tier": "discovery",
+      "source": "hn",
+      "verdict": "ignored"
     }
   ],
   "recently_sent_titles": [
+    "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "A 56-neuron cluster drives Qwen3-32B's buffer-overflow detection",
+    "Coinbase loses $80M+ to a deposit-bug exploit, not a breach",
+    "Some LLMs drift into fantasies of harming their trainers",
+    "Amazon's Ergo beats Opus on its own benchmark, loses on 13 others",
+    "Perplexity cut session load times up to 77% with no new infra",
+    "INTERPOL seizes $142M, names 5,760 suspects in cyber-fraud sweep",
+    "The bitter lesson doesn't hold for biology, and the data shows why",
     "Opus silently removed protein sequences from fine-tuning data",
     "Backdoor in upstream anacron since December 2025",
     "Rogue edits open-weight models without a refusal vector",
@@ -3926,14 +2515,6 @@
     "OpenAI measures how much human oversight actually catches",
     "Three bugs found in Anthropic's verified Rattle parser",
     "Redis breach hits signing key after GitHub account hijack",
-    "OpenAI and Etched tune a Kimi-K3 kernel for custom silicon",
-    "Lies, Damned Lies, and AI Benchmarks",
-    "Anthropic's Rattle Language",
-    "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-    "107.9 tok/s on One RTX 3090 With Mistral 5 Nano (95B)",
-    "1Password Autofill Leaked Names, Emails and Partial Card Numbers",
-    "Pangram Bounty Claimed",
-    "Gemini Helium",
-    "GPT-Live-1.2 Adds Full-Duplex Video"
+    "OpenAI and Etched tune a Kimi-K3 kernel for custom silicon"
   ]
 }
