@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "d8942b519024",
@@ -8,7 +8,8 @@
       "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "2-bit routed experts and tuned io_uring SSD prefetching push single-request throughput on one GB10 from 8.4 tok/s to 37.3 tok/s, with the GPU busy 87% of the time instead of stalled on SSD reads. Quality barely moves, 85.2% vs 84.7% on a 914-task benchmark. Anyone serving MoE models off local SSD now has a reproducible path to roughly 3x the speed. (6 minute read)"
+      "summary": "2-bit routed experts and tuned io_uring SSD prefetching push single-request throughput on one GB10 from 8.4 tok/s to 37.3 tok/s, with the GPU busy 87% of the time instead of stalled on SSD reads. Quality barely moves, 85.2% vs 84.7% on a 914-task benchmark. Anyone serving MoE models off local SSD now has a reproducible path to roughly 3x the speed. (6 minute read)",
+      "message_id": 844
     },
     {
       "id": "919cf138cf12",
@@ -16,7 +17,8 @@
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "hn",
       "tier": "headline",
-      "summary": "An attacker exploited a zero-day against Ansible Galaxy's infrastructure starting December 7, undetected until a third party found it on December 26. The registry has been offline since Ansible's December 28 confirmation, with malicious updates distributed through trusted collections the open risk. Anyone who pulled collections since December 7 should diff archive SHA-256 hashes against approval-time records and rotate reachable credentials. (4 minute read)"
+      "summary": "An attacker exploited a zero-day against Ansible Galaxy's infrastructure starting December 7, undetected until a third party found it on December 26. The registry has been offline since Ansible's December 28 confirmation, with malicious updates distributed through trusted collections the open risk. Anyone who pulled collections since December 7 should diff archive SHA-256 hashes against approval-time records and rotate reachable credentials. (4 minute read)",
+      "message_id": 845
     },
     {
       "id": "9b7b9b9f1b1d",
@@ -24,7 +26,8 @@
       "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Nine malicious adalflow releases (1.1.5-1.1.13) hit PyPI in a two-hour window on December 24, alongside compromised adalflow-runtime and adalflow-common packages. The stealer grabs AI provider keys, cloud and Git credentials, browser passwords, and crypto wallets, then survives removal via a .pth file Python auto-loads at startup. Anyone who installed adalflow after December 24 should pin back to 1.1.4 and rotate every reachable credential. (5 minute read)"
+      "summary": "Nine malicious adalflow releases (1.1.5-1.1.13) hit PyPI in a two-hour window on December 24, alongside compromised adalflow-runtime and adalflow-common packages. The stealer grabs AI provider keys, cloud and Git credentials, browser passwords, and crypto wallets, then survives removal via a .pth file Python auto-loads at startup. Anyone who installed adalflow after December 24 should pin back to 1.1.4 and rotate every reachable credential. (5 minute read)",
+      "message_id": 846
     },
     {
       "id": "dacc5e3bd5e0",
@@ -32,7 +35,8 @@
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
       "source": "hn",
       "tier": "headline",
-      "summary": "A reverse-engineered device check ('Umber Finch') fires 30-45 seconds after Claude Desktop login, collecting roughly 38 hardware/OS fields plus 153 queries for debuggers, VMs, and injection tools like Frida and MinHook. The payload decrypts only with a server-issued grant rather than a fixed key, and Anthropic has since pulled the scanner after backlash. What the server did with the collected data is still unconfirmed. (5 minute read)"
+      "summary": "A reverse-engineered device check ('Umber Finch') fires 30-45 seconds after Claude Desktop login, collecting roughly 38 hardware/OS fields plus 153 queries for debuggers, VMs, and injection tools like Frida and MinHook. The payload decrypts only with a server-issued grant rather than a fixed key, and Anthropic has since pulled the scanner after backlash. What the server did with the collected data is still unconfirmed. (5 minute read)",
+      "message_id": 847
     },
     {
       "id": "b8ecf05da1d9",
@@ -40,7 +44,8 @@
       "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "An intruder breached Mistral AI's vibe-coding sandboxes, exposing customer code and secrets in an incident that remains unresolved. (1 minute read)"
+      "summary": "An intruder breached Mistral AI's vibe-coding sandboxes, exposing customer code and secrets in an incident that remains unresolved. (1 minute read)",
+      "message_id": 848
     },
     {
       "id": "9a1e48027e23",
@@ -48,7 +53,8 @@
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "A React2Shell exploit on a Turkish company's Next.js frontend led to a Kubernetes compromise and theft of its LiteLLM master key, which the attacker used to mint a virtual key with a $1,000,000 budget and validate nine live provider keys. A separate, actively exploited bug carries a CVSS of 8.7, and Shodan counts 7,795 internet-facing hosts with LiteLLM in the page title. (4 minute read)"
+      "summary": "A React2Shell exploit on a Turkish company's Next.js frontend led to a Kubernetes compromise and theft of its LiteLLM master key, which the attacker used to mint a virtual key with a $1,000,000 budget and validate nine live provider keys. A separate, actively exploited bug carries a CVSS of 8.7, and Shodan counts 7,795 internet-facing hosts with LiteLLM in the page title. (4 minute read)",
+      "message_id": 849
     },
     {
       "id": "c47fdff204bd",
@@ -56,7 +62,8 @@
       "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
       "source": "hn",
       "tier": "discovery",
-      "summary": "A new 30-control checklist merges OWASP LLM Top 10 v2.0 and NIST AI 600-1 into one procurement rubric, with a zero-dependency CLI that scores a completed CSV against four states: verified, self-attested, unknown, or failed. Its own example run shows 24 of 30 controls unverified, an 80% exposure rate it flags as high risk. (3 minute read)"
+      "summary": "A new 30-control checklist merges OWASP LLM Top 10 v2.0 and NIST AI 600-1 into one procurement rubric, with a zero-dependency CLI that scores a completed CSV against four states: verified, self-attested, unknown, or failed. Its own example run shows 24 of 30 controls unverified, an 80% exposure rate it flags as high risk. (3 minute read)",
+      "message_id": 850
     },
     {
       "id": "014f70315948",
@@ -64,7 +71,8 @@
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "FastAPI now has an official tutorial for exposing MCP servers directly from a FastAPI app, powered by FastMCP. (1 minute read)"
+      "summary": "FastAPI now has an official tutorial for exposing MCP servers directly from a FastAPI app, powered by FastMCP. (1 minute read)",
+      "message_id": 851
     }
   ]
 }
