@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Firehose — 2026-12-28</title>
+<title>Firehose — 2026-12-29</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml">
 <style>
   :root { color-scheme: light dark; }
@@ -14,67 +14,67 @@
   .tail li { margin: .4rem 0; }
   footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
 </style></head><body>
-<h1>Firehose — 2026-12-28</h1>
+<h1>Firehose — 2026-12-29</h1>
 <article>
-<h2><a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html">Intel&#x27;s D270 hits 2,119 tok/s serving Qwen4-35B before the chip even ships</a></h2>
-<p>Intel&#x27;s unreleased GPU D270 decoded Qwen4-35B-A3B at 2,119 tok/s with 64 concurrent requests on vLLM and SGLang, backed by an MXFP4 KV cache holding ~3x the tokens of BF16. MTP acceptance ran 53-60% across both stacks. Anyone evaluating non-Nvidia inference hardware now has a real throughput number to benchmark against, ahead of the card&#x27;s actual release. (3 minute read)</p>
+<h2><a href="https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/">DeepSeek-V4.1 inference triples to 37 tok/s on a single GB10</a></h2>
+<p>2-bit routed experts and tuned io_uring SSD prefetching push single-request throughput on one GB10 from 8.4 tok/s to 37.3 tok/s, with the GPU busy 87% of the time instead of stalled on SSD reads. Quality barely moves, 85.2% vs 84.7% on a 914-task benchmark. Anyone serving MoE models off local SSD now has a reproducible path to roughly 3x the speed. (6 minute read)</p>
 <p class="meta">discovery · hn</p>
 </article>
 <article>
-<h2><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Gemini now refuses requests that would help crack encryption</a></h2>
-<p>Google now blocks Gemini (Carbon and Neon) from requests that would weaken widely-used cryptography, citing the Dec 2 NSA/CISA/ONCD advisory on post-quantum migration. Its usage policy now explicitly bans using its models to reduce cryptographic security, while defensive work, education, and formal-proof use stay permitted. Security teams keep access for hardening and PQC migration; cryptanalysis-adjacent requests get blocked outright. (4 minute read)</p>
+<h2><a href="https://lava.security/blog/ansible-galaxy-compromise">Ansible Galaxy breached via zero-day, registry offline since Dec 28</a></h2>
+<p>An attacker exploited a zero-day against Ansible Galaxy&#x27;s infrastructure starting December 7, undetected until a third party found it on December 26. The registry has been offline since Ansible&#x27;s December 28 confirmation, with malicious updates distributed through trusted collections the open risk. Anyone who pulled collections since December 7 should diff archive SHA-256 hashes against approval-time records and rotate reachable credentials. (4 minute read)</p>
 <p class="meta">headline · hn</p>
 </article>
 <article>
-<h2><a href="https://github.com/ShinMegamiBoson/lookatmyquant">LookAtMyQuant quantizes models by sensitivity score, not bit-width</a></h2>
-<p>LookAtMyQuant compiles models to a size budget via per-piece sensitivity scoring (KL divergence from full precision) instead of one blanket bit-width, plus lossless speculative decoding with small drafters. An 11.0GB Gemma 4 26B-A4B build scores 75.0% vs 78.3% full precision; a 3.6GB Qwen3.5-4B build hits 1,175.7 tok/s on an H100. Anyone fitting a model on one GPU or phone now has a working compiler and checkpoints to start from. (4 minute read)</p>
-<p class="meta">discovery · github</p>
+<h2><a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">9 backdoored AdalFlow PyPI releases plant an uninstall-proof stealer</a></h2>
+<p>Nine malicious adalflow releases (1.1.5-1.1.13) hit PyPI in a two-hour window on December 24, alongside compromised adalflow-runtime and adalflow-common packages. The stealer grabs AI provider keys, cloud and Git credentials, browser passwords, and crypto wallets, then survives removal via a .pth file Python auto-loads at startup. Anyone who installed adalflow after December 24 should pin back to 1.1.4 and rotate every reachable credential. (5 minute read)</p>
+<p class="meta">discovery · blog</p>
 </article>
 <article>
-<h2><a href="https://jeremycai.com/writing/new-model-decay">Week-two usage, not launch week, predicts whether a model sticks</a></h2>
-<p>One engineer logged his own model usage across 18 releases: week-2 share predicts week-4 share far better than week-1 does (r=0.90 vs 0.45). 17 of 18 models were tried within 3 days of release, but only 5 still handled a fifth of his work by week 4, and the median model kept just 10% of its peak share after two weeks. Judge a launch by its week-two usage, not week-one hype. (5 minute read)</p>
+<h2><a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md">Reverse-engineered: Claude Desktop&#x27;s hidden Windows device check</a></h2>
+<p>A reverse-engineered device check (&#x27;Umber Finch&#x27;) fires 30-45 seconds after Claude Desktop login, collecting roughly 38 hardware/OS fields plus 153 queries for debuggers, VMs, and injection tools like Frida and MinHook. The payload decrypts only with a server-issued grant rather than a fixed key, and Anthropic has since pulled the scanner after backlash. What the server did with the collected data is still unconfirmed. (5 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Mistral AI&#x27;s &#x27;vibe coding&#x27; sandboxes breached, exposure unresolved</a></h2>
+<p>An intruder breached Mistral AI&#x27;s vibe-coding sandboxes, exposing customer code and secrets in an incident that remains unresolved. (1 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">Stolen LiteLLM master key spawns a $1M fraudulent virtual key</a></h2>
+<p>A React2Shell exploit on a Turkish company&#x27;s Next.js frontend led to a Kubernetes compromise and theft of its LiteLLM master key, which the attacker used to mint a virtual key with a $1,000,000 budget and validate nine live provider keys. A separate, actively exploited bug carries a CVSS of 8.7, and Shodan counts 7,795 internet-facing hosts with LiteLLM in the page title. (4 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://github.com/Aligned-Institute/owasp-llm-procurement-checklist">A CLI scores AI vendors on verified vs. self-attested security claims</a></h2>
+<p>A new 30-control checklist merges OWASP LLM Top 10 v2.0 and NIST AI 600-1 into one procurement rubric, with a zero-dependency CLI that scores a completed CSV against four states: verified, self-attested, unknown, or failed. Its own example run shows 24 of 30 controls unverified, an 80% exposure rate it flags as high risk. (3 minute read)</p>
 <p class="meta">discovery · hn</p>
 </article>
 <article>
-<h2><a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE bug lets a container console user become root on the host</a></h2>
-<p>A CVSS 9.9 integer overflow in Proxmox VE&#x27;s spiceterm lets anyone with container console access (the built-in PVEVMUser role) corrupt memory and run commands as root on the host, via an oversized SPICE screen-resize request. The bug dates to a 2013 change and is fixed in spiceterm 3.4.3 for Proxmox VE 9; VE 8 has no fix. No public exploit exists yet, so patch now before one does. (4 minute read)</p>
-<p class="meta">headline · hn</p>
-</article>
-<article>
-<h2><a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028">US AI compute set to grow 5.7x by 2028</a></h2>
-<p>US AI data-center compute is projected to rise 5.7x, from 13 million to 74 million H100-equivalent-years, between 2026 and 2028, per Apollo&#x27;s chief economist using Epoch AI&#x27;s data-center timelines. Installed capacity grows more slowly, about 3.4x, from 17 million to 58 million H100e, as new facilities come online through 2028. Plan infrastructure and pricing expectations around that gap between cumulative compute and installed capacity. (2 minute read)</p>
-<p class="meta">headline · hn</p>
-</article>
-<article>
-<h2><a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Nvidia&#x27;s AI chips now use 6-9% of world EUV capacity, up from 1%</a></h2>
-<p>Nvidia&#x27;s AI chips now consume 6-9% of the world&#x27;s EUV lithography capacity, up from about 1% in 2023, per Epoch AI. That&#x27;s the clearest single number yet on how much the AI buildout is bending chip manufacturing capacity away from everything else. Anyone forecasting chip supply or pricing now has a concrete share to track quarter over quarter. (2 minute read)</p>
+<h2><a href="https://fastapi.tiangolo.com/tutorial/mcp/">FastAPI ships official MCP support via FastMCP</a></h2>
+<p>FastAPI now has an official tutorial for exposing MCP servers directly from a FastAPI app, powered by FastMCP. (1 minute read)</p>
 <p class="meta">discovery · hn</p>
-</article>
-<article>
-<h2><a href="https://github.com/Heman10x-NGU/llama.blood">llama.blood&#x27;s 3.92x speedup claim is a best-case number, not typical</a></h2>
-<p>llama.blood rewrites llama.cpp&#x27;s serving layer to share one prompt&#x27;s KV cache across up to 8 agents, written in an obscure language called Blood. Its headline 3.92x claim is the best-case HTTP setup (16 agents, H100); the engine-only speedup for the same test is a more modest 1.31x, and llama.cpp still beats it 1.4-1.6x on Qwen3 32B by the project&#x27;s own numbers. Treat 3.92x as a ceiling, not a typical gain. (4 minute read)</p>
-<p class="meta">discovery · github</p>
 </article>
 <h2>Also in the pool</h2>
-<ul class="tail"><li><a href="https://tianxingwu.github.io/pages/WorldFlow/">WorldFlow – Large-scale Text-to-Video Generation in Representation Space</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/oy-ai/konyok">oy-ai/konyok</a> <span class="meta">github</span></li>
-<li><a href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models">US bill would require identity checks to download certain AI models</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/opensetlabs/openset-llm">opensetlabs/openset-llm</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning">brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/pierridotite/mobile-agent-testers">pierridotite/mobile-agent-testers</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/aryamandarda/tamserve">aryamandarda/tamserve</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/mdiri-ai/SoduWork">mdiri-ai/SoduWork</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/mankidev/antialgorithm">mankidev/antialgorithm</a> <span class="meta">github</span></li>
-<li><a href="https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/">Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware</a> <span class="meta">hn</span></li>
-<li><a href="https://osaidefense.org/">OSAI Defense</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/future-agi/omega">future-agi/omega</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/gogoymh/ontology-anything">gogoymh/ontology-anything</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/Sudhendra/pretrain-index">Sudhendra/pretrain-index</a> <span class="meta">github</span></li>
-<li><a href="https://www.bbc.com/news/articles/c3rrr5gdreveo">German voice actors who fear being dubbed out of existence by AI</a> <span class="meta">hn</span></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy">If AI is so good, why is no one using it?</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/KKKKhazix/agent-autoloop">KKKKhazix/agent-autoloop</a> <span class="meta">github</span></li>
-<li><a href="https://github.com/expo/exact">expo/exact</a> <span class="meta">github</span></li>
-<li><a href="https://www.nippon.com/en/articles/-/58275">Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI</a> <span class="meta">hn</span></li>
-<li><a href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/">Why you should still hire human engineers</a> <span class="meta">hn</span></li></ul>
-<footer><a href="feed.xml">RSS</a> · <a href="2026-12-28.md">Markdown</a></footer>
+<ul class="tail"><li><a href="https://inference.coop/">Inference Cooperative</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/facebookresearch/stem-fission">Show HN: Stem Fission, a new music source separation model</a> <span class="meta">hn</span></li>
+<li><a href="https://echo.ls/smb1-ace/">Running neural nets in Super Mario Bros. via arbitrary code execution</a> <span class="meta">hn</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Meta Spies on Muse Conversations</a> <span class="meta">blog</span></li>
+<li><a href="https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/">A SpaceX Odyssey: Hacking the Starlink User Terminal</a> <span class="meta">hn</span></li>
+<li><a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">Insecure RSA Keys in China&#x27;s Passport-Issuing Certificates</a> <span class="meta">hn</span></li>
+<li><a href="https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off">Microsoft CEO admits he&#x27;s not convinced AI is improving people&#x27;s lives</a> <span class="meta">hn</span></li>
+<li><a href="https://openuncensored.com">OpenRouter for Uncensored Models</a> <span class="meta">hn</span></li>
+<li><a href="https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban">Geoffrey Hinton wants open weights banned</a> <span class="meta">hn</span></li>
+<li><a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">Jucheware: The Everyday Software of North Korean IT Workers [video]</a> <span class="meta">hn</span></li>
+<li><a href="https://twitter.com/nicodalporto/status/2137242152950452287">Anthropic engineer: &quot;Claude should be allowed to kill in some circumstances&quot;</a> <span class="meta">hn</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html">Backdoor in Debian Linux</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&#x27;s SVG Logo</a> <span class="meta">blog</span></li>
+<li><a href="https://arxiv.org/abs/2612.42782v1">Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement</a> <span class="meta">arxiv</span></li>
+<li><a href="https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/">American companies must protect &#x27;open-weight&#x27; AI from regulatory capture</a> <span class="meta">hn</span></li>
+<li><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm&#x27;s original source code, after 38 years</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.42955v1">The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks</a> <span class="meta">arxiv</span></li>
+<li><a href="https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html">Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</a> <span class="meta">blog</span></li>
+<li><a href="https://it.arizona.edu/incident">University of Arizona Systems Down After Cybersecurity Incident</a> <span class="meta">hn</span></li>
+<li><a href="https://status.ansible.community">Ansible Galaxy down over 24 hours, no ETA for recovery</a> <span class="meta">hn</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-29.md">Markdown</a></footer>
 </body></html>

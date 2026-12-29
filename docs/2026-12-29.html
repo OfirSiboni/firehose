@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2026-12-29</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2026-12-29</h1>
+<article>
+<h2><a href="https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/">DeepSeek-V4.1 inference triples to 37 tok/s on a single GB10</a></h2>
+<p>2-bit routed experts and tuned io_uring SSD prefetching push single-request throughput on one GB10 from 8.4 tok/s to 37.3 tok/s, with the GPU busy 87% of the time instead of stalled on SSD reads. Quality barely moves, 85.2% vs 84.7% on a 914-task benchmark. Anyone serving MoE models off local SSD now has a reproducible path to roughly 3x the speed. (6 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://lava.security/blog/ansible-galaxy-compromise">Ansible Galaxy breached via zero-day, registry offline since Dec 28</a></h2>
+<p>An attacker exploited a zero-day against Ansible Galaxy&#x27;s infrastructure starting December 7, undetected until a third party found it on December 26. The registry has been offline since Ansible&#x27;s December 28 confirmation, with malicious updates distributed through trusted collections the open risk. Anyone who pulled collections since December 7 should diff archive SHA-256 hashes against approval-time records and rotate reachable credentials. (4 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">9 backdoored AdalFlow PyPI releases plant an uninstall-proof stealer</a></h2>
+<p>Nine malicious adalflow releases (1.1.5-1.1.13) hit PyPI in a two-hour window on December 24, alongside compromised adalflow-runtime and adalflow-common packages. The stealer grabs AI provider keys, cloud and Git credentials, browser passwords, and crypto wallets, then survives removal via a .pth file Python auto-loads at startup. Anyone who installed adalflow after December 24 should pin back to 1.1.4 and rotate every reachable credential. (5 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md">Reverse-engineered: Claude Desktop&#x27;s hidden Windows device check</a></h2>
+<p>A reverse-engineered device check (&#x27;Umber Finch&#x27;) fires 30-45 seconds after Claude Desktop login, collecting roughly 38 hardware/OS fields plus 153 queries for debuggers, VMs, and injection tools like Frida and MinHook. The payload decrypts only with a server-issued grant rather than a fixed key, and Anthropic has since pulled the scanner after backlash. What the server did with the collected data is still unconfirmed. (5 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Mistral AI&#x27;s &#x27;vibe coding&#x27; sandboxes breached, exposure unresolved</a></h2>
+<p>An intruder breached Mistral AI&#x27;s vibe-coding sandboxes, exposing customer code and secrets in an incident that remains unresolved. (1 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">Stolen LiteLLM master key spawns a $1M fraudulent virtual key</a></h2>
+<p>A React2Shell exploit on a Turkish company&#x27;s Next.js frontend led to a Kubernetes compromise and theft of its LiteLLM master key, which the attacker used to mint a virtual key with a $1,000,000 budget and validate nine live provider keys. A separate, actively exploited bug carries a CVSS of 8.7, and Shodan counts 7,795 internet-facing hosts with LiteLLM in the page title. (4 minute read)</p>
+<p class="meta">discovery · blog</p>
+</article>
+<article>
+<h2><a href="https://github.com/Aligned-Institute/owasp-llm-procurement-checklist">A CLI scores AI vendors on verified vs. self-attested security claims</a></h2>
+<p>A new 30-control checklist merges OWASP LLM Top 10 v2.0 and NIST AI 600-1 into one procurement rubric, with a zero-dependency CLI that scores a completed CSV against four states: verified, self-attested, unknown, or failed. Its own example run shows 24 of 30 controls unverified, an 80% exposure rate it flags as high risk. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://fastapi.tiangolo.com/tutorial/mcp/">FastAPI ships official MCP support via FastMCP</a></h2>
+<p>FastAPI now has an official tutorial for exposing MCP servers directly from a FastAPI app, powered by FastMCP. (1 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://inference.coop/">Inference Cooperative</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/facebookresearch/stem-fission">Show HN: Stem Fission, a new music source separation model</a> <span class="meta">hn</span></li>
+<li><a href="https://echo.ls/smb1-ace/">Running neural nets in Super Mario Bros. via arbitrary code execution</a> <span class="meta">hn</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Meta Spies on Muse Conversations</a> <span class="meta">blog</span></li>
+<li><a href="https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/">A SpaceX Odyssey: Hacking the Starlink User Terminal</a> <span class="meta">hn</span></li>
+<li><a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">Insecure RSA Keys in China&#x27;s Passport-Issuing Certificates</a> <span class="meta">hn</span></li>
+<li><a href="https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off">Microsoft CEO admits he&#x27;s not convinced AI is improving people&#x27;s lives</a> <span class="meta">hn</span></li>
+<li><a href="https://openuncensored.com">OpenRouter for Uncensored Models</a> <span class="meta">hn</span></li>
+<li><a href="https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban">Geoffrey Hinton wants open weights banned</a> <span class="meta">hn</span></li>
+<li><a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">Jucheware: The Everyday Software of North Korean IT Workers [video]</a> <span class="meta">hn</span></li>
+<li><a href="https://twitter.com/nicodalporto/status/2137242152950452287">Anthropic engineer: &quot;Claude should be allowed to kill in some circumstances&quot;</a> <span class="meta">hn</span></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html">Backdoor in Debian Linux</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&#x27;s SVG Logo</a> <span class="meta">blog</span></li>
+<li><a href="https://arxiv.org/abs/2612.42782v1">Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement</a> <span class="meta">arxiv</span></li>
+<li><a href="https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/">American companies must protect &#x27;open-weight&#x27; AI from regulatory capture</a> <span class="meta">hn</span></li>
+<li><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm&#x27;s original source code, after 38 years</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.42955v1">The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks</a> <span class="meta">arxiv</span></li>
+<li><a href="https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html">Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</a> <span class="meta">blog</span></li>
+<li><a href="https://it.arizona.edu/incident">University of Arizona Systems Down After Cybersecurity Incident</a> <span class="meta">hn</span></li>
+<li><a href="https://status.ansible.community">Ansible Galaxy down over 24 hours, no ETA for recovery</a> <span class="meta">hn</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2026-12-29.md">Markdown</a></footer>
+</body></html>

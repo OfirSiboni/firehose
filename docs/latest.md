@@ -1,76 +1,76 @@
-# Firehose — 2026-12-28
+# Firehose — 2026-12-29
 
-## [Intel's D270 hits 2,119 tok/s serving Qwen4-35B before the chip even ships](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
-
-`discovery` · hn
-
-Intel's unreleased GPU D270 decoded Qwen4-35B-A3B at 2,119 tok/s with 64 concurrent requests on vLLM and SGLang, backed by an MXFP4 KV cache holding ~3x the tokens of BF16. MTP acceptance ran 53-60% across both stacks. Anyone evaluating non-Nvidia inference hardware now has a real throughput number to benchmark against, ahead of the card's actual release. (3 minute read)
-
-## [Gemini now refuses requests that would help crack encryption](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
-
-`headline` · hn
-
-Google now blocks Gemini (Carbon and Neon) from requests that would weaken widely-used cryptography, citing the Dec 2 NSA/CISA/ONCD advisory on post-quantum migration. Its usage policy now explicitly bans using its models to reduce cryptographic security, while defensive work, education, and formal-proof use stay permitted. Security teams keep access for hardening and PQC migration; cryptanalysis-adjacent requests get blocked outright. (4 minute read)
-
-## [LookAtMyQuant quantizes models by sensitivity score, not bit-width](https://github.com/ShinMegamiBoson/lookatmyquant)
-
-`discovery` · github
-
-LookAtMyQuant compiles models to a size budget via per-piece sensitivity scoring (KL divergence from full precision) instead of one blanket bit-width, plus lossless speculative decoding with small drafters. An 11.0GB Gemma 4 26B-A4B build scores 75.0% vs 78.3% full precision; a 3.6GB Qwen3.5-4B build hits 1,175.7 tok/s on an H100. Anyone fitting a model on one GPU or phone now has a working compiler and checkpoints to start from. (4 minute read)
-
-## [Week-two usage, not launch week, predicts whether a model sticks](https://jeremycai.com/writing/new-model-decay)
+## [DeepSeek-V4.1 inference triples to 37 tok/s on a single GB10](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/)
 
 `discovery` · hn
 
-One engineer logged his own model usage across 18 releases: week-2 share predicts week-4 share far better than week-1 does (r=0.90 vs 0.45). 17 of 18 models were tried within 3 days of release, but only 5 still handled a fifth of his work by week 4, and the median model kept just 10% of its peak share after two weeks. Judge a launch by its week-two usage, not week-one hype. (5 minute read)
+2-bit routed experts and tuned io\_uring SSD prefetching push single-request throughput on one GB10 from 8.4 tok/s to 37.3 tok/s, with the GPU busy 87% of the time instead of stalled on SSD reads. Quality barely moves, 85.2% vs 84.7% on a 914-task benchmark. Anyone serving MoE models off local SSD now has a reproducible path to roughly 3x the speed. (6 minute read)
 
-## [Proxmox VE bug lets a container console user become root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
-
-`headline` · hn
-
-A CVSS 9.9 integer overflow in Proxmox VE's spiceterm lets anyone with container console access (the built-in PVEVMUser role) corrupt memory and run commands as root on the host, via an oversized SPICE screen-resize request. The bug dates to a 2013 change and is fixed in spiceterm 3.4.3 for Proxmox VE 9; VE 8 has no fix. No public exploit exists yet, so patch now before one does. (4 minute read)
-
-## [US AI compute set to grow 5.7x by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
+## [Ansible Galaxy breached via zero-day, registry offline since Dec 28](https://lava.security/blog/ansible-galaxy-compromise)
 
 `headline` · hn
 
-US AI data-center compute is projected to rise 5.7x, from 13 million to 74 million H100-equivalent-years, between 2026 and 2028, per Apollo's chief economist using Epoch AI's data-center timelines. Installed capacity grows more slowly, about 3.4x, from 17 million to 58 million H100e, as new facilities come online through 2028. Plan infrastructure and pricing expectations around that gap between cumulative compute and installed capacity. (2 minute read)
+An attacker exploited a zero-day against Ansible Galaxy's infrastructure starting December 7, undetected until a third party found it on December 26. The registry has been offline since Ansible's December 28 confirmation, with malicious updates distributed through trusted collections the open risk. Anyone who pulled collections since December 7 should diff archive SHA-256 hashes against approval-time records and rotate reachable credentials. (4 minute read)
 
-## [Nvidia's AI chips now use 6-9% of world EUV capacity, up from 1%](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+## [9 backdoored AdalFlow PyPI releases plant an uninstall-proof stealer](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
+
+`discovery` · blog
+
+Nine malicious adalflow releases (1.1.5-1.1.13) hit PyPI in a two-hour window on December 24, alongside compromised adalflow-runtime and adalflow-common packages. The stealer grabs AI provider keys, cloud and Git credentials, browser passwords, and crypto wallets, then survives removal via a .pth file Python auto-loads at startup. Anyone who installed adalflow after December 24 should pin back to 1.1.4 and rotate every reachable credential. (5 minute read)
+
+## [Reverse-engineered: Claude Desktop's hidden Windows device check](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
+
+`headline` · hn
+
+A reverse-engineered device check ('Umber Finch') fires 30-45 seconds after Claude Desktop login, collecting roughly 38 hardware/OS fields plus 153 queries for debuggers, VMs, and injection tools like Frida and MinHook. The payload decrypts only with a server-issued grant rather than a fixed key, and Anthropic has since pulled the scanner after backlash. What the server did with the collected data is still unconfirmed. (5 minute read)
+
+## [Mistral AI's 'vibe coding' sandboxes breached, exposure unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+
+`discovery` · blog
+
+An intruder breached Mistral AI's vibe-coding sandboxes, exposing customer code and secrets in an incident that remains unresolved. (1 minute read)
+
+## [Stolen LiteLLM master key spawns a $1M fraudulent virtual key](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
+
+`discovery` · blog
+
+A React2Shell exploit on a Turkish company's Next.js frontend led to a Kubernetes compromise and theft of its LiteLLM master key, which the attacker used to mint a virtual key with a $1,000,000 budget and validate nine live provider keys. A separate, actively exploited bug carries a CVSS of 8.7, and Shodan counts 7,795 internet-facing hosts with LiteLLM in the page title. (4 minute read)
+
+## [A CLI scores AI vendors on verified vs. self-attested security claims](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist)
 
 `discovery` · hn
 
-Nvidia's AI chips now consume 6-9% of the world's EUV lithography capacity, up from about 1% in 2023, per Epoch AI. That's the clearest single number yet on how much the AI buildout is bending chip manufacturing capacity away from everything else. Anyone forecasting chip supply or pricing now has a concrete share to track quarter over quarter. (2 minute read)
+A new 30-control checklist merges OWASP LLM Top 10 v2.0 and NIST AI 600-1 into one procurement rubric, with a zero-dependency CLI that scores a completed CSV against four states: verified, self-attested, unknown, or failed. Its own example run shows 24 of 30 controls unverified, an 80% exposure rate it flags as high risk. (3 minute read)
 
-## [llama.blood's 3.92x speedup claim is a best-case number, not typical](https://github.com/Heman10x-NGU/llama.blood)
+## [FastAPI ships official MCP support via FastMCP](https://fastapi.tiangolo.com/tutorial/mcp/)
 
-`discovery` · github
+`discovery` · hn
 
-llama.blood rewrites llama.cpp's serving layer to share one prompt's KV cache across up to 8 agents, written in an obscure language called Blood. Its headline 3.92x claim is the best-case HTTP setup (16 agents, H100); the engine-only speedup for the same test is a more modest 1.31x, and llama.cpp still beats it 1.4-1.6x on Qwen3 32B by the project's own numbers. Treat 3.92x as a ceiling, not a typical gain. (4 minute read)
+FastAPI now has an official tutorial for exposing MCP servers directly from a FastAPI app, powered by FastMCP. (1 minute read)
 
 ## Also in the pool
 
-- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/) — hn
-- [oy-ai/konyok](https://github.com/oy-ai/konyok) — github
-- [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) — hn
-- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) — github
-- [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) — github
-- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — github
-- [aryamandarda/tamserve](https://github.com/aryamandarda/tamserve) — github
-- [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) — github
-- [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) — github
-- [Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/) — hn
-- [OSAI Defense](https://osaidefense.org/) — hn
-- [future-agi/omega](https://github.com/future-agi/omega) — github
-- [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) — github
-- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) — github
-- [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo) — hn
-- [If AI is so good, why is no one using it?](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) — hn
-- [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — github
-- [expo/exact](https://github.com/expo/exact) — github
-- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) — hn
-- [Why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/) — hn
+- [Inference Cooperative](https://inference.coop/) — hn
+- [Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission) — hn
+- [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/) — hn
+- [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) — blog
+- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) — hn
+- [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html) — hn
+- [Microsoft CEO admits he's not convinced AI is improving people's lives](https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off) — hn
+- [OpenRouter for Uncensored Models](https://openuncensored.com) — hn
+- [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) — hn
+- [Jucheware: The Everyday Software of North Korean IT Workers \[video\]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) — hn
+- [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) — hn
+- [Backdoor in Debian Linux](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html) — blog
+- [CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html) — blog
+- [Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement](https://arxiv.org/abs/2612.42782v1) — arxiv
+- [American companies must protect 'open-weight' AI from regulatory capture](https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/) — hn
+- [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) — hn
+- [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](https://arxiv.org/abs/2612.42955v1) — arxiv
+- [Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html) — blog
+- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) — hn
+- [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community) — hn
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-28.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2026-12-29.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)

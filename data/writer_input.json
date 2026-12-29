@@ -1,118 +1,118 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stories": [
     {
-      "id": "f89281e19a49",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "id": "d8942b519024",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Intel's first official GPU-D270 inference numbers: vLLM/SGLang on Xe3P hitting 2,000+ tok/s decode on Qwen4-35B-A3B with MXFP4 KV cache, part of a push to get frontier open models running on non-Nvidia hardware fast.",
+      "reason": "Concrete inference-serving engineering on a single GB10: speculative decoding + 2-bit routed experts + io_uring prefetch tuning take single-request throughput from 8.4/9.5 tok/s to 37.3 tok/s (~3x on the mixed benchmark), with only a 0.5pt GPQA-Diamond-adjacent quality cost. Squarely in the always-surface inference-infra lane and backed by numbers.",
       "key_facts": [
-        "Up to 480GB LPDDR5X, 350W, air-cooled PCIe card; pre-production units tested",
-        "vLLM 0.34.0 / SGLang 0.5.23, Qwen4-35B-A3B: 2,119.5 tok/s output at concurrency 64",
-        "MXFP4 KV cache claims ~3x the tokens of BF16 in same memory",
-        "MTP acceptance ~60.5% (SGLang) / ~53.3% (vLLM)",
-        "D270 itself still unreleased; software stack for it not yet available"
+        "Baseline original 4-bit weights: 8.4 tok/s code, 9.5 tok/s prose, single request",
+        "Final engine: 37.3 tok/s on a 12-prompt mix (~50 tok/s code, ~27 tok/s prose)",
+        "2-bit routed experts was the single largest gain (12.4 -> 30.3 tok/s)",
+        "Further gains from batched io_uring SSD reads, earlier expert prefetch, larger resident expert cache (71%), compute during SSD reads, zero-copy SSD writes",
+        "Decode latency fell from 255ms (170ms SSD wait) to 84ms (15ms wait) per pass; GPU busy ~87% of the time",
+        "Quality: 85.2% (4-bit) vs 84.7% (2-bit) on 914 mixed tasks; similar small deltas on two harder QA sets",
+        "92.9% GPQA Diamond with thinking on"
       ]
     },
     {
-      "id": "0f1ee0be9447",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "id": "919cf138cf12",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "title": "Major breach of Ansible's official registry",
       "source": "hn",
       "tier": "headline",
-      "reason": "Google adds dedicated safeguards blocking Gemini (Carbon/Neon) from cryptanalysis tasks that could weaken widely-used crypto, citing NSA/CISA PQC migration advisory; first official lab policy response in the AI-cryptanalysis-risk thread running since Nov 30.",
+      "reason": "Zero-day compromise of Ansible's official registry since Dec 7, offline since; scale of exposed collections still unconfirmed, but a core software supply-chain breach large enough to be a headline on its own.",
       "key_facts": [
-        "Applies to current Gemini models Carbon and Neon",
-        "Cites Dec 2 NSA/CISA/ONCD advisory urging faster post-quantum migration",
-        "Google joined 7 other labs/companies pledging PQC-transition support",
-        "Updated Generative AI Prohibited Use Policy to ban reducing security of widely-used cryptography",
-        "Exempts defensive work (PQC porting, security review), education, and formal-proof uses",
-        "No technical details or evaluation numbers given for how the safeguard works"
+        "Attacker exploited a zero-day against Galaxy infra starting Dec 7, 2026",
+        "Discovered by Lava on Dec 26, reported to Red Hat same day; Ansible confirmed publicly Dec 28",
+        "Galaxy has been offline since and stays offline during investigation",
+        "Risk: malicious updates distributed through trusted collections (not yet confirmed as realized)",
+        "Advisory: diff archive SHA-256 against approval-time records, rotate reachable credentials",
+        "Speed of attacker activity suggests but does not confirm AI-tool involvement"
       ]
     },
     {
-      "id": "c6e0f6fe1d32",
-      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-      "title": "ShinMegamiBoson/lookatmyquant",
-      "source": "github",
+      "id": "9b7b9b9f1b1d",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "source": "blog",
       "tier": "discovery",
-      "reason": "LookAtMyQuant: a quantization compiler (trellis/row-trellis codes, Hessian calibration, lossless speculative decoding, SSD-streamed MoE weights) with real commit history, versioned releases, and published HF checkpoints — the kind of running inference-infra code Mine always wants over an arxiv listing.",
+      "reason": "A real AI-tooling supply-chain compromise (not a report about one): 9 malicious adalflow PyPI releases plus 2 related SylphAI packages, a credential/wallet stealer that persists via a .pth file and systemd/cron/PAM hooks even after uninstall. Direct hit on Mine's 'model/package supply-chain compromise' lane.",
       "key_facts": [
-        "Gemma 4 26B-A4B quantized to 11.0GB scores 75.0% vs 78.3% full-precision (p=0.215)",
-        "Qwen3.5-4B Turbo4 at 3.6GB: 368.9 tok/s on M5 Max, 1,175.7 tok/s on H100, claimed bit-exact vs dense",
-        "~234 commits, 1.6k stars, 122 forks, versioned v0.8.x releases, MIT license",
-        "All benchmarks self-reported on author's own holdout sets"
+        "adalflow 1.1.5-1.1.13 (9 versions) malicious, published over ~2 hours on Dec 24, 2026; last clean version 1.1.4",
+        "Also compromised: adalflow-runtime (7 versions), adalflow-common (1 version); malicious code never appeared in the public GitHub repo",
+        "Stealer harvests AI provider keys (OpenAI/Anthropic/Gemini/etc), cloud/Git/SSH/Docker/K8s/npm/PyPI creds, shell history, browser passwords+cookies, crypto wallets, Discord tokens",
+        "Survives uninstall via a zzzz_adlrt.pth file that Python auto-loads at interpreter startup",
+        "Linux persistence as root: systemd service 'dbus-session-helper', cron every 2 min, PAM hooks, backdated timestamps; Windows: downloads and runs an exe from temp",
+        "Exfil falls back to reading an encoded payload from the package's own PyPI description page if both C2 servers are unreachable"
       ]
     },
     {
-      "id": "271add791d1f",
-      "url": "https://jeremycai.com/writing/new-model-decay",
-      "title": "New Model Decay",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "A working engineer's own usage-logged analysis of how fast new model launches lose their share of his work (week-2 share predicts week-4 share far better than week-1, r=0.90 vs 0.45) — a fresh, data-backed angle on model evaluation that isn't a vendor benchmark or an opinion take.",
-      "key_facts": [
-        "17 of 18 models tried within 3 days of release; only 5 still did 1/5 of his work by week 4",
-        "Week-1 share vs week-4 share correlation 0.45; week-2 vs week-4 correlation 0.90",
-        "Median model kept ~40% of peak share after 1 week, 10% after 2, 2% after 3",
-        "One model fell from 87% to 9% share in a single day",
-        "Self-acknowledged small-sample, single-user caveats"
-      ]
-    },
-    {
-      "id": "1b717d2664bb",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "id": "dacc5e3bd5e0",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
       "source": "hn",
       "tier": "headline",
-      "reason": "Critical (CVSS 9.9) Proxmox VE spiceterm integer overflow lets anyone with container console access run commands as root on the host; no public PoC or in-the-wild exploitation yet. Large and widely-used target, but no AI angle.",
+      "reason": "Across HN/Twitter this cluster already hit 2000+ points elsewhere today, so the operator has certainly seen it; this is the one item with real technical substance (a reverse-engineered device-check payload) rather than just outrage, so it carries the slot.",
       "key_facts": [
-        "CVE-2026-157312, CVSS 9.9 (v3.1) / 9.4 (v4.0)",
-        "32-bit integer overflow in spiceterm_resize(), root-owned process",
-        "Needs VM.Console role + shell in a container + network to ports 8006/3128",
-        "Fixed in spiceterm 3.4.3 (Proxmox VE 9); no fix for out-of-support VE 8",
-        "Researcher reproduced root exec on 2 hosts but did not publish exploit; not in CISA KEV"
+        "Umber Finch: a 1p-only Claude Desktop device check, gated by remote flag 4002574122, fires ~30-45s after login/OAuth, throttled to ~1/24h thereafter",
+        "Encrypted payload resources/umber-finch.bin (255,597 bytes in Windows build 20.3155.1) decrypts with the first 32 bytes of a server-issued grant, not a fixed key",
+        "Outer layer collects ~38 fields: OS/CPU/GPU/BIOS/disk, locale, uptime, battery, proxy, hardware-key attestation, a 5s keyboard/mouse event count",
+        "Offline run of the inner binary made 153 native queries covering debugger/VM/sandbox detection, injection-tool signatures (Frida, MinHook, Detours), Defender/Secure Boot/TPM/BitLocker state, MachineGuid, hosts-file entries",
+        "Anthropic published a support article ('Removing a fraud prevention test from Claude') and a BleepingComputer report says the scanner was pulled after the backlash",
+        "No confirmation of what the server did with the collected data"
       ]
     },
     {
-      "id": "cbfeb43883fb",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "Apollo's chief economist projects US AI data-center compute rising ~5.7x (13M to 74M H100e-years) 2026-2028 using Epoch AI timelines; a big round number but a forecast, not a technical result.",
+      "id": "b8ecf05da1d9",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "Mistral AI's own AI-dev ('vibe coding') sandboxes were breached with customer code/secrets exposure reportedly unresolved -- a frontier AI lab's own infrastructure as the incident, squarely on the AI x cyber beat.",
+      "key_facts": []
+    },
+    {
+      "id": "9a1e48027e23",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "A real, numbers-backed LLM-infra attack chain (React2Shell -> k8s -> stolen LiteLLM master key -> $1M fraudulent virtual key), plus a scan showing ~7,800 internet-facing LiteLLM gateways. Solid AI x cyber discovery item, though mostly aggregated vendor-report writing rather than primary research.",
       "key_facts": [
-        "Cumulative compute: 13M -> 74M H100e-years, 2026-2028 (~5.7x)",
-        "Installed capacity: ~17M -> 58M H100e (~3.4x)",
-        "Source: Epoch AI data center timelines, as of Dec 14 2026"
+        "React2Shell (CVE-2025-55182) on a Turkish company's Next.js frontend led to a K8s cluster compromise and theft of the LiteLLM master key; 53 payload stages from 172.86.86.97",
+        "Attacker minted a fraudulent LiteLLM virtual key with a $1,000,000 budget and validated 9 live provider keys (Anthropic, OpenAI, Gemini, Replicate, ElevenLabs)",
+        "Separate CVE-2026-42208 SQLi campaign against internet-facing LiteLLM gateways; CVE-2026-42271 command injection (CVSS 8.7) now under active exploitation",
+        "Shodan: 7,795 internet-facing hosts with 'LiteLLM' in the page title (US 1,891, China 1,118, Germany 597, Singapore 386, Japan 326, India 301)"
       ]
     },
     {
-      "id": "2439b5d51133",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "id": "c47fdff204bd",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
       "source": "hn",
       "tier": "discovery",
-      "reason": "Nvidia's AI chips now consume 6-9% of world EUV lithography capacity, up from 1% in 2023 — a concrete supply-chain number on how much the AI buildout is bending chip manufacturing, though not itself a technical result.",
+      "reason": "A small but genuinely useful AI-security-eval tool: a 30-control OWASP-LLM-v2/NIST-AI-600-1 procurement rubric that explicitly separates vendor self-attestation from verified evidence, with a working zero-dependency CLI to score it. Matches the 'security benchmarks/evals' and 'verifiable not rumor' criteria directly.",
       "key_facts": [
-        "Nvidia AI chip share of world EUV capacity: ~1% in 2023 to 6-9% now"
+        "MIT-licensed repo, 34 stars/5 forks, single commit",
+        "30 standardized controls: OWASP LLM01-10:2025 (with MITRE ATLAS mappings) + a 10-control NIST AI 600-1 matrix + a 10-control cyber-insurance underwriting worksheet",
+        "Each control status: VERIFIED_EMPIRICAL, SELF_ATTESTED, UNKNOWN, or FAIL",
+        "Zero-dependency Python 3 CLI (scripts/score_vendor_rubric.py) scores a completed CSV and reports a self-attestation/unverified-exposure percentage and verdict",
+        "Example run shows 24/30 controls (80%) unverified -> 'HIGH UNVERIFIED EXPOSURE'",
+        "Also maps controls to EU AI Act, ISO/IEC 42001, German IDW PS 861, Swiss FADP"
       ]
     },
     {
-      "id": "9f12aa9d7ffb",
-      "url": "https://github.com/Heman10x-NGU/llama.blood",
-      "title": "Heman10x-NGU/llama.blood",
-      "source": "github",
+      "id": "014f70315948",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "source": "hn",
       "tier": "discovery",
-      "reason": "llama.cpp rebuilt in an obscure 'Blood' language targeting shared-prefix multi-agent serving; headline 3.92x claim only holds in the best-case HTTP comparison — engine-only and single-model numbers are much closer (1.0-1.6x), with some self-disclosed inconsistencies.",
-      "key_facts": [
-        "Headline 3.92x is HTTP throughput, H100, Llama 3.2 3B, 16 agents (2,533 vs 646 tok/s)",
-        "Engine-only ratio at same setup only 1.31x; ~1.01x for Llama 3.1 8B",
-        "Qwen3 32B: llama.cpp is 1.4-1.6x faster than llama.blood, acknowledged in README",
-        "56 commits, 244 stars, MIT license; baselines tuned by author, not apples-to-apples"
-      ]
+      "reason": "FastAPI, one of the most widely used Python web frameworks, now ships official MCP support via FastMCP -- concrete, immediately useful infra news for anyone building MCP servers, at real HN traction (202 pts).",
+      "key_facts": []
     }
   ]
 }
