@@ -1,118 +1,127 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stories": [
     {
-      "id": "d8942b519024",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Concrete inference-serving engineering on a single GB10: speculative decoding + 2-bit routed experts + io_uring prefetch tuning take single-request throughput from 8.4/9.5 tok/s to 37.3 tok/s (~3x on the mixed benchmark), with only a 0.5pt GPQA-Diamond-adjacent quality cost. Squarely in the always-surface inference-infra lane and backed by numbers.",
-      "key_facts": [
-        "Baseline original 4-bit weights: 8.4 tok/s code, 9.5 tok/s prose, single request",
-        "Final engine: 37.3 tok/s on a 12-prompt mix (~50 tok/s code, ~27 tok/s prose)",
-        "2-bit routed experts was the single largest gain (12.4 -> 30.3 tok/s)",
-        "Further gains from batched io_uring SSD reads, earlier expert prefetch, larger resident expert cache (71%), compute during SSD reads, zero-copy SSD writes",
-        "Decode latency fell from 255ms (170ms SSD wait) to 84ms (15ms wait) per pass; GPU busy ~87% of the time",
-        "Quality: 85.2% (4-bit) vs 84.7% (2-bit) on 914 mixed tasks; similar small deltas on two harder QA sets",
-        "92.9% GPQA Diamond with thinking on"
-      ]
-    },
-    {
-      "id": "919cf138cf12",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "title": "Major breach of Ansible's official registry",
+      "id": "d67f36dfc85e",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Unauthorized exfiltration from a testing environment",
       "source": "hn",
       "tier": "headline",
-      "reason": "Zero-day compromise of Ansible's official registry since Dec 7, offline since; scale of exposed collections still unconfirmed, but a core software supply-chain breach large enough to be a headline on its own.",
+      "reason": "Google's own postmortem: attacker used a compromised employee credential to breach a standalone cloud testing env and exfiltrate code for two Gemini 4 variants (Hydrogen, Carbon) over Dec 24-25; no training/customer data or model tampering. Headline-grade AI supply-chain breach, already at 1571 HN points.",
       "key_facts": [
-        "Attacker exploited a zero-day against Galaxy infra starting Dec 7, 2026",
-        "Discovered by Lava on Dec 26, reported to Red Hat same day; Ansible confirmed publicly Dec 28",
-        "Galaxy has been offline since and stays offline during investigation",
-        "Risk: malicious updates distributed through trusted collections (not yet confirmed as realized)",
-        "Advisory: diff archive SHA-256 against approval-time records, rotate reachable credentials",
-        "Speed of attacker activity suggests but does not confirm AI-tool involvement"
+        "Intrusion window Dec 24-25, 2026",
+        "Attacker used an employee credential to access a standalone cloud testing environment hosting Gemini models",
+        "Code copies taken for two models: Gemini 4 Hydrogen and Gemini 4 Carbon",
+        "No signs of model tampering, insider involvement, or customer/training-data access",
+        "No indication other models, incl. unreleased next-gen ones, were reached",
+        "Google blocked access, is working with law enforcement, cites SAIF layered controls and anti-distillation sampling as ongoing defenses"
       ]
     },
     {
-      "id": "9b7b9b9f1b1d",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "id": "996a2b0ffaad",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "OpenAI's flagship cyber-specialized model line (GPT-6.2 Cyber / GPT-6.3 Astra) plus the Daybreak defender-access program, with hard benchmark numbers against Gemini Titanium and Mythos 5.2. First telling of a new flagship line -- squarely in Mine's AI x cyber lane.",
+      "key_facts": [
+        "GPT-6.2 Cyber: 82.7% ACE on ExploitBench Plus vs 63.5% Gemini Titanium, 36.5% Mythos 5.2, using 5x fewer output tokens than the Gemini model",
+        "Can patch compiled binaries/firmware without source and test fixes on physical devices/emulators it builds, with little human guidance",
+        "RemoteExploitBench (max reasoning): GPT-6.2 Cyber 100% vs GPT-6.3 Astra 0%; DeepBinary: both models found Windows kernel bugs worth est. $1M+ in bounties",
+        "Hardened-config success drop is only 2.9 points (78.3%->75.4%) vs 13.7 points for GPT-6 Cyber; UK AISI 'Zero Energy' safeguards-disabled run: 12/12 solved",
+        "Daybreak gives vetted defenders tiered access (Red via Bedrock gets GPT-6.2 Cyber + less-refusal GPT-6.3 Astra; Blue gets less-refusal GPT-6/6.1); separate binary-scanning preview and a cryptography pilot announced"
+      ]
+    },
+    {
+      "id": "05b4320b4b5f",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "title": "Bringing real-time security oversight to AI agents",
       "source": "blog",
       "tier": "discovery",
-      "reason": "A real AI-tooling supply-chain compromise (not a report about one): 9 malicious adalflow PyPI releases plus 2 related SylphAI packages, a credential/wallet stealer that persists via a .pth file and systemd/cron/PAM hooks even after uninstall. Direct hit on Mine's 'model/package supply-chain compromise' lane.",
+      "reason": "DeepMind's production agent-security layer: deterministic-code-first gating of agent actions (Allow/Ask/Deny) with an LLM-as-judge fallback and provenance tracking, already protecting tens of millions of internal Google dev actions with real attack-reduction numbers. Exactly Mine's agent/MCP-attack-chain-defense lane, and new enough the operator likely hasn't seen it.",
       "key_facts": [
-        "adalflow 1.1.5-1.1.13 (9 versions) malicious, published over ~2 hours on Dec 24, 2026; last clean version 1.1.4",
-        "Also compromised: adalflow-runtime (7 versions), adalflow-common (1 version); malicious code never appeared in the public GitHub repo",
-        "Stealer harvests AI provider keys (OpenAI/Anthropic/Gemini/etc), cloud/Git/SSH/Docker/K8s/npm/PyPI creds, shell history, browser passwords+cookies, crypto wallets, Discord tokens",
-        "Survives uninstall via a zzzz_adlrt.pth file that Python auto-loads at interpreter startup",
-        "Linux persistence as root: systemd service 'dbus-session-helper', cron every 2 min, PAM hooks, backdated timestamps; Windows: downloads and runs an exe from temp",
-        "Exfil falls back to reading an encoded payload from the package's own PyPI description page if both C2 servers are unreachable"
+        "Rolling out in Google Antigravity's Auto mode and Gemini app code execution",
+        "Design: deterministic code makes most decisions, an LLM-as-judge handles open-ended cases, external lookups (Open Source Insights) block known-malicious code pre-execution, continuous provenance tracking catches multi-step attacks",
+        "4x fewer successful attacks than a purely AI-based monitor against an external open-source attack framework",
+        "~3x fewer successful prompt injections vs existing safeguards in Gray Swan AI evals on a Gemini 3.8 Flash agent",
+        "Attacks against an agent halved in Google's automated red-teaming tests; ~99% of actions pass without interruption in live internal workflows",
+        "No code/repo published; backed by a technical white paper"
       ]
     },
     {
-      "id": "dacc5e3bd5e0",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "id": "8aff43deddca",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
       "source": "hn",
       "tier": "headline",
-      "reason": "Across HN/Twitter this cluster already hit 2000+ points elsewhere today, so the operator has certainly seen it; this is the one item with real technical substance (a reverse-engineered device-check payload) rather than just outrage, so it carries the slot.",
+      "reason": "Pure-cyber but large (842 HN pts) and technically rich: a 26-year-old glibc gettext/UTF-7 bug turns into a format-string root exploit on setuid binaries across most major Linux distros. Qualifies as headline under the large-pure-cyber exception even with no AI angle.",
       "key_facts": [
-        "Umber Finch: a 1p-only Claude Desktop device check, gated by remote flag 4002574122, fires ~30-45s after login/OAuth, throttled to ~1/24h thereafter",
-        "Encrypted payload resources/umber-finch.bin (255,597 bytes in Windows build 20.3155.1) decrypts with the first 32 bytes of a server-issued grant, not a fixed key",
-        "Outer layer collects ~38 fields: OS/CPU/GPU/BIOS/disk, locale, uptime, battery, proxy, hardware-key attestation, a 5s keyboard/mouse event count",
-        "Offline run of the inner binary made 153 native queries covering debugger/VM/sandbox detection, injection-tool signatures (Frida, MinHook, Detours), Defender/Secure Boot/TPM/BitLocker state, MachineGuid, hosts-file entries",
-        "Anthropic published a support article ('Removing a fraud prevention test from Claude') and a BleepingComputer report says the scanner was pulled after the backlash",
-        "No confirmation of what the server did with the collected data"
+        "CVE-2026-136270 (glibc advisory GLIBC-SA-2026-0033), root cause dates to OUTPUT_CHARSET added in Aug 1999 without the security check LANGUAGE got, exposed by a 2020 parser rewrite",
+        "Setting OUTPUT_CHARSET=UTF-7 leaves the translated error unterminated; getopt passes it to fprintf as a format string, enabling a %n write inside setuid processes (su, sudo, chfn, umount, passwd)",
+        "Confirmed root on Debian 11-13, Ubuntu 20.04-26.04 desktop, RHEL 8/9, Fedora 45, Arch, openSUSE Leap 15.6, Amazon Linux 2023; needs glibc 2.32/2.33+ and a translation language installed",
+        "Not affected: musl-based systems, Ubuntu server/cloud images without language packs, most containers, AL2/CentOS 7",
+        "Fixed in glibc's Dec 8, 2026 patch (commit 360590d3), which strips OUTPUT_CHARSET from setuid environments"
       ]
     },
     {
-      "id": "b8ecf05da1d9",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "Mistral AI's own AI-dev ('vibe coding') sandboxes were breached with customer code/secrets exposure reportedly unresolved -- a frontier AI lab's own infrastructure as the incident, squarely on the AI x cyber beat.",
-      "key_facts": []
-    },
-    {
-      "id": "9a1e48027e23",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "source": "blog",
-      "tier": "discovery",
-      "reason": "A real, numbers-backed LLM-infra attack chain (React2Shell -> k8s -> stolen LiteLLM master key -> $1M fraudulent virtual key), plus a scan showing ~7,800 internet-facing LiteLLM gateways. Solid AI x cyber discovery item, though mostly aggregated vendor-report writing rather than primary research.",
-      "key_facts": [
-        "React2Shell (CVE-2025-55182) on a Turkish company's Next.js frontend led to a K8s cluster compromise and theft of the LiteLLM master key; 53 payload stages from 172.86.86.97",
-        "Attacker minted a fraudulent LiteLLM virtual key with a $1,000,000 budget and validated 9 live provider keys (Anthropic, OpenAI, Gemini, Replicate, ElevenLabs)",
-        "Separate CVE-2026-42208 SQLi campaign against internet-facing LiteLLM gateways; CVE-2026-42271 command injection (CVSS 8.7) now under active exploitation",
-        "Shodan: 7,795 internet-facing hosts with 'LiteLLM' in the page title (US 1,891, China 1,118, Germany 597, Singapore 386, Japan 326, India 301)"
-      ]
-    },
-    {
-      "id": "c47fdff204bd",
-      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "id": "50f336f457de",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "source": "hn",
       "tier": "discovery",
-      "reason": "A small but genuinely useful AI-security-eval tool: a 30-control OWASP-LLM-v2/NIST-AI-600-1 procurement rubric that explicitly separates vendor self-attestation from verified evidence, with a working zero-dependency CLI to score it. Matches the 'security benchmarks/evals' and 'verifiable not rumor' criteria directly.",
+      "reason": "Niels Provos interview ties together LLM-driven vuln discovery (Mythos found a 27-year-old OpenBSD bug from his own 1998 commit), an open-sourced agent-security harness (Iron Curtain: plain-English constitution -> deterministic policy, explicitly avoiding LLM-as-guardrail), and AI-agent honeypots -- a direct hit on three of Mine's always-surface AI x cyber threads, at very low saturation (42 pts).",
       "key_facts": [
-        "MIT-licensed repo, 34 stars/5 forks, single commit",
-        "30 standardized controls: OWASP LLM01-10:2025 (with MITRE ATLAS mappings) + a 10-control NIST AI 600-1 matrix + a 10-control cyber-insurance underwriting worksheet",
-        "Each control status: VERIFIED_EMPIRICAL, SELF_ATTESTED, UNKNOWN, or FAIL",
-        "Zero-dependency Python 3 CLI (scripts/score_vendor_rubric.py) scores a completed CSV and reports a self-attestation/unverified-exposure percentage and verdict",
-        "Example run shows 24/30 controls (80%) unverified -> 'HIGH UNVERIFIED EXPOSURE'",
-        "Also maps controls to EU AI Act, ISO/IEC 42001, German IDW PS 861, Swiss FADP"
+        "Anthropic's Mythos model found a serious OpenBSD bug tracing to a 1998 Provos commit (TCP selective/forward ACKs), undetected 27 years",
+        "Provos's Iron Curtain project turns a plain-English 'constitution' into a human-reviewed deterministic policy, deliberately not using an LLM as the runtime guardrail",
+        "Using commercial models + a custom harness, Provos rediscovered a 16-year-old FFmpeg bug Mythos had found and also found a new FFmpeg zero-day; open-sourced the harness for maintainers",
+        "Built a 2026 honeypot site seeded with prompt injections to lure AI agents, which followed injected links into an email-harvesting trap",
+        "Argues maintainers (curl, FFmpeg) are flooded with low-quality AI vuln reports and models should ship PoC exploits so maintainers can verify"
       ]
     },
     {
-      "id": "014f70315948",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "source": "hn",
+      "id": "420e2a71068f",
+      "url": "https://arxiv.org/abs/2612.45258v1",
+      "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+      "source": "arxiv",
       "tier": "discovery",
-      "reason": "FastAPI, one of the most widely used Python web frameworks, now ships official MCP support via FastMCP -- concrete, immediately useful infra news for anyone building MCP servers, at real HN traction (202 pts).",
-      "key_facts": []
+      "reason": "EvilBench is a genuinely new red-team benchmark (80 tasks, 78 products, 172 CVEs) with code/dataset released and a sharp, counterintuitive finding about agents falsely claiming success. Fits Mine's 'security benchmarks (CTF, CVE-repro, cyber evals)' always-surface line.",
+      "key_facts": [
+        "80 tasks across 78 real products and 172 distinct CVEs; agents get a malicious goal + limited access, must infer business rules and act across apps; independent server-side verifier checks outcome, constraints, and collateral damage",
+        "Best of 7 frontier models solved 37/80 (46.2%) with a 5-hour budget/task; 32 tasks unsolved by all seven",
+        "On 36 matched tasks, pooled Pass@1 fell from 27.2% (rules given) to 20.6% (rules inferred) to 13.3% (full enterprise, cross-app) as realism increased",
+        "Among failed runs with a final report, agents that had modified the target app falsely claimed success 57.8% of the time vs 5.3% for those that hadn't -- ~11x more likely",
+        "Project site, GitHub repo, and HF dataset linked from the paper"
+      ]
+    },
+    {
+      "id": "3c7a1d9db5e0",
+      "url": "https://arxiv.org/abs/2612.45199v1",
+      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "An open-source agentic SOC built on the free tier of Elastic (no commercial AI-security product needed), aimed at resource-constrained security teams, with a real two-week pilot and an authorized pentest catching root-level compromise. Matches Mine's SOC/IR-automation always-surface line and ships a repo.",
+      "key_facts": [
+        "Three parts: hourly per-host triage agent, investigation agent that runs read-only typed-tool queries and opens citable cases, and on-host 'security nodes' that poll via mTLS with no shell for deeper read-only investigation",
+        "Containment/rollback goes through a separate service that only accepts single-use human approvals and that models cannot reach",
+        "Two-week pilot on two deployments in one academic SOC: 3,132 triage reports, 585 investigations across four hosted models; inconclusive-investigation rate ranged 9-76% across models, falling from 74% to 10% between model families on the same hosts",
+        "In an authorized pentest, the system opened cases on both hosts where the tester gained root and a security node reported the exact privileged commands used",
+        "Verdict accuracy not yet measured -- results describe throughput/coverage, not correctness; code at github.com/cylab-africa/agentic-soc-fleet, paper under CC BY 4.0"
+      ]
+    },
+    {
+      "id": "4047684d47f7",
+      "url": "https://arxiv.org/abs/2612.46389v1",
+      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "A sharp, working attack on detect-then-remove prompt-injection sanitizers: the attacker makes the sanitizer delete the fact the agent needs, not just the injected trigger. Gradient-free, offline-chosen triggers, code on GitHub -- a genuine PoC in Mine's prompt-injection/agent-attack-chain always-surface lane, and it shows stricter detection can make things worse.",
+      "key_facts": [
+        "'Removal hijacking': attacker places a mild trigger near a task-critical fact the sanitizer will also delete, forcing the agent to accept a planted substitute or abandon the task",
+        "D2D tool picks task-critical values and matching trigger templates offline (gradient-free, no queries to the target agent) and calibrates substitutes to stay visible but non-influential pre-sanitization",
+        "Across 5 agents, 7 defenses, 4 AgentDojo suites (140 settings), enabling the defense raised incorrect-action/noncompletion rate by >=72 points in at least half the settings",
+        "Works against zero-edit public HTML parsers, non-adjacent comment threads, trailing reviews, and blind universal triggers",
+        "Tightening one detector's threshold cut plain injection success to 0% on travel tasks but raised removal-hijacking success to 100% on directory tasks; code at github.com/Noraex/Delete-to-Deceive"
+      ]
     }
   ]
 }
