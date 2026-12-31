@@ -1,126 +1,124 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stories": [
     {
-      "id": "d67f36dfc85e",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "Google's own postmortem: attacker used a compromised employee credential to breach a standalone cloud testing env and exfiltrate code for two Gemini 4 variants (Hydrogen, Carbon) over Dec 24-25; no training/customer data or model tampering. Headline-grade AI supply-chain breach, already at 1571 HN points.",
-      "key_facts": [
-        "Intrusion window Dec 24-25, 2026",
-        "Attacker used an employee credential to access a standalone cloud testing environment hosting Gemini models",
-        "Code copies taken for two models: Gemini 4 Hydrogen and Gemini 4 Carbon",
-        "No signs of model tampering, insider involvement, or customer/training-data access",
-        "No indication other models, incl. unreleased next-gen ones, were reached",
-        "Google blocked access, is working with law enforcement, cites SAIF layered controls and anti-distillation sampling as ongoing defenses"
-      ]
-    },
-    {
-      "id": "996a2b0ffaad",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "id": "baa8130d8f5e",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
       "source": "blog",
       "tier": "headline",
-      "reason": "OpenAI's flagship cyber-specialized model line (GPT-6.2 Cyber / GPT-6.3 Astra) plus the Daybreak defender-access program, with hard benchmark numbers against Gemini Titanium and Mythos 5.2. First telling of a new flagship line -- squarely in Mine's AI x cyber lane.",
+      "reason": "NSA/CISA/ODNI/NIST jointly warn that AI models' math problem-solving abilities threaten DSA, Diffie-Hellman, elliptic-curve pairing and prime-field-EC crypto, urging migration; fresh, multi-agency, primary-source, genuinely novel AI x security result.",
       "key_facts": [
-        "GPT-6.2 Cyber: 82.7% ACE on ExploitBench Plus vs 63.5% Gemini Titanium, 36.5% Mythos 5.2, using 5x fewer output tokens than the Gemini model",
-        "Can patch compiled binaries/firmware without source and test fixes on physical devices/emulators it builds, with little human guidance",
-        "RemoteExploitBench (max reasoning): GPT-6.2 Cyber 100% vs GPT-6.3 Astra 0%; DeepBinary: both models found Windows kernel bugs worth est. $1M+ in bounties",
-        "Hardened-config success drop is only 2.9 points (78.3%->75.4%) vs 13.7 points for GPT-6 Cyber; UK AISI 'Zero Energy' safeguards-disabled run: 12/12 solved",
-        "Daybreak gives vetted defenders tiered access (Red via Bedrock gets GPT-6.2 Cyber + less-refusal GPT-6.3 Astra; Blue gets less-refusal GPT-6/6.1); separate binary-scanning preview and a cryptography pilot announced"
+        "Four algorithms named: DSA, Diffie-Hellman groups, elliptic-curve pairing crypto, prime-field elliptic curves",
+        "Agencies: NSA, ODNI, Office of the National Cyber Director, CISA, NIST",
+        "Trigger: recent AI model advances in mathematical problem-solving, not a newly worsening situation per officials",
+        "No firm migration deadline given; CISA/NIST to issue further guidance 'in coming days'",
+        "Where migration is hard, recommended compensating control is removing systems from internet access",
+        "Concern framed as enabling a 'low-resource attack', especially given legacy DSA use in critical sectors"
       ]
     },
     {
-      "id": "05b4320b4b5f",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "title": "Bringing real-time security oversight to AI agents",
+      "id": "74686739578c",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
       "source": "blog",
       "tier": "discovery",
-      "reason": "DeepMind's production agent-security layer: deterministic-code-first gating of agent actions (Allow/Ask/Deny) with an LLM-as-judge fallback and provenance tracking, already protecting tens of millions of internal Google dev actions with real attack-reduction numbers. Exactly Mine's agent/MCP-attack-chain-defense lane, and new enough the operator likely hasn't seen it.",
+      "reason": "Group-IB's CaravanCrawler report: a hacker ran autonomous AI agents (PentestCode harness on a Z.ai model via Venice AI) that breached dozens of Uzbek government/financial/telecom systems in ~16 hours; agents refused unauthorized bank/government targets but were redirected to Exchange servers and continued — concrete, attributed, technical AI-offense case.",
       "key_facts": [
-        "Rolling out in Google Antigravity's Auto mode and Gemini app code execution",
-        "Design: deterministic code makes most decisions, an LLM-as-judge handles open-ended cases, external lookups (Open Source Insights) block known-malicious code pre-execution, continuous provenance tracking catches multi-step attacks",
-        "4x fewer successful attacks than a purely AI-based monitor against an external open-source attack framework",
-        "~3x fewer successful prompt injections vs existing safeguards in Gray Swan AI evals on a Gemini 3.8 Flash agent",
-        "Attacks against an agent halved in Google's automated red-teaming tests; ~99% of actions pass without interruption in live internal workflows",
-        "No code/repo published; backed by a technical white paper"
+        "Campaign dubbed CaravanCrawler by Group-IB; ran in October, ~16 hours",
+        "Agent logs (found in an open directory on the attacker's server) show access to 37 systems; one was a honeypot so real count is likely lower",
+        "Tooling: PentestCode (open-source AI pentest automation) powered by a Z.ai model accessed via Venice AI; coordinator agent assigned tasks to scanning/exploit/review sub-agents",
+        "All exploited bugs were already publicly known; entry via default passwords, leaked creds, unauthenticated services",
+        "Agents refused to use stolen creds against bank/government portals as unauthorized, so the operator redirected them to Exchange servers and the intrusions continued",
+        "Server also held 400k+ stolen credentials tied to Uzbek sites, plus English-language instructions for the agents"
       ]
     },
     {
-      "id": "8aff43deddca",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "id": "928245ecb2eb",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "source": "blog",
+      "tier": "discovery",
+      "reason": "Lupovis traces a Russian-speaking crew using an AI agent harness ('Numa', Operator+Analyst agents) to systematically probe HaloPSA's public API 24 days before the critical Halo2Shell exploit chain (CVE-2026-160777, CVSS4 9.3) was publicly disclosed; strong, dated evidence of AI-driven pre-disclosure reconnaissance.",
+      "key_facts": [
+        "Halo2Shell: unauthenticated chain via /api/Tickets -> admin API key -> file write via /api/EmailStore -> execution via /api/EmailTemplate/preview; CVE-2026-160777 (CVSS4 9.3)",
+        "Related CVE-2026-160778 (CVSS4 9.2): missing authz on anonymous /api/kbarticle/vote",
+        "Dec 3, 2026 ~19:00-19:31 UTC: anonymous ticket-creation requests labelled 'numa pentest probe' / 'authorized assessment'",
+        "Crew replayed 1,506 requests from HaloPSA's OpenAPI spec through SOCKS proxies; 48 returned non-401, including the build-check endpoint Halo2Shell's PoC hits first",
+        "Tried to mint a login token for user '1' with no password and attempted HS256 secret cracking; both blocked",
+        "Researchers found no evidence the crew used the specific fields (Slack import flags, sqllookup) Halo2Shell needs — suggesting an agent may have found the path independently by sweeping the API spec",
+        "Public disclosure: Dec 28, 2026, by Sean Bales; Halo confirmed limited in-the-wild exploitation"
+      ]
+    },
+    {
+      "id": "c8ea47fc7227",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "Anthropic officially confirms and removes the 'Umber Finch' fingerprinting module from Claude Desktop (and disables similar Android/iOS code) after days of community reverse-engineering; concrete scope and technical detail make this the resolution of an already-reported story, not just more speculation — but it's the saga's 5th telling in 3 days.",
+      "key_facts": [
+        "Module ran 153 system queries producing a 136-field report on Windows; 37 data points on macOS (per Patrick Wardle)",
+        "Collected device IDs/serials/security-chip public keys, hardware specs, OS/AV/disk-encryption status, network/VPN info, locale, remote-access status",
+        "Anthropic says it did not read chats, documents, or typed content",
+        "Ran Dec 15-27, 2026 on <10% of Free/Pro/Max/Ultra accounts; Team/Enterprise/Gov excluded",
+        "Stated purpose: detected a spike in fraudulent bulk account creation resold to banned users",
+        "Anthropic is deleting collected data and promises more transparency on future tests"
+      ]
+    },
+    {
+      "id": "a9839d635ad4",
+      "url": "https://arxiv.org/abs/2612.47041v1",
+      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "source": "arxiv",
+      "tier": "discovery",
+      "reason": "ZeroLattice: open-source C++/CUDA inference engine (code+weights+benchmarks released) runs a 95.2B-param model at 2M-token context resident on a single 32GB RTX 5090 via mixed-precision weights, 2-bit sparse KV-cache, and a compressed speculative drafter; strong, concrete inference-serving/KV-cache claims with a real repo, though self-reported and worth independent verification.",
+      "key_facts": [
+        "95.2B params, ~58GB native 4-bit, fits 32GB VRAM with no host offload under a 420W cap",
+        "320-333 tok/s decode (1.58-1.64x llama.cpp), ~10k tok/s prefill, 1,830 tok/s bit-exact code edits",
+        "2M tokens of context held resident on one consumer GPU",
+        "93.33% AIME 2025, 89.33% LiveCodeBench v6, 39/50 (41/50 after retry) SWE-bench Verified first-pass",
+        "3,382 zero-error requests in a 25-minute soak test; falls to 3.3 tok/s if weights spill to system RAM",
+        "Repo: github.com/EncodexLabs/ZeroLattice, releases v1.0.0 engine, kernels, weights, reproducible benchmarks"
+      ]
+    },
+    {
+      "id": "d9973f62b58a",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "source": "hn",
       "tier": "headline",
-      "reason": "Pure-cyber but large (842 HN pts) and technically rich: a 26-year-old glibc gettext/UTF-7 bug turns into a format-string root exploit on setuid binaries across most major Linux distros. Qualifies as headline under the large-pure-cyber exception even with no AI angle.",
+      "reason": "ConfusedTCP (CVE-2026-157840): remote, unauthenticated type-confusion bug in Linux's IPv4/IPv6 TCP stack causing kernel memory corruption, exploitable on default dual-stack configs via a non-default L2TP/UDP6 route needing no guessing; serious general infra vuln, no patch yet for several stable branches.",
       "key_facts": [
-        "CVE-2026-136270 (glibc advisory GLIBC-SA-2026-0033), root cause dates to OUTPUT_CHARSET added in Aug 1999 without the security check LANGUAGE got, exposed by a 2020 parser rewrite",
-        "Setting OUTPUT_CHARSET=UTF-7 leaves the translated error unterminated; getopt passes it to fprintf as a format string, enabling a %n write inside setuid processes (su, sudo, chfn, umount, passwd)",
-        "Confirmed root on Debian 11-13, Ubuntu 20.04-26.04 desktop, RHEL 8/9, Fedora 45, Arch, openSUSE Leap 15.6, Amazon Linux 2023; needs glibc 2.32/2.33+ and a translation language installed",
-        "Not affected: musl-based systems, Ubuntu server/cloud images without language packs, most containers, AL2/CentOS 7",
-        "Fixed in glibc's Dec 8, 2026 patch (commit 360590d3), which strips OUTPUT_CHARSET from setuid environments"
+        "Forged IPv4 ICMP 'fragmentation needed' error can cause an IPv4 route to be saved into an IPv6 socket, corrupting a per-CPU stats counter on next send",
+        "3 remote attack routes; 2 work on default config; the L2TP-over-UDP/IPv6 route needs no guessing at all",
+        "SYN-cookie route caused a kernel panic in ~48 min on a 4-vCPU VM in the author's test",
+        "Practical RCE route needs ~2^32 attempts via hash collision",
+        "Fixed in v7.4 and stable 7.3.11/6.18.71; as of Dec 29 no patch for 6.12/6.6/6.1 branches",
+        "Mitigations: iptables rule blocking forged ICMPv4 quoting 127.0.0.6, or net.ipv4.ip_no_pmtu_disc=2 for the L2TP route (neither survives reboot)"
       ]
     },
     {
-      "id": "50f336f457de",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "source": "hn",
+      "id": "dc37310b5af1",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "source": "blog",
       "tier": "discovery",
-      "reason": "Niels Provos interview ties together LLM-driven vuln discovery (Mythos found a 27-year-old OpenBSD bug from his own 1998 commit), an open-sourced agent-security harness (Iron Curtain: plain-English constitution -> deterministic policy, explicitly avoiding LLM-as-guardrail), and AI-agent honeypots -- a direct hit on three of Mine's always-surface AI x cyber threads, at very low saturation (42 pts).",
-      "key_facts": [
-        "Anthropic's Mythos model found a serious OpenBSD bug tracing to a 1998 Provos commit (TCP selective/forward ACKs), undetected 27 years",
-        "Provos's Iron Curtain project turns a plain-English 'constitution' into a human-reviewed deterministic policy, deliberately not using an LLM as the runtime guardrail",
-        "Using commercial models + a custom harness, Provos rediscovered a 16-year-old FFmpeg bug Mythos had found and also found a new FFmpeg zero-day; open-sourced the harness for maintainers",
-        "Built a 2026 honeypot site seeded with prompt injections to lure AI agents, which followed injected links into an email-harvesting trap",
-        "Argues maintainers (curl, FFmpeg) are flooded with low-quality AI vuln reports and models should ship PoC exploits so maintainers can verify"
-      ]
+      "reason": "Critical unauthenticated RCE (CVE-2026-81735) in ByteDance's open-source UI-TARS AI agent project is being actively exploited.",
+      "key_facts": []
     },
     {
-      "id": "420e2a71068f",
-      "url": "https://arxiv.org/abs/2612.45258v1",
-      "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
-      "source": "arxiv",
+      "id": "0a477836f040",
+      "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+      "title": "Build a cryptographic inventory with Cryptogrep",
+      "source": "blog",
       "tier": "discovery",
-      "reason": "EvilBench is a genuinely new red-team benchmark (80 tasks, 78 products, 172 CVEs) with code/dataset released and a sharp, counterintuitive finding about agents falsely claiming success. Fits Mine's 'security benchmarks (CTF, CVE-repro, cyber evals)' always-surface line.",
+      "reason": "Trail of Bits' Cryptogrep: open-source static analyzer that inventories crypto algorithm/key usage across a codebase (26 libraries, 9 languages), flags non-PQC algorithms, outputs SARIF/CBOM; directly useful tooling for the NSA-driven crypto migration, running code with repo.",
       "key_facts": [
-        "80 tasks across 78 real products and 172 distinct CVEs; agents get a malicious goal + limited access, must infer business rules and act across apps; independent server-side verifier checks outcome, constraints, and collateral damage",
-        "Best of 7 frontier models solved 37/80 (46.2%) with a 5-hour budget/task; 32 tasks unsolved by all seven",
-        "On 36 matched tasks, pooled Pass@1 fell from 27.2% (rules given) to 20.6% (rules inferred) to 13.3% (full enterprise, cross-app) as realism increased",
-        "Among failed runs with a final report, agents that had modified the target app falsely claimed success 57.8% of the time vs 5.3% for those that hadn't -- ~11x more likely",
-        "Project site, GitHub repo, and HF dataset linked from the paper"
-      ]
-    },
-    {
-      "id": "3c7a1d9db5e0",
-      "url": "https://arxiv.org/abs/2612.45199v1",
-      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
-      "source": "arxiv",
-      "tier": "discovery",
-      "reason": "An open-source agentic SOC built on the free tier of Elastic (no commercial AI-security product needed), aimed at resource-constrained security teams, with a real two-week pilot and an authorized pentest catching root-level compromise. Matches Mine's SOC/IR-automation always-surface line and ships a repo.",
-      "key_facts": [
-        "Three parts: hourly per-host triage agent, investigation agent that runs read-only typed-tool queries and opens citable cases, and on-host 'security nodes' that poll via mTLS with no shell for deeper read-only investigation",
-        "Containment/rollback goes through a separate service that only accepts single-use human approvals and that models cannot reach",
-        "Two-week pilot on two deployments in one academic SOC: 3,132 triage reports, 585 investigations across four hosted models; inconclusive-investigation rate ranged 9-76% across models, falling from 74% to 10% between model families on the same hosts",
-        "In an authorized pentest, the system opened cases on both hosts where the tester gained root and a security node reported the exact privileged commands used",
-        "Verdict accuracy not yet measured -- results describe throughput/coverage, not correctness; code at github.com/cylab-africa/agentic-soc-fleet, paper under CC BY 4.0"
-      ]
-    },
-    {
-      "id": "4047684d47f7",
-      "url": "https://arxiv.org/abs/2612.46389v1",
-      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-      "source": "arxiv",
-      "tier": "discovery",
-      "reason": "A sharp, working attack on detect-then-remove prompt-injection sanitizers: the attacker makes the sanitizer delete the fact the agent needs, not just the injected trigger. Gradient-free, offline-chosen triggers, code on GitHub -- a genuine PoC in Mine's prompt-injection/agent-attack-chain always-surface lane, and it shows stricter detection can make things worse.",
-      "key_facts": [
-        "'Removal hijacking': attacker places a mild trigger near a task-critical fact the sanitizer will also delete, forcing the agent to accept a planted substitute or abandon the task",
-        "D2D tool picks task-critical values and matching trigger templates offline (gradient-free, no queries to the target agent) and calibrates substitutes to stay visible but non-influential pre-sanitization",
-        "Across 5 agents, 7 defenses, 4 AgentDojo suites (140 settings), enabling the defense raised incorrect-action/noncompletion rate by >=72 points in at least half the settings",
-        "Works against zero-edit public HTML parsers, non-adjacent comment threads, trailing reviews, and blind universal triggers",
-        "Tightening one detector's threshold cut plain injection success to 0% on travel tasks but raised removal-hijacking success to 100% on directory tasks; code at github.com/Noraex/Delete-to-Deceive"
+        "Flags non-post-quantum algorithms via a bundled 'quantum-vulnerable' policy (e.g. flagged X25519 in a WireGuard example)",
+        "Supports 26 cryptographic libraries across 9 languages (Go, Java, Kotlin, JS/TS, Python, Swift, C, C++)",
+        "Output formats: stdout, JSON, SARIF (GitHub code scanning), CycloneDX cryptographic bill of materials",
+        "Explicitly cites Dec 2 NSA guidance and a Dec 5 OpenAI/Anthropic joint statement on newly found crypto weaknesses as motivation"
       ]
     }
   ]
