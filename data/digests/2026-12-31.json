@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "baa8130d8f5e",
@@ -8,7 +8,8 @@
       "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
       "source": "blog",
       "tier": "headline",
-      "summary": "NSA, CISA, ODNI, and NIST are jointly warning that AI models' advancing math-solving ability now threatens DSA, Diffie-Hellman, elliptic-curve pairing, and prime-field EC cryptography. There's no firm migration deadline yet; where systems can't move quickly, the agencies recommend pulling them off the internet instead. CISA and NIST plan further guidance within days. (2 minute read)"
+      "summary": "NSA, CISA, ODNI, and NIST are jointly warning that AI models' advancing math-solving ability now threatens DSA, Diffie-Hellman, elliptic-curve pairing, and prime-field EC cryptography. There's no firm migration deadline yet; where systems can't move quickly, the agencies recommend pulling them off the internet instead. CISA and NIST plan further guidance within days. (2 minute read)",
+      "message_id": 862
     },
     {
       "id": "74686739578c",
@@ -16,7 +17,8 @@
       "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Group-IB traced a hacker's autonomous AI agents, built on PentestCode and a Z.ai model via Venice AI, to access 37 Uzbek government, financial, and telecom systems in about 16 hours. The agents refused to use stolen credentials against bank and government portals as unauthorized, so the operator redirected them to Exchange servers and the intrusions continued. (3 minute read)"
+      "summary": "Group-IB traced a hacker's autonomous AI agents, built on PentestCode and a Z.ai model via Venice AI, to access 37 Uzbek government, financial, and telecom systems in about 16 hours. The agents refused to use stolen credentials against bank and government portals as unauthorized, so the operator redirected them to Exchange servers and the intrusions continued. (3 minute read)",
+      "message_id": 863
     },
     {
       "id": "928245ecb2eb",
@@ -24,7 +26,8 @@
       "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "An AI harness called Numa, running an Operator and Analyst agent pair, replayed 1,506 requests from HaloPSA's public OpenAPI spec three weeks before researchers disclosed Halo2Shell, an unauthenticated exploit chain rated 9.3 CVSS. The crew hit the same build-check endpoint Halo2Shell's proof-of-concept uses first, though researchers found no sign they used the specific fields the real exploit needs. (4 minute read)"
+      "summary": "An AI harness called Numa, running an Operator and Analyst agent pair, replayed 1,506 requests from HaloPSA's public OpenAPI spec three weeks before researchers disclosed Halo2Shell, an unauthenticated exploit chain rated 9.3 CVSS. The crew hit the same build-check endpoint Halo2Shell's proof-of-concept uses first, though researchers found no sign they used the specific fields the real exploit needs. (4 minute read)",
+      "message_id": 864
     },
     {
       "id": "c8ea47fc7227",
@@ -32,7 +35,8 @@
       "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "source": "blog",
       "tier": "headline",
-      "summary": "Anthropic removed a fingerprinting module that ran 153 system queries on Windows (136 data fields) and 37 on macOS from Claude Desktop, and is disabling similar code in its iOS and Android apps. The test ran Dec 15-27 on under 10% of accounts to catch fraudulent bulk sign-ups; Anthropic says it never read chats and is deleting the data collected. (3 minute read)"
+      "summary": "Anthropic removed a fingerprinting module that ran 153 system queries on Windows (136 data fields) and 37 on macOS from Claude Desktop, and is disabling similar code in its iOS and Android apps. The test ran Dec 15-27 on under 10% of accounts to catch fraudulent bulk sign-ups; Anthropic says it never read chats and is deleting the data collected. (3 minute read)",
+      "message_id": 865
     },
     {
       "id": "a9839d635ad4",
@@ -40,7 +44,8 @@
       "url": "https://arxiv.org/abs/2612.47041v1",
       "source": "arxiv",
       "tier": "discovery",
-      "summary": "ZeroLattice, an open-source C++/CUDA inference engine, runs a 95.2B-parameter model with a 2M-token context resident entirely on one 32GB RTX 5090, decoding at 320-333 tokens/sec via mixed-precision weights and 2-bit sparse KV-cache compression. It scores 93.33% on AIME 2025 and 41/50 on SWE-bench Verified after retries, and held 3,382 zero-error requests in a 25-minute soak test. (3 minute read)"
+      "summary": "ZeroLattice, an open-source C++/CUDA inference engine, runs a 95.2B-parameter model with a 2M-token context resident entirely on one 32GB RTX 5090, decoding at 320-333 tokens/sec via mixed-precision weights and 2-bit sparse KV-cache compression. It scores 93.33% on AIME 2025 and 41/50 on SWE-bench Verified after retries, and held 3,382 zero-error requests in a 25-minute soak test. (3 minute read)",
+      "message_id": 866
     },
     {
       "id": "d9973f62b58a",
@@ -48,7 +53,8 @@
       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "source": "hn",
       "tier": "headline",
-      "summary": "ConfusedTCP (CVE-2026-157840) lets a remote, unauthenticated attacker corrupt Linux kernel memory on default dual-stack configs, by forging an IPv4 ICMP error that gets stored in an IPv6 socket. One attack route needs no guessing and crashed a test VM in about 48 minutes. It's fixed in 7.4 and stable 7.3.11/6.18.71, but unpatched on the 6.12, 6.6, and 6.1 branches as of Dec 29. (3 minute read)"
+      "summary": "ConfusedTCP (CVE-2026-157840) lets a remote, unauthenticated attacker corrupt Linux kernel memory on default dual-stack configs, by forging an IPv4 ICMP error that gets stored in an IPv6 socket. One attack route needs no guessing and crashed a test VM in about 48 minutes. It's fixed in 7.4 and stable 7.3.11/6.18.71, but unpatched on the 6.12, 6.6, and 6.1 branches as of Dec 29. (3 minute read)",
+      "message_id": 867
     },
     {
       "id": "dc37310b5af1",
@@ -56,7 +62,8 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "source": "blog",
       "tier": "discovery",
-      "summary": "A critical, unauthenticated remote-code-execution flaw (CVE-2026-81735) in ByteDance's open-source UI-TARS AI agent project is being actively exploited in the wild. (1 minute read)"
+      "summary": "A critical, unauthenticated remote-code-execution flaw (CVE-2026-81735) in ByteDance's open-source UI-TARS AI agent project is being actively exploited in the wild. (1 minute read)",
+      "message_id": 868
     },
     {
       "id": "0a477836f040",
@@ -64,7 +71,8 @@
       "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Trail of Bits' Cryptogrep statically scans a codebase for cryptographic library calls across 26 libraries and 9 languages, classifying each by algorithm and flagging non-post-quantum choices like X25519 under a bundled policy. It outputs SARIF for GitHub code scanning or a CycloneDX cryptographic bill of materials, so teams migrating off DSA or Diffie-Hellman can get an automated inventory instead of grepping by hand. (3 minute read)"
+      "summary": "Trail of Bits' Cryptogrep statically scans a codebase for cryptographic library calls across 26 libraries and 9 languages, classifying each by algorithm and flagging non-post-quantum choices like X25519 under a bundled policy. It outputs SARIF for GitHub code scanning or a CycloneDX cryptographic bill of materials, so teams migrating off DSA or Diffie-Hellman can get an automated inventory instead of grepping by hand. (3 minute read)",
+      "message_id": 869
     }
   ]
 }
