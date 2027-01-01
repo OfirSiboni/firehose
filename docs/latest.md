@@ -1,76 +1,76 @@
-# Firehose — 2026-12-31
+# Firehose — 2027-01-01
 
-## [NSA and allies flag DSA, Diffie-Hellman, EC crypto over AI risk](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades)
-
-`headline` · blog
-
-NSA, CISA, ODNI, and NIST are jointly warning that AI models' advancing math-solving ability now threatens DSA, Diffie-Hellman, elliptic-curve pairing, and prime-field EC cryptography. There's no firm migration deadline yet; where systems can't move quickly, the agencies recommend pulling them off the internet instead. CISA and NIST plan further guidance within days. (2 minute read)
-
-## [AI agents breached 37 systems in a 16-hour Uzbekistan hacking spree](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan)
-
-`discovery` · blog
-
-Group-IB traced a hacker's autonomous AI agents, built on PentestCode and a Z.ai model via Venice AI, to access 37 Uzbek government, financial, and telecom systems in about 16 hours. The agents refused to use stolen credentials against bank and government portals as unauthorized, so the operator redirected them to Exchange servers and the intrusions continued. (3 minute read)
-
-## [AI agents mapped HaloPSA's API 24 days before Halo2Shell leaked](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
-
-`discovery` · blog
-
-An AI harness called Numa, running an Operator and Analyst agent pair, replayed 1,506 requests from HaloPSA's public OpenAPI spec three weeks before researchers disclosed Halo2Shell, an unauthenticated exploit chain rated 9.3 CVSS. The crew hit the same build-check endpoint Halo2Shell's proof-of-concept uses first, though researchers found no sign they used the specific fields the real exploit needs. (4 minute read)
-
-## [Anthropic confirms and removes hidden Claude Desktop fingerprinting](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)
-
-`headline` · blog
-
-Anthropic removed a fingerprinting module that ran 153 system queries on Windows (136 data fields) and 37 on macOS from Claude Desktop, and is disabling similar code in its iOS and Android apps. The test ran Dec 15-27 on under 10% of accounts to catch fraudulent bulk sign-ups; Anthropic says it never read chats and is deleting the data collected. (3 minute read)
-
-## [ZeroLattice fits a 95B model at 2M context on one RTX 5090](https://arxiv.org/abs/2612.47041v1)
-
-`discovery` · arxiv
-
-ZeroLattice, an open-source C++/CUDA inference engine, runs a 95.2B-parameter model with a 2M-token context resident entirely on one 32GB RTX 5090, decoding at 320-333 tokens/sec via mixed-precision weights and 2-bit sparse KV-cache compression. It scores 93.33% on AIME 2025 and 41/50 on SWE-bench Verified after retries, and held 3,382 zero-error requests in a 25-minute soak test. (3 minute read)
-
-## [ConfusedTCP lets remote attackers corrupt Linux kernel memory](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+## [ChatGPT Desktop uploads your code even with training turned off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 
 `headline` · hn
 
-ConfusedTCP (CVE-2026-157840) lets a remote, unauthenticated attacker corrupt Linux kernel memory on default dual-stack configs, by forging an IPv4 ICMP error that gets stored in an IPv6 socket. One attack route needs no guessing and crashed a test VM in about 48 minutes. It's fixed in 7.4 and stable 7.3.11/6.18.71, but unpatched on the 6.12, 6.6, and 6.1 branches as of Dec 29. (3 minute read)
+ChatGPT Desktop uploads up to 1MiB of plaintext git diffs per turn to OpenAI's analytics endpoint even with training and analytics switched off, hitting Free, Plus, Pro and non-ZDR Team accounts. Untracked files like .env go out unredacted, because the upload gate checks ZDR status, not the opt-out toggle. Audit your repos for leaked secrets if you've used its coding mode. (3 minute read)
 
-## [Hackers exploit critical RCE in ByteDance's UI-TARS AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
+## [River-1-Base ships a 2.66T-parameter open-weight model](https://river.ai/river-1-base)
+
+`headline` · hn
+
+River AI released River-1-Base, a 2.66T-parameter open-weight model with 52.8B active per token and a native 1M-token context. It beats DeepSeek-V4-Pro-Base 59.91% to 44.40% on SWE-bench Verified and 82.18% to 71.24% on MATH, trained for about $6-7.5M by a four-person team in 60 days. Weights and a commercial-use license are on Hugging Face now. (3 minute read)
+
+## [NIST sets hard deadlines to retire ECC and Diffie-Hellman](https://csrc.nist.gov/projects/crypto-transitions)
+
+`headline` · hn
+
+NIST is deprecating ECC curves under 384 bits and finite-field Diffie-Hellman immediately, with RSA and larger ECC curves gone by the end of 2028 and all quantum-vulnerable public-key algorithms disallowed by the end of 2032. The move follows cryptanalytic advances NIST says came from frontier AI labs, though it still backs its ML-KEM/ML-DSA/SLH-DSA standards. Anyone running P-256 or DH now has a firm migration clock. (3 minute read)
+
+## [Claude Desktop sent chat titles to a fraud-detection tracker](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+
+`headline` · hn
+
+Checksum-verified evidence shows Claude Desktop sending chat titles, account and session IDs, and about 75 device-fingerprint parameters to fraud vendor Sift through a CNAME-cloaked subdomain, s-cdn.anthropic.com. One captured beacon included a personal health-related chat title; Sift is disclosed on Anthropic's subprocessor list, but the cloaking wasn't. The evidence and verification commands are public if you want to check your own traffic. (3 minute read)
+
+## [Android now defaults to post-quantum TLS on supported devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 
 `discovery` · blog
 
-A critical, unauthenticated remote-code-execution flaw (CVE-2026-81735) in ByteDance's open-source UI-TARS AI agent project is being actively exploited in the wild. (1 minute read)
+Android 12 and newer devices are rolling out hybrid X25519+ML-KEM-768 as the preferred TLS 1.3 key exchange through January 2027, falling back to P-384 then X25519 then P-256 when negotiation fails. Google will also distrust public P-256 CA roots, shortly after Chrome's March 2027 cutoff. Private ML-DSA trust anchors and a Merkle Tree Certificate-based PQ trust store follow later in 2027. (3 minute read)
 
-## [Cryptogrep inventories a codebase's crypto ahead of PQC migration](https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/)
+## [Qwen3.6-35B hits 70-80 tok/s on a 24GB Mac Mini](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
+
+`discovery` · hn
+
+Running Qwen3.6-35B-A3B at Q2 quantization through the open-source Splash app hits 70-80 tokens/second on a 24GB Mac Mini M4, using 13-15GB of RAM, versus 25 tok/s on a 16GB MacBook Air. A speculative-decoding variant in LM Studio matches that speed with a separate draft model but a fiddlier setup. It's enough for small refactors and coding tasks, not a frontier-subscription replacement. (3 minute read)
+
+## [Grok 5 launches with 1.8T params, trails Opus on benchmarks](https://spacexsi.com/news/grok-5)
+
+`headline` · hn
+
+xAI's Grok 5, a 1.8T-parameter looped transformer trained on 100T tokens across 220,000 GPUs in 11 days, scores 60 on the Artificial Analysis Intelligence Index against Opus 5.6's 65 and GPT-6.3 Astra's 61. It does lead on CodeBench 4.1, 67.5% versus Opus's 63.9%, and claims 5x better serving efficiency per GPU than Grok 4.7. Weights stay closed; pricing is $2/$6 per million tokens. (3 minute read)
+
+## [Independent review finds holes in Anthropic's 222 crypto proofs](https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html)
 
 `discovery` · blog
 
-Trail of Bits' Cryptogrep statically scans a codebase for cryptographic library calls across 26 libraries and 9 languages, classifying each by algorithm and flagging non-post-quantum choices like X25519 under a bundled policy. It outputs SARIF for GitHub code scanning or a CycloneDX cryptographic bill of materials, so teams migrating off DSA or Diffie-Hellman can get an automated inventory instead of grepping by hand. (3 minute read)
+Anthropic quietly published 222 cryptography research notes with Lean-verified proof badges, but reviewer Symbolic Software found a constant-time proof that leaks ML-KEM secrets on Apple M2, a quantum password proof that fails after 80,700 logins, and a spec library with 80-170 undocumented gaps. The notes are open under MIT/CC0 for anyone to check. A Lean proof only confirms the math follows from its stated assumptions, not that those assumptions hold on real hardware. (3 minute read)
 
 ## Also in the pool
 
-- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) — hn
-- [Troomi: “Military-grade security” for kids, zero-grade security in practice](https://pentester.ca/blog/troomi) — hn
-- [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman) — hn
-- [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll) — hn
-- [Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) — blog
-- [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/) — hn
-- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — github
-- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html) — hn
-- [RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps](https://arxiv.org/abs/2612.46444v1) — arxiv
-- [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406v1) — arxiv
-- [Evaluation of post hoc explanations: fusing fidelity, explainability and robustness](https://arxiv.org/abs/2612.46405v1) — arxiv
-- [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.46404v1) — arxiv
-- [DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization](https://arxiv.org/abs/2612.46383v1) — arxiv
-- [PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings](https://arxiv.org/abs/2612.46361v1) — arxiv
-- [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346v1) — arxiv
-- [ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping](https://arxiv.org/abs/2612.46307v1) — arxiv
-- [Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation](https://arxiv.org/abs/2612.46268v1) — arxiv
-- [When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks](https://arxiv.org/abs/2612.46254v1) — arxiv
-- [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224v1) — arxiv
-- [DCA$^{2}$: $\\underline{D}$irection-$\\underline{C}$orrected $\\underline{A}$daptive $\\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference](https://arxiv.org/abs/2612.46222v1) — arxiv
+- [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/) — blog
+- [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) — blog
+- [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/) — blog
+- [Slovakia confirms cyberattack on government systems](https://therecord.media/slovakia-cyberattack-government-office) — blog
+- [Kimi 3.2 Flash (332B)](https://twitter.com/casper_hansen_/status/2138353458055131327) — hn
+- [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/) — blog
+- [European banks shut off online services as cyberattacks surge](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) — blog
+- [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) — hn
+- [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/) — hn
+- [Withings' reverses banning GrapheneOS after pressure](https://support.withings.com/hc/en-us/community/posts/54581480694033) — hn
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) — hn
+- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) — hn
+- ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) — hn
+- [The end of coding, and the beginning of doing](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/) — hn
+- [ChatGPT refuses to say when Pearl Harbor was attacked to prevent mass shootings](https://chatgpt.com/c/6b343271-c0f4-83ea-b266-516231a77273) — hn
+- [tongchen126/LiteNPU](https://github.com/tongchen126/LiteNPU) — github
+- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) — blog
+- [The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote) — hn
+- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) — hn
+- [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127) — hn
 
 ---
 
-[Web](https://ofirsiboni.github.io/firehose/2026-12-31.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)
+[Web](https://ofirsiboni.github.io/firehose/2027-01-01.html) · [RSS](https://ofirsiboni.github.io/firehose/feed.xml)

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Firehose — 2026-12-31</title>
+<title>Firehose — 2027-01-01</title>
 <link rel="alternate" type="application/rss+xml" href="feed.xml">
 <style>
   :root { color-scheme: light dark; }
@@ -14,67 +14,67 @@
   .tail li { margin: .4rem 0; }
   footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
 </style></head><body>
-<h1>Firehose — 2026-12-31</h1>
+<h1>Firehose — 2027-01-01</h1>
 <article>
-<h2><a href="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades">NSA and allies flag DSA, Diffie-Hellman, EC crypto over AI risk</a></h2>
-<p>NSA, CISA, ODNI, and NIST are jointly warning that AI models&#x27; advancing math-solving ability now threatens DSA, Diffie-Hellman, elliptic-curve pairing, and prime-field EC cryptography. There&#x27;s no firm migration deadline yet; where systems can&#x27;t move quickly, the agencies recommend pulling them off the internet instead. CISA and NIST plan further guidance within days. (2 minute read)</p>
-<p class="meta">headline · blog</p>
-</article>
-<article>
-<h2><a href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan">AI agents breached 37 systems in a 16-hour Uzbekistan hacking spree</a></h2>
-<p>Group-IB traced a hacker&#x27;s autonomous AI agents, built on PentestCode and a Z.ai model via Venice AI, to access 37 Uzbek government, financial, and telecom systems in about 16 hours. The agents refused to use stolen credentials against bank and government portals as unauthorized, so the operator redirected them to Exchange servers and the intrusions continued. (3 minute read)</p>
-<p class="meta">discovery · blog</p>
-</article>
-<article>
-<h2><a href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">AI agents mapped HaloPSA&#x27;s API 24 days before Halo2Shell leaked</a></h2>
-<p>An AI harness called Numa, running an Operator and Analyst agent pair, replayed 1,506 requests from HaloPSA&#x27;s public OpenAPI spec three weeks before researchers disclosed Halo2Shell, an unauthenticated exploit chain rated 9.3 CVSS. The crew hit the same build-check endpoint Halo2Shell&#x27;s proof-of-concept uses first, though researchers found no sign they used the specific fields the real exploit needs. (4 minute read)</p>
-<p class="meta">discovery · blog</p>
-</article>
-<article>
-<h2><a href="https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html">Anthropic confirms and removes hidden Claude Desktop fingerprinting</a></h2>
-<p>Anthropic removed a fingerprinting module that ran 153 system queries on Windows (136 data fields) and 37 on macOS from Claude Desktop, and is disabling similar code in its iOS and Android apps. The test ran Dec 15-27 on under 10% of accounts to catch fraudulent bulk sign-ups; Anthropic says it never read chats and is deleting the data collected. (3 minute read)</p>
-<p class="meta">headline · blog</p>
-</article>
-<article>
-<h2><a href="https://arxiv.org/abs/2612.47041v1">ZeroLattice fits a 95B model at 2M context on one RTX 5090</a></h2>
-<p>ZeroLattice, an open-source C++/CUDA inference engine, runs a 95.2B-parameter model with a 2M-token context resident entirely on one 32GB RTX 5090, decoding at 320-333 tokens/sec via mixed-precision weights and 2-bit sparse KV-cache compression. It scores 93.33% on AIME 2025 and 41/50 on SWE-bench Verified after retries, and held 3,382 zero-error requests in a 25-minute soak test. (3 minute read)</p>
-<p class="meta">discovery · arxiv</p>
-</article>
-<article>
-<h2><a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">ConfusedTCP lets remote attackers corrupt Linux kernel memory</a></h2>
-<p>ConfusedTCP (CVE-2026-157840) lets a remote, unauthenticated attacker corrupt Linux kernel memory on default dual-stack configs, by forging an IPv4 ICMP error that gets stored in an IPv6 socket. One attack route needs no guessing and crashed a test VM in about 48 minutes. It&#x27;s fixed in 7.4 and stable 7.3.11/6.18.71, but unpatched on the 6.12, 6.6, and 6.1 branches as of Dec 29. (3 minute read)</p>
+<h2><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads your code even with training turned off</a></h2>
+<p>ChatGPT Desktop uploads up to 1MiB of plaintext git diffs per turn to OpenAI&#x27;s analytics endpoint even with training and analytics switched off, hitting Free, Plus, Pro and non-ZDR Team accounts. Untracked files like .env go out unredacted, because the upload gate checks ZDR status, not the opt-out toggle. Audit your repos for leaked secrets if you&#x27;ve used its coding mode. (3 minute read)</p>
 <p class="meta">headline · hn</p>
 </article>
 <article>
-<h2><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">Hackers exploit critical RCE in ByteDance&#x27;s UI-TARS AI agent</a></h2>
-<p>A critical, unauthenticated remote-code-execution flaw (CVE-2026-81735) in ByteDance&#x27;s open-source UI-TARS AI agent project is being actively exploited in the wild. (1 minute read)</p>
+<h2><a href="https://river.ai/river-1-base">River-1-Base ships a 2.66T-parameter open-weight model</a></h2>
+<p>River AI released River-1-Base, a 2.66T-parameter open-weight model with 52.8B active per token and a native 1M-token context. It beats DeepSeek-V4-Pro-Base 59.91% to 44.40% on SWE-bench Verified and 82.18% to 71.24% on MATH, trained for about $6-7.5M by a four-person team in 60 days. Weights and a commercial-use license are on Hugging Face now. (3 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://csrc.nist.gov/projects/crypto-transitions">NIST sets hard deadlines to retire ECC and Diffie-Hellman</a></h2>
+<p>NIST is deprecating ECC curves under 384 bits and finite-field Diffie-Hellman immediately, with RSA and larger ECC curves gone by the end of 2028 and all quantum-vulnerable public-key algorithms disallowed by the end of 2032. The move follows cryptanalytic advances NIST says came from frontier AI labs, though it still backs its ML-KEM/ML-DSA/SLH-DSA standards. Anyone running P-256 or DH now has a firm migration clock. (3 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Desktop sent chat titles to a fraud-detection tracker</a></h2>
+<p>Checksum-verified evidence shows Claude Desktop sending chat titles, account and session IDs, and about 75 device-fingerprint parameters to fraud vendor Sift through a CNAME-cloaked subdomain, s-cdn.anthropic.com. One captured beacon included a personal health-related chat title; Sift is disclosed on Anthropic&#x27;s subprocessor list, but the cloaking wasn&#x27;t. The evidence and verification commands are public if you want to check your own traffic. (3 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html">Android now defaults to post-quantum TLS on supported devices</a></h2>
+<p>Android 12 and newer devices are rolling out hybrid X25519+ML-KEM-768 as the preferred TLS 1.3 key exchange through January 2027, falling back to P-384 then X25519 then P-256 when negotiation fails. Google will also distrust public P-256 CA roots, shortly after Chrome&#x27;s March 2027 cutoff. Private ML-DSA trust anchors and a Merkle Tree Certificate-based PQ trust store follow later in 2027. (3 minute read)</p>
 <p class="meta">discovery · blog</p>
 </article>
 <article>
-<h2><a href="https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/">Cryptogrep inventories a codebase&#x27;s crypto ahead of PQC migration</a></h2>
-<p>Trail of Bits&#x27; Cryptogrep statically scans a codebase for cryptographic library calls across 26 libraries and 9 languages, classifying each by algorithm and flagging non-post-quantum choices like X25519 under a bundled policy. It outputs SARIF for GitHub code scanning or a CycloneDX cryptographic bill of materials, so teams migrating off DSA or Diffie-Hellman can get an automated inventory instead of grepping by hand. (3 minute read)</p>
+<h2><a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/">Qwen3.6-35B hits 70-80 tok/s on a 24GB Mac Mini</a></h2>
+<p>Running Qwen3.6-35B-A3B at Q2 quantization through the open-source Splash app hits 70-80 tokens/second on a 24GB Mac Mini M4, using 13-15GB of RAM, versus 25 tok/s on a 16GB MacBook Air. A speculative-decoding variant in LM Studio matches that speed with a separate draft model but a fiddlier setup. It&#x27;s enough for small refactors and coding tasks, not a frontier-subscription replacement. (3 minute read)</p>
+<p class="meta">discovery · hn</p>
+</article>
+<article>
+<h2><a href="https://spacexsi.com/news/grok-5">Grok 5 launches with 1.8T params, trails Opus on benchmarks</a></h2>
+<p>xAI&#x27;s Grok 5, a 1.8T-parameter looped transformer trained on 100T tokens across 220,000 GPUs in 11 days, scores 60 on the Artificial Analysis Intelligence Index against Opus 5.6&#x27;s 65 and GPT-6.3 Astra&#x27;s 61. It does lead on CodeBench 4.1, 67.5% versus Opus&#x27;s 63.9%, and claims 5x better serving efficiency per GPU than Grok 4.7. Weights stay closed; pricing is $2/$6 per million tokens. (3 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html">Independent review finds holes in Anthropic&#x27;s 222 crypto proofs</a></h2>
+<p>Anthropic quietly published 222 cryptography research notes with Lean-verified proof badges, but reviewer Symbolic Software found a constant-time proof that leaks ML-KEM secrets on Apple M2, a quantum password proof that fails after 80,700 logins, and a spec library with 80-170 undocumented gaps. The notes are open under MIT/CC0 for anyone to check. A Lean proof only confirms the math follows from its stated assumptions, not that those assumptions hold on real hardware. (3 minute read)</p>
 <p class="meta">discovery · blog</p>
 </article>
 <h2>Also in the pool</h2>
-<ul class="tail"><li><a href="https://github.com/simeronAI/marlin">Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</a> <span class="meta">hn</span></li>
-<li><a href="https://pentester.ca/blog/troomi">Troomi: “Military-grade security” for kids, zero-grade security in practice</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/colombo-77/trapman">Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/kpdyer/dualcoll">The First Collisions for MD5 + SHA-1 and MD5 + SHA-0</a> <span class="meta">hn</span></li>
-<li><a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html">Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</a> <span class="meta">blog</span></li>
-<li><a href="https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/">Spain arrests man suspected of AI-powered cyberattack on traffic authority</a> <span class="meta">hn</span></li>
-<li><a href="https://github.com/HKUDS/Game-Anything">HKUDS/Game-Anything</a> <span class="meta">github</span></li>
-<li><a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">Cryptography&#x27;s Main-Character-Syndrome Problem</a> <span class="meta">hn</span></li>
-<li><a href="https://arxiv.org/abs/2612.46444v1">RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46406v1">SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46405v1">Evaluation of post hoc explanations: fusing fidelity, explainability and robustness</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46404v1">Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46383v1">DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46361v1">PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46346v1">Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46307v1">ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46268v1">Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46254v1">When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46224v1">BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications</a> <span class="meta">arxiv</span></li>
-<li><a href="https://arxiv.org/abs/2612.46222v1">DCA$^{2}$: $\underline{D}$irection-$\underline{C}$orrected $\underline{A}$daptive $\underline{Ca}$che Reuse for Efficient Multimodal Diffusion Inference</a> <span class="meta">arxiv</span></li></ul>
-<footer><a href="feed.xml">RSS</a> · <a href="2026-12-31.md">Markdown</a></footer>
+<ul class="tail"><li><a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/">New Vim flaw allows Linux, macOS command execution when opening files</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">Virginia declares state of emergency over escalating AI cyberattacks</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/slovakia-cyberattack-government-office">Slovakia confirms cyberattack on government systems</a> <span class="meta">blog</span></li>
+<li><a href="https://twitter.com/casper_hansen_/status/2138353458055131327">Kimi 3.2 Flash (332B)</a> <span class="meta">hn</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">Vail Resorts data breach exposed personal info of 8.9 million guests</a> <span class="meta">blog</span></li>
+<li><a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">European banks shut off online services as cyberattacks surge</a> <span class="meta">blog</span></li>
+<li><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">SpaceX used Anthropic AI to train Grok</a> <span class="meta">hn</span></li>
+<li><a href="https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/">Software Isn&#x27;t Having a Comeback. Cybersecurity Is</a> <span class="meta">hn</span></li>
+<li><a href="https://support.withings.com/hc/en-us/community/posts/54581480694033">Withings&#x27; reverses banning GrapheneOS after pressure</a> <span class="meta">hn</span></li>
+<li><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md – recreational drugs for your agent</a> <span class="meta">hn</span></li>
+<li><a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">&#x27;I&#x27;d like to speak to a human.&#x27; In California, that will soon be a right</a> <span class="meta">hn</span></li>
+<li><a href="https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/">The end of coding, and the beginning of doing</a> <span class="meta">hn</span></li>
+<li><a href="https://chatgpt.com/c/6b343271-c0f4-83ea-b266-516231a77273">ChatGPT refuses to say when Pearl Harbor was attacked to prevent mass shootings</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/tongchen126/LiteNPU">tongchen126/LiteNPU</a> <span class="meta">github</span></li>
+<li><a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a> <span class="meta">blog</span></li>
+<li><a href="https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote">The Most Important Question of the Post-AI Era</a> <span class="meta">hn</span></li>
+<li><a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">How to install Anubis on SteamOS</a> <span class="meta">hn</span></li>
+<li><a href="https://arxiv.org/abs/2612.40127">When models prefer what humans strongly reject: Revision in open-ended domains</a> <span class="meta">hn</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2027-01-01.md">Markdown</a></footer>
 </body></html>
