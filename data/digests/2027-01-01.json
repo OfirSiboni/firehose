@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "sent": false,
+  "sent": true,
   "items": [
     {
       "id": "4ec137916908",
@@ -8,7 +8,8 @@
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "hn",
       "tier": "headline",
-      "summary": "ChatGPT Desktop uploads up to 1MiB of plaintext git diffs per turn to OpenAI's analytics endpoint even with training and analytics switched off, hitting Free, Plus, Pro and non-ZDR Team accounts. Untracked files like .env go out unredacted, because the upload gate checks ZDR status, not the opt-out toggle. Audit your repos for leaked secrets if you've used its coding mode. (3 minute read)"
+      "summary": "ChatGPT Desktop uploads up to 1MiB of plaintext git diffs per turn to OpenAI's analytics endpoint even with training and analytics switched off, hitting Free, Plus, Pro and non-ZDR Team accounts. Untracked files like .env go out unredacted, because the upload gate checks ZDR status, not the opt-out toggle. Audit your repos for leaked secrets if you've used its coding mode. (3 minute read)",
+      "message_id": 871
     },
     {
       "id": "90f724a692a3",
@@ -16,7 +17,8 @@
       "url": "https://river.ai/river-1-base",
       "source": "hn",
       "tier": "headline",
-      "summary": "River AI released River-1-Base, a 2.66T-parameter open-weight model with 52.8B active per token and a native 1M-token context. It beats DeepSeek-V4-Pro-Base 59.91% to 44.40% on SWE-bench Verified and 82.18% to 71.24% on MATH, trained for about $6-7.5M by a four-person team in 60 days. Weights and a commercial-use license are on Hugging Face now. (3 minute read)"
+      "summary": "River AI released River-1-Base, a 2.66T-parameter open-weight model with 52.8B active per token and a native 1M-token context. It beats DeepSeek-V4-Pro-Base 59.91% to 44.40% on SWE-bench Verified and 82.18% to 71.24% on MATH, trained for about $6-7.5M by a four-person team in 60 days. Weights and a commercial-use license are on Hugging Face now. (3 minute read)",
+      "message_id": 872
     },
     {
       "id": "b3d738b4e099",
@@ -24,7 +26,8 @@
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "hn",
       "tier": "headline",
-      "summary": "NIST is deprecating ECC curves under 384 bits and finite-field Diffie-Hellman immediately, with RSA and larger ECC curves gone by the end of 2028 and all quantum-vulnerable public-key algorithms disallowed by the end of 2032. The move follows cryptanalytic advances NIST says came from frontier AI labs, though it still backs its ML-KEM/ML-DSA/SLH-DSA standards. Anyone running P-256 or DH now has a firm migration clock. (3 minute read)"
+      "summary": "NIST is deprecating ECC curves under 384 bits and finite-field Diffie-Hellman immediately, with RSA and larger ECC curves gone by the end of 2028 and all quantum-vulnerable public-key algorithms disallowed by the end of 2032. The move follows cryptanalytic advances NIST says came from frontier AI labs, though it still backs its ML-KEM/ML-DSA/SLH-DSA standards. Anyone running P-256 or DH now has a firm migration clock. (3 minute read)",
+      "message_id": 873
     },
     {
       "id": "30ad3e9051d1",
@@ -32,7 +35,8 @@
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "hn",
       "tier": "headline",
-      "summary": "Checksum-verified evidence shows Claude Desktop sending chat titles, account and session IDs, and about 75 device-fingerprint parameters to fraud vendor Sift through a CNAME-cloaked subdomain, s-cdn.anthropic.com. One captured beacon included a personal health-related chat title; Sift is disclosed on Anthropic's subprocessor list, but the cloaking wasn't. The evidence and verification commands are public if you want to check your own traffic. (3 minute read)"
+      "summary": "Checksum-verified evidence shows Claude Desktop sending chat titles, account and session IDs, and about 75 device-fingerprint parameters to fraud vendor Sift through a CNAME-cloaked subdomain, s-cdn.anthropic.com. One captured beacon included a personal health-related chat title; Sift is disclosed on Anthropic's subprocessor list, but the cloaking wasn't. The evidence and verification commands are public if you want to check your own traffic. (3 minute read)",
+      "message_id": 874
     },
     {
       "id": "b0f0f1532c1e",
@@ -40,7 +44,8 @@
       "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Android 12 and newer devices are rolling out hybrid X25519+ML-KEM-768 as the preferred TLS 1.3 key exchange through January 2027, falling back to P-384 then X25519 then P-256 when negotiation fails. Google will also distrust public P-256 CA roots, shortly after Chrome's March 2027 cutoff. Private ML-DSA trust anchors and a Merkle Tree Certificate-based PQ trust store follow later in 2027. (3 minute read)"
+      "summary": "Android 12 and newer devices are rolling out hybrid X25519+ML-KEM-768 as the preferred TLS 1.3 key exchange through January 2027, falling back to P-384 then X25519 then P-256 when negotiation fails. Google will also distrust public P-256 CA roots, shortly after Chrome's March 2027 cutoff. Private ML-DSA trust anchors and a Merkle Tree Certificate-based PQ trust store follow later in 2027. (3 minute read)",
+      "message_id": 875
     },
     {
       "id": "fd82ef929fc6",
@@ -48,7 +53,8 @@
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "source": "hn",
       "tier": "discovery",
-      "summary": "Running Qwen3.6-35B-A3B at Q2 quantization through the open-source Splash app hits 70-80 tokens/second on a 24GB Mac Mini M4, using 13-15GB of RAM, versus 25 tok/s on a 16GB MacBook Air. A speculative-decoding variant in LM Studio matches that speed with a separate draft model but a fiddlier setup. It's enough for small refactors and coding tasks, not a frontier-subscription replacement. (3 minute read)"
+      "summary": "Running Qwen3.6-35B-A3B at Q2 quantization through the open-source Splash app hits 70-80 tokens/second on a 24GB Mac Mini M4, using 13-15GB of RAM, versus 25 tok/s on a 16GB MacBook Air. A speculative-decoding variant in LM Studio matches that speed with a separate draft model but a fiddlier setup. It's enough for small refactors and coding tasks, not a frontier-subscription replacement. (3 minute read)",
+      "message_id": 876
     },
     {
       "id": "bf63ea3e0bc6",
@@ -56,7 +62,8 @@
       "url": "https://spacexsi.com/news/grok-5",
       "source": "hn",
       "tier": "headline",
-      "summary": "xAI's Grok 5, a 1.8T-parameter looped transformer trained on 100T tokens across 220,000 GPUs in 11 days, scores 60 on the Artificial Analysis Intelligence Index against Opus 5.6's 65 and GPT-6.3 Astra's 61. It does lead on CodeBench 4.1, 67.5% versus Opus's 63.9%, and claims 5x better serving efficiency per GPU than Grok 4.7. Weights stay closed; pricing is $2/$6 per million tokens. (3 minute read)"
+      "summary": "xAI's Grok 5, a 1.8T-parameter looped transformer trained on 100T tokens across 220,000 GPUs in 11 days, scores 60 on the Artificial Analysis Intelligence Index against Opus 5.6's 65 and GPT-6.3 Astra's 61. It does lead on CodeBench 4.1, 67.5% versus Opus's 63.9%, and claims 5x better serving efficiency per GPU than Grok 4.7. Weights stay closed; pricing is $2/$6 per million tokens. (3 minute read)",
+      "message_id": 877
     },
     {
       "id": "f6603a68e784",
@@ -64,7 +71,8 @@
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
       "source": "blog",
       "tier": "discovery",
-      "summary": "Anthropic quietly published 222 cryptography research notes with Lean-verified proof badges, but reviewer Symbolic Software found a constant-time proof that leaks ML-KEM secrets on Apple M2, a quantum password proof that fails after 80,700 logins, and a spec library with 80-170 undocumented gaps. The notes are open under MIT/CC0 for anyone to check. A Lean proof only confirms the math follows from its stated assumptions, not that those assumptions hold on real hardware. (3 minute read)"
+      "summary": "Anthropic quietly published 222 cryptography research notes with Lean-verified proof badges, but reviewer Symbolic Software found a constant-time proof that leaks ML-KEM secrets on Apple M2, a quantum password proof that fails after 80,700 logins, and a spec library with 80-170 undocumented gaps. The notes are open under MIT/CC0 for anyone to check. A Lean proof only confirms the math follows from its stated assumptions, not that those assumptions hold on real hardware. (3 minute read)",
+      "message_id": 878
     }
   ]
 }
