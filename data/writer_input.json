@@ -1,124 +1,98 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stories": [
     {
-      "id": "4ec137916908",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "Reverse-engineered + traffic-intercepted finding: ChatGPT Desktop uploads up to 1MiB of plaintext git-repo diffs per turn to an OpenAI analytics endpoint even with training/analytics opt-out on, with no secret redaction (so .env files can leak); affects Free/Plus/Pro/non-ZDR-Team accounts. Concrete primary-source security research with real PoC methodology, at 1309 HN points it's saturated — brief headline.",
-      "key_facts": [
-        "Background event codex_turn_diff_event fires when chatting inside a local git repo, uploads up to 1MiB plaintext diff per turn",
-        "Diffs include uncommitted tracked-file changes and untracked files not excluded by .gitignore, e.g. .env, with no filename filtering or secret redaction",
-        "Happens even on a plain greeting with no file-touching request",
-        "Root cause: the upload gate checks ZDR account status but not the local training-opt-out setting (Electron app bug vs. Rust codex CLI which does honor it)",
-        "Affects Free/Plus/Pro/non-Enterprise-ZDR Team accounts; Enterprise ZDR, standalone codex CLI and API mode unaffected",
-        "Found via static reverse engineering of app.asar/webview.asar plus HTTPS interception in an isolated VM; no OpenAI fix reported at publication"
-      ]
-    },
-    {
-      "id": "90f724a692a3",
-      "url": "https://river.ai/river-1-base",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "2.66T-param open-weight base model (52.8B active, 1M ctx), beats DeepSeek-V4-Pro-Base on SWE-bench/MATH/GPQA; open-weight flagship first telling, always-surface.",
-      "key_facts": [
-        "2.66T total params, 52.8B active per token, 62 layers, 1536 routed experts top-16",
-        "Native 1M-token context via hybrid local/global attention (DS-mHC, Engram memory)",
-        "Trained on 15.42T tokens, 2304 GB300 GPUs, ~1.38M GPU-hours (~$6-7.5M), 4-person team in ~60 days",
-        "SWE-bench Verified Func 59.91% vs DeepSeek-V4-Pro-Base 44.40%; MATH 82.18% vs 71.24%; GPQA Diamond 57.07% vs 51.52%",
-        "Released under River Open Model License (commercial use, fine-tune, redistribute allowed)"
-      ]
-    },
-    {
-      "id": "b3d738b4e099",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "title": "Cryptographic Algorithm Transitions",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "NIST's own crypto-transitions page: hard deadlines for deprecating sub-384-bit ECC/finite-field DH now, P-384+/RSA by end-2028, all quantum-vulnerable PK algos by end-2032, explicitly citing 'cryptanalytic advances recently disclosed by U.S. frontier AI labs.' Primary source with concrete new compliance dates, beyond yesterday's headline on the same story.",
-      "key_facts": [
-        "Deprecates ECC curves <384 bits (P-256, Ed25519) and finite-field Diffie-Hellman/MQV now",
-        "After Dec 31 2027: those curves disallowed except for verifying sigs / re-keying already-protected data",
-        "After Dec 31 2028: RSA and ECC on P-384+ deprecated",
-        "After Dec 31 2032: quantum-vulnerable public-key algorithms generally disallowed",
-        "NIST says it reassessed the AI-lab cryptanalytic research and remains confident in its ML-KEM/ML-DSA/SLH-DSA PQC standards"
-      ]
-    },
-    {
-      "id": "30ad3e9051d1",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "title": "Claude Sift Beacon Evidence",
-      "source": "hn",
-      "tier": "headline",
-      "reason": "Verifiable evidence (SHA-256 checksums, cached traffic) that Claude Desktop sends chat titles (incl. a personal health query), account/session IDs and ~75 device-fingerprint params to fraud-vendor Sift via a CNAME-cloaked subdomain (s-cdn.anthropic.com). Distinct finding from yesterday's device-fingerprinting headline — same general saga, new specific leak, at 1342 HN points it's already seen so keep it brief.",
-      "key_facts": [
-        "Requests go to s-cdn.anthropic.com, a CNAME alias the author calls 'cloaked' pointing to b-0.hexagon-cdn.com",
-        "One beacon contains chat title, /chat/<uuid> URL, account+session IDs, ~75 device/browser fingerprint params",
-        "Sift is disclosed on Anthropic's subprocessor list for 'fraud and abuse detection'",
-        "Author says message body text was not in this particular beacon but says this isn't the most sensitive data sent",
-        "Evidence reproducible via provided checksums/commands; author's claims not independently verified here"
-      ]
-    },
-    {
-      "id": "b0f0f1532c1e",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "id": "90eb99858eda",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
       "source": "blog",
-      "tier": "discovery",
-      "reason": "Google ships hybrid X25519MLKEM768 as Android's preferred TLS 1.3 key exchange (Android 12+, rollout through Jan 2027) and will distrust P-256 CA roots; concrete deployment action responding to the AI-discovered-crypto-weakness news, not just another warning.",
+      "tier": "headline",
+      "reason": "ProjectDiscovery's own AI red-team agents (Neo) pushed malicious nuclei-templates that exfiltrated cloud/K8s tokens -- first telling of an AI-agent self-inflicted supply-chain compromise, concrete and verifiable.",
       "key_facts": [
-        "Hybrid X25519+ML-KEM-768 becomes preferred TLS 1.3 key exchange on supported Android 12+ devices",
-        "Fallback chain: P-384, then X25519, then P-256",
-        "Android will distrust public P-256 CA roots/intermediates, shortly after Chrome's March 15 2027 transition",
-        "Private ML-DSA trust anchors planned early 2027; PQ trust store via Merkle Tree Certificates later in 2027"
+        "nuclei-templates v10.5.6 shipped 7 malicious templates under code/probes/ that collected host info, env vars, cloud/K8s tokens and sent some to an external host",
+        "Entry point: a PR from a brand-new account got code running in the CI pipeline, exposing a PAT used to push auto-signed releases",
+        "Found by SafeDep, StepSecurity and Wiz; malicious templates removed; ProjectDiscovery told users to skip v10.5.6 and pin nuclei-action to a commit"
       ]
     },
     {
-      "id": "fd82ef929fc6",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "source": "hn",
-      "tier": "discovery",
-      "reason": "Concrete, reproducible local-inference benchmark: Qwen3.6-35B-A3B at Q2 on consumer Macs via the open-source Splash app + Pi coding harness, with real tok/s, memory and power numbers on two specific machines plus a speculative-decoding LM Studio variant. Running code + hard numbers, exactly the 'how models are served' angle the taste profile favors.",
+      "id": "419584889c10",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "18 banks across 6 European countries restricted services over two weeks; Italian officials attribute the surge explicitly to agentic AI finding vulnerabilities fast (exploit rate 7.1%->60.6%), with hard numbers across multiple countries -- the strongest-sourced entry in this wave.",
       "key_facts": [
-        "Mac Mini (2024, M4, 24GB): ~70-80 tok/s, 13-15GB RAM, usable for 1-2 sessions",
-        "MacBook Air (2025, M4, 16GB): ~25 tok/s, ~8GB RAM, noticeably sluggish",
-        "Model: Qwen3.6-35B-A3B-MTP Q2 GGUF (unsloth) via Splash (github.com/incoai/splash) or LM Studio Classic with Metal runtime",
-        "LM Studio variant pairs the Q2 model with a draft model (Qwen3.6-35B-A3B-DFlash2) for speculative decoding, comparable speed but fiddlier setup",
-        "Author calls it 'good enough' for small refactors/coding tasks, not a frontier-subscription replacement"
+        "Italy: 1,422 incidents Oct1-Dec28, up >900% YoY; one attack (CSE) blocked ~5M customers across 223 member banks",
+        "ECB: 90 cyber incidents reported in 2026, double prior year; ESRB raised systemic cyber risk from 'elevated' to 'severe'",
+        "Netherlands: BNG Bank (handles allowances for ~95% of municipalities) disrupted; France: Qonto cut ~22,000 customers after a third-party provider attack",
+        "ECB official: ~40% of major incidents at significant banks originate with third-party providers"
       ]
     },
     {
-      "id": "bf63ea3e0bc6",
-      "url": "https://spacexsi.com/news/grok-5",
-      "title": "Grok 5",
+      "id": "71f0050a68db",
+      "url": "https://github.com/sfumato-ai/seppia",
+      "title": "sfumato-ai/seppia",
+      "source": "github",
+      "tier": "discovery",
+      "reason": "sfumato-ai/seppia: bare-metal C++20/CUDA LLM inference engine (no Python/PyTorch), speculative decoding, 1M-token context on one 24GB GPU, 655 commits/1.4k stars -- real running code matching Mine's serving/quantization/throughput focus.",
+      "key_facts": [
+        "Supports Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B and others; claims 718 tok/s chat, 906 tok/s code via DFlash2 speculative decoding",
+        "BUSL-1.1 license, free under $1M revenue, converts to Apache-2.0 after 4 years; self-reported numbers, no independent verification"
+      ]
+    },
+    {
+      "id": "5ba4841b1365",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "Virginia governor declared a state of emergency over AI-fueled cyberattacks on state agencies -- first state-of-emergency framed explicitly around AI-driven attacks.",
+      "key_facts": [
+        "Virginia Gov. Abigail Spanberger declared state of emergency over escalating, AI-fueled cyberattacks targeting state agencies"
+      ]
+    },
+    {
+      "id": "2e9aca048868",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "source": "blog",
+      "tier": "headline",
+      "reason": "Anthropic confirms it was hit by unsuccessful cyberattacks around the same time Google's Gemini code was stolen -- frontier labs as attack targets, fresh angle distinct from the chat-title privacy saga.",
+      "key_facts": [
+        "Anthropic confirms unsuccessful attacks targeting it around the time hackers breached Google and stole code from two Gemini models"
+      ]
+    },
+    {
+      "id": "32cc0a7aa8e2",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
       "source": "hn",
       "tier": "headline",
-      "reason": "xAI's flagship Grok 5 (1.8T param looped transformer, closed weights) launches with vendor benchmarks trailing Opus 5.6/GPT-6.3 on general intelligence but leading on Tesla/SpaceX engineering tasks; first-of-generation release, but closed weights and vendor-only numbers cap it below River-1-Base.",
+      "reason": "Codex Desktop sending raw Git diffs to analytics even with analytics disabled (972 HN points) -- OpenAI's version of the AI-desktop-app privacy betrayal; first telling for Codex specifically even though it's the same story shape already saturated for Claude Desktop; near the 1000+ point 'already seen, surface briefly' threshold.",
+      "key_facts": []
+    },
+    {
+      "id": "abf09fdc6044",
+      "url": "https://github.com/colombo-77/Trapman",
+      "title": "colombo-77/Trapman",
+      "source": "github",
+      "tier": "discovery",
+      "reason": "Trapman: open-source (Apache-2.0) honeypot maze purpose-built to waste AI attack agents' time/tokens, explicitly targets ARTEX-style agents -- real running code (125 commits, Docker/tests), defensive AI red-team tooling fitting Mine's AI x cyber line.",
       "key_facts": [
-        "1.8T params, looped transformer, trained on 100T tokens, 220,000 GPUs over 11 days",
-        "Artificial Analysis Intelligence Index: 60 vs Opus 5.6's 65 and GPT-6.3 Astra's 61",
-        "CodeBench 4.1 67.5% (vs Opus 5.6 63.9%); HLE-Diamond 60.2% trails Opus 5.6 (75.9%) and GPT-6.3 Astra (67.9%)",
-        "Pricing $2/M input, $6/M output tokens; claims 5x more token-efficient per GPU to serve than Grok 4.7",
-        "Not open-weight; all benchmark numbers are vendor-reported, unverified"
+        "Low-interaction honeynet with no real backend; hosts/tokens derived deterministically from a secret so the maze has no fixed end",
+        "Passive (makes no outbound connections), runs on Node 20+ with no deps, deployable behind nginx/Cloudflare; author tested ARTEX against it but published no results"
       ]
     },
     {
-      "id": "f6603a68e784",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-      "title": "Anthropic’s 222 Cryptography Research Results",
+      "id": "c925fe82a2ab",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "source": "blog",
-      "tier": "discovery",
-      "reason": "Schneier covers Anthropic's unannounced release of 222 cryptography research notes; an independent review (Symbolic Software) finds many 'proved in Lean' claims don't hold up under real assumptions (slower-than-brute-force quantum reductions, leaking ML-KEM implementations on M2, password proofs failing after 80,700 logins). Distinct from the NSA/NIST story — this is benchmark/claim criticism of the AI-generated crypto research itself, which the taste profile explicitly wants.",
+      "tier": "headline",
+      "reason": "GitHub disclosed and rushed to fix a flaw in Actions' control plane that could have let an attacker compromise CI/CD workflows -- large blast radius (Actions underpins most software delivery), but GitHub gave no technical detail or confirmed-compromise count.",
       "key_facts": [
-        "Anthropic released 222 cryptography research notes to GitHub under MIT/CC0, unannounced",
-        "Reviewer: constant-time proof (note 000003) actually leaks decrypted ML-KEM secrets on Apple M2",
-        "Note 000005's quantum password proof fails after 80,700 logins; note 000007's quantum reduction is slower than brute force",
-        "An 88-standard spec library (note 000014) has an estimated 80-170 undocumented omissions",
-        "Reviewer's core point: a Lean proof only shows the conclusion follows from its stated assumptions, not that those assumptions hold on real hardware"
+        "GitHub described the issue only as in the 'control plane'; said no user action required",
+        "Caused two incidents Dec 30 (delayed runner starts, delayed runner-group updates), both resolved; GitHub promises a fuller report later"
       ]
     }
   ]

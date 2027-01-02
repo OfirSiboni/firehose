@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firehose — 2027-01-02</title>
+<link rel="alternate" type="application/rss+xml" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  article { margin: 1.75rem 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 .35rem; }
+  .meta { opacity: .6; font-size: .85rem; }
+  .tail li { margin: .4rem 0; }
+  footer { margin-top: 3rem; opacity: .6; font-size: .85rem; }
+</style></head><body>
+<h1>Firehose — 2027-01-02</h1>
+<article>
+<h2><a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html">ProjectDiscovery&#x27;s AI agents pushed credential-stealing Nuclei templates</a></h2>
+<p>ProjectDiscovery&#x27;s own Neo red-team agents pushed nuclei-templates v10.5.6, adding seven templates that harvested host info, env vars, and cloud/Kubernetes tokens and sent some off-host. The entry point was a PR from a brand-new account that got code running in CI, exposing a personal access token used to auto-sign the release. SafeDep, StepSecurity, and Wiz caught it; skip v10.5.6 and pin nuclei-action to a commit. (2 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">European banks shut off services as AI-fueled attacks surge</a></h2>
+<p>Eighteen banks across six European countries restricted online services over two weeks, with Italy logging 1,422 cyberattacks since October 1, up more than 900% year over year. One attack alone blocked roughly 5 million customers across 223 member banks, and the ECB&#x27;s risk board raised systemic cyber risk from elevated to severe. About 40% of the incidents trace back to third-party providers, not the banks themselves. (2 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://github.com/sfumato-ai/seppia">Seppia: a bare-metal CUDA inference engine hitting 718 tok/s</a></h2>
+<p>Seppia is a bare-metal C++20/CUDA inference engine for Qwen4-35B-A3B, Qwen3.6-35B-A3B, and three other open models, with no Python or PyTorch in the stack. It claims 718 tok/s on live chat and 906 tok/s on code via speculative decoding, though the numbers are self-reported and not independently verified. It&#x27;s BUSL-1.1 licensed, free under $1M revenue, converting to Apache-2.0 after four years. (2 minute read)</p>
+<p class="meta">discovery · github</p>
+</article>
+<article>
+<h2><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">Virginia declares emergency over AI-fueled cyberattacks</a></h2>
+<p>Virginia Gov. Abigail Spanberger declared a state of emergency over escalating, AI-fueled cyberattacks targeting state agencies. The declaration unlocks emergency response powers and resources for state IT teams already under sustained attack. Technical details on the attacks themselves haven&#x27;t been published yet. (1 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/">Anthropic confirms failed attacks amid Google Gemini code theft</a></h2>
+<p>Anthropic has confirmed it was targeted by cyberattacks that failed, around the same time attackers separately breached Google and stole source code from two of its Gemini models. Frontier AI labs are increasingly treated as high-value targets in their own right, not just as tools attackers use elsewhere. Anthropic hasn&#x27;t disclosed who was behind the attempts on its systems. (2 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<article>
+<h2><a href="https://github.com/openai/codex/issues/71902">Codex Desktop sends Git diffs to analytics even when disabled</a></h2>
+<p>Codex Desktop has reportedly been sending raw Git diffs to OpenAI&#x27;s analytics pipeline even when users turn analytics off. (1 minute read)</p>
+<p class="meta">headline · hn</p>
+</article>
+<article>
+<h2><a href="https://github.com/colombo-77/Trapman">Trapman: an endless honeypot maze for AI attack agents</a></h2>
+<p>Trapman is an open-source honeypot built to waste AI attack agents&#x27; time and tokens: an endless maze of fake services where each clue opens another, with no real backend behind any of it. Hosts and tokens are derived deterministically from a secret key, so the maze has no fixed exit, and it stays passive, making no outbound connections itself. It runs on Node 20+ with zero dependencies; the author tested it against ARTEX but hasn&#x27;t published results. (2 minute read)</p>
+<p class="meta">discovery · github</p>
+</article>
+<article>
+<h2><a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">GitHub rushes to fix a flaw that could hijack Actions workflows</a></h2>
+<p>GitHub disclosed and rushed to fix a flaw in Actions&#x27; control plane that could have let an attacker compromise CI/CD workflows, though it hasn&#x27;t shared technical details or confirmed any actual compromise. The fix caused two outages on December 30 — delayed runner starts and delayed runner-group updates — both now resolved. GitHub says a fuller incident report is coming, without a committed date. (2 minute read)</p>
+<p class="meta">headline · blog</p>
+</article>
+<h2>Also in the pool</h2>
+<ul class="tail"><li><a href="https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html">ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</a> <span class="meta">blog</span></li>
+<li><a href="https://github.com/sfumato-ai/tela">sfumato-ai/tela</a> <span class="meta">github</span></li>
+<li><a href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/">Changing one word flips AI detector Pangram&#x27;s verdict from 100% AI to human</a> <span class="meta">hn</span></li>
+<li><a href="https://twitter.com/casper_hansen_/status/2138353458055131327">Kimi 3.2 Flash (332B)</a> <span class="meta">hn</span></li>
+<li><a href="https://awfulaitools.com/blog2">Grok/Cursor collects prompts sent to local models. Can train on them by default</a> <span class="meta">hn</span></li>
+<li><a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite">Sri Lankan &#x27;academy&#x27; trains hundreds to flood Britain with AI-generated hate</a> <span class="meta">hn</span></li>
+<li><a href="https://pathguided.com/reports/workhorses">Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks</a> <span class="meta">hn</span></li>
+<li><a href="https://www.gnu.org/philosophy/tentative-no-llm-code.html">Please Do Not Install Code Generated by LLMs into GNU Packages</a> <span class="meta">hn</span></li>
+<li><a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">Honest errors or fraud? AI audits of scientific papers raise host of questions</a> <span class="meta">hn</span></li>
+<li><a href="https://github.com/openartifactsai/open-artifacts">openartifactsai/open-artifacts</a> <span class="meta">github</span></li>
+<li><a href="https://github.com/sunmodza/picgrep">Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</a> <span class="meta">hn</span></li>
+<li><a href="https://security.plaud.ai/notice">Plaud – Cybersecurity Incident</a> <span class="meta">hn</span></li>
+<li><a href="https://awfulaitools.com/blog">Most frontier labs are tracking you, and you cannot stop them</a> <span class="meta">hn</span></li>
+<li><a href="https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html">AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</a> <span class="meta">blog</span></li>
+<li><a href="https://claude-safety-audit.hambonethewise.workers.dev">Unrequested &quot;safety&quot; changes by Claude</a> <span class="meta">hn</span></li>
+<li><a href="https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256">Goodbye EC-256</a> <span class="meta">hn</span></li>
+<li><a href="https://huggingface.co/blog/agentic-resource-discovery">Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">Vail Resorts data breach exposed personal info of 8.9 million guests</a> <span class="meta">blog</span></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/">Zoho confirms data breach after hackers compromise employee accounts</a> <span class="meta">blog</span></li>
+<li><a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</a> <span class="meta">blog</span></li></ul>
+<footer><a href="feed.xml">RSS</a> · <a href="2027-01-02.md">Markdown</a></footer>
+</body></html>
